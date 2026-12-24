@@ -254,6 +254,8 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | GD-RTV-02's 3D model and walk approved. |
 | 2026-12-24 | Scene 4, first draft (51 s): the author likes the style. Not rendered in full quality: the author is not sure the scene belongs in the plot. **Plot first, then production of scenes.** |
 | 2026-12-24 | Scene 4 stays as drafted, with the monitor: the text on it is easy to read. The author is now reviewing the plot as a whole (`Фильм — Арка сюжета.md`). |
+| 2026-12-24 | Author's notes on the arc: the friends learn of the betrayal at the worst moment; Tiebi must do something to earn forgiveness; they bond by covering each other's weaknesses; family may be what makes Marcel's choice hard; Pho-boman "is not the smartest one". |
+| 2026-12-24 | **Main risk named by the author: will a viewer understand the story?** Motives, powers and weaknesses must be clear from the picture or the narration. Version 2 of the arc proposed in answer, not approved yet. |
 
 ## Next step
 
