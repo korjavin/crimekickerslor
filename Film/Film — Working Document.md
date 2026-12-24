@@ -276,8 +276,13 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | The look of the scene 4 draft is approved for the whole film. |
 | 2026-12-24 | The storyboard of the whole film was watched up to about minute five: the story is right, with changes. The signal must be shown as a flight through the stratosphere over a map, not as a robot around the corner. The choice at Family Day feels forced and must be rethought. |
 | 2026-12-24 | The narrator's voice Ivan is dropped; a new one is to be chosen. |
+| 2026-12-24 | The narrator's voice is "tired detective", one of six made in ElevenLabs (saved there as "Film narrator, tired detective"). |
+| 2026-12-24 | Family Day has no choice for Marcel any more (variant a): the boss sends the robot for him, and his daughter stands in the way: "He is not an item! He is my dad!" |
+| 2026-12-24 | The signal's flight through the stratosphere over a map is accepted; the end of the film is "good, like it". |
+| 2026-12-24 | The 3D models of the daughter, the boss and the Lunch Lady approved. |
+| 2026-12-24 | The author wants proof by a real 3D clip before the rest is built. First clip shown: Family Day, 27 s (`crimekickersgen/film/scenes/s12.py`). Answer: right direction, but fix Marcel's hands at once; movement and faces are the weakest. Reworked: jointed hands, new faces for Marcel, a robot that grabs. Second version not reviewed yet. |
 
 ## Next step
 
-The storyboard is made (`crimekickersgen/film/board`, `out/film/board.mp4`). Now: the author's
-changes to it, then the missing places, effects and things listed in [[Film — Scene List]].
+The storyboard is made (`crimekickersgen/film/board`, `out/film/board.mp4`). The author reviews
+the second version of the 3D clip of Family Day. After a yes: the missing places, effects and things listed in [[Film — Scene List]].
