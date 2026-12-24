@@ -253,6 +253,7 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | The 3D set of the security desk approved. |
 | 2026-12-24 | GD-RTV-02's 3D model and walk approved. |
 | 2026-12-24 | Scene 4, first draft (51 s): the author likes the style. Not rendered in full quality: the author is not sure the scene belongs in the plot. **Plot first, then production of scenes.** |
+| 2026-12-24 | Scene 4 stays as drafted, with the monitor: the text on it is easy to read. The author is now reviewing the plot as a whole (`Фильм — Арка сюжета.md`). |
 
 ## Next step
 
