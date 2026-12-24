@@ -111,6 +111,9 @@ No open questions at the plot level.
 
 ## Compressed spine, version 3
 
+> **Replaced on 2026-12-24** by the arc in `Фильм — Арка сюжета.md` and the scenes in
+> [[Film — Scene List]]. Kept for history only.
+
 *Accepted by the author on 2026-12-24 as the base for the scene list. On the new Act 3 the
 author said "better", so it can still be improved. About 25 minutes.*
 
@@ -264,7 +267,11 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | **Running time no longer matters**; showing things clearly does. |
 | 2026-12-24 | The badge's signal must be seen flying to the robot's head. The daughter's photo is in his wallet, not on the badge. |
 | 2026-12-24 | The finale of version 2 is rejected as unclear. The film must bring the Crime Kickers back as heroes and end on a cliffhanger. Version 3 proposed, not approved yet. |
+| 2026-12-24 | **Version 3 of the arc accepted as the base for production.** Time is short: work in this direction and correct later. |
+| 2026-12-24 | The finale with the sticker on the boss: yes. The name Crime Kickers comes from the daughter's drawing. The cliffhanger with the flying signal stays; the audience will tell. |
+| 2026-12-24 | At home there is only the daughter, nobody else. |
 
 ## Next step
 
-Production: see [[Film — Production Plan]]. Start with the pilot, scene 4.
+A rough storyboard of the whole film with voices, to test whether it is understood; then
+the missing characters and places listed in [[Film — Scene List]].

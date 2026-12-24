@@ -7,154 +7,153 @@ status: active
 
 # Film — Scene List
 
-*Version 1, approved by the author on 2026-12-24. Built on the spine in [[Film — Working Document]].*
-Nineteen scenes, about 25:45, or roughly 190 eight-second clips before retakes.
-Lines in quotes are drafts, except those marked with their episode.
+*Version 2, 2026-12-24. Follows the arc the author accepted the same day
+(`Фильм — Арка сюжета.md`); the scene breakdown itself is not reviewed yet. Seventeen scenes.
+Lengths are estimates: clarity comes before length. Lines in quotes are drafts.*
 
-**Clock.** Tuesday lunch: the accident. Wednesday: the team. Thursday: capture and rescue.
-Friday morning: the demo.
+**Clock.** One day and one night. Thursday morning: the accident. Thursday: the team.
+Thursday evening: capture. Night: rescue. Friday morning: the demo. *Proposal: shorter than
+version 1, so that the girl is not left alone for days.*
 
-**Building.** Lab on floor 17 (E01). Holding bay on sublevel 2, reintegration chamber on
-sublevel 3, one level deeper. This settles the floor numbering for the film.
+**Four signs.** They always look the same, and each is first seen as a joke.
 
-## Act 1: The accident (7:00)
+| Sign | Always looks like | First seen | Pays off |
+| --- | --- | --- | --- |
+| Sticker | Orange, ITEM; the robot boxes whoever wears it | 4 | 13 |
+| Signal | Amber spark from the badge into the robot's head | 4 | 7, 17 |
+| Size | Fear shrinks Marcel, anger and joy grow him, calm is his own height | 2, 3 | 15 |
+| Steel | Primm is blue and clear when he phases; near steel the blue dies | 3 | 8, 14 |
 
-### 1. Sign-in · 1:15
-- **Where:** GastroDefense lobby, Tuesday morning.
-- **What:** Marcel signs the sheet, straightens the beret, clips on the badge. A poster:
-  LAW ENFORCEMENT DEMO, FRIDAY. He refuses to let a delivery through without its form.
-- **Turn:** we like him, and we see that he believes in procedure.
-- **Heard:** Narrator: "Marcel had never lost a form."
+**The deal** is always the same two pictures: left, three figures going into a box; right,
+Marcel and his daughter hand in hand. Seen in 4, 10 and 12.
 
-### 2. The wrong soup · 2:00
-- **Where:** lab, floor 17, lunch hour.
-- **What:** the executive skips a step. The Lunch Lady, on the wrong floor, fills the open
-  helmet with pho. Marcel comes up to check her pass. The prototype is whole for one second,
-  then fractures with him in the doorway.
-- **Turn:** four beings where there was one machine and one guard.
-- **Heard:** Exec: "Friday demo. Skip harmonization." (E01) Lunch Lady: "Settle." (E01)
+## 1. The accident
 
-### 3. Four ways out · 2:45
-- **Where:** a rooftop, a lapel, the kitchen, every floor of the tower. Intercut.
-- **What:** Windman panics and the wind answers. Tiebi is the size of a stamp and counts the
-  exits. Pho-boman fires broth where he is afraid. Primm falls through floors until he turns
-  his own weight back on. One gag each, one shared rhythm.
-- **Turn:** each finds his power, and each is alone.
-- **Heard:** Narrator only: "He had been awake for approximately four minutes." (E02)
+### 1. Breakfast · 1:30 · home, morning
+- A TV advert: "For twenty years we have fed your children!" A cook, a ladle, a school
+  canteen. Same voice, same tune: "Now we protect them!" A robot in the same apron.
+- His daughter straightens Marcel's beret; he straightens hers, which is not there. On the
+  fridge: TOMORROW, DEMO, FAMILY DAY. He promises to be there. Her photo is in his wallet.
+- **We must understand:** who he loves, where he works, what the company used to be.
 
-### 4. T-04 · 1:00
-- **Where:** security desk, Tuesday night.
-- **What:** Tiebi reports himself. The badge opens the gate, but the screen lists him as
-  T-04, equipment. It offers one option: return the other three items. Behind him
-  GD-RTV-02 walks out of the building.
-- **Turn:** he has a goal: bring them in and be Marcel again.
-- **Heard:** Tiebi: "There's been a mistake." Narrator: "There was no field for that."
+### 2. The wrong soup · 2:00 · front of the building, lab
+- Under the new sign, old letters: SCHOOL CANTEEN. Robots ride the tray line.
+- The boss, late for his demo, skips a check. The Lunch Lady, on the wrong floor, pours soup
+  into the head of the new robot. Marcel runs to stop her. Flash.
+- One large silhouette splits into two: Windman and Primm. Pho-boman gets up from the
+  puddle. Where Marcel was stands Tiebi, shrinking with fright.
+- **We must understand:** two halves of one, one born of soup, one changed man.
 
-## Act 2A: The team (6:00)
+### 3. Four ways out · 3:00 · street, walls, ice-cream stall, home
+- **Windman** sees the street as wind draws it. Steam: the picture goes out. A lamp post.
+- **Primm** goes through one wall, two, three, and starts to enjoy it. A steel door: BOOM.
+- **Pho-boman** melts the snow he walks on. He puts a hand into the ice cream. Frost runs up
+  his arm and the noodles stop. The sun thaws him.
+- **Marcel** runs home. His daughter hugs him, he grows with joy, the ceiling cracks above
+  her. He shrinks to the size of a stamp and leaves.
+- **We must understand:** each power, each weakness, and why he cannot just go home.
 
-### 5. Collecting · 1:45
-- **Where:** city streets and a freezer truck, Wednesday.
-- **What:** he finds Windman by his wind (E06). Together they find Primm and Pho-boman, who
-  are locked in a freezer (E07). Tiebi quietly reports the location by company radio.
-- **Turn:** he has them all, and he has given them away.
-- **Heard:** Tiebi: "You can't even see me." Windman: "You changed size twice before I
-  found you." (E06)
+### 4. ITEM T-04 · 1:30 · lobby, afternoon to dusk
+- The door for people stays shut. The freight hatch beside it opens. A machine slaps a
+  sticker on his chest: ITEM T-04.
+- The deal on the screen, one button. He looks at the photo and presses. A spark leaves his
+  badge and hits the head of a robot, which walks out behind him.
+- **Heard:** Narrator: "That morning Marcel had a name, a desk and insurance. By evening he
+  had a number."
+- **We must understand:** what he is asked to do, and why he agrees.
 
-### 6. Four-body problem · 1:45
-- **Where:** a sloping city block, Wednesday night.
-- **What:** a driverless company truck rolls downhill. One of them fails alone; four stop it.
-- **Turn:** first joy. Tiebi switches the radio off.
-- **Heard:** Narrator: "This took four of them." (E08)
+## 2. The team
 
-### 7. The notice · 1:00
-- **Where:** beside the stopped truck.
-- **What:** Tiebi finally reads the notice on its side: two units to be merged, two disposed
-  of. T-04 is in the second column. He tells the others what he did.
-- **Turn:** he was never going to be Marcel again by obeying.
-- **Heard:** Tiebi: "I told them where we are."
+### 5. Collecting · 2:30 · streets, a cold store
+- He finds the others one at a time. Each time he turns away and presses; each time we fly
+  with the spark across the city, and the robot is closer.
+- Pho-boman warms them all, then freezes in the cold store; Primm carries him out. Primm is
+  stopped by its steel door; Marcel shrinks and opens the lock from inside. Windman leads
+  them out in the dark.
+- **We must understand:** he is betraying them, and each covers another's weakness.
 
-### 8. Unhurried · 1:30
-- **Where:** a narrow street, dawn on Thursday.
-- **What:** the unit arrives at walking pace. They run; it walks; it is always there. Primm
-  could leave through any wall, but turns back for the others. Next to that much steel his
-  powers stop. *Midpoint.*
-- **Turn:** Primm is taken because of Tiebi's report.
-- **Heard:** Narrator: "Asset recovered. One of four."
+### 6. The truck · 1:45 · a sloping street
+- A driverless company truck rolls towards a bus full of children. It takes all four to stop
+  it. The children cheer.
+- **We must understand:** this is what they are for.
 
-## Act 2B: The rescue (6:00)
+### 7. Dinner · 1:30 · a closed café
+- Pho-boman serves everyone. Marcel is calm and notices that he stays his own size. He takes
+  out the badge, looks at the photo, at them, and does not press.
+- In his pocket the badge fires by itself. All three watch the spark go out of the door and
+  into the head of the robot. They look at him. Nobody speaks.
+- **We must understand:** he changed his mind, too late, and now they know.
 
-### 9. The badge · 1:30
-- **Where:** headquarters, Thursday night.
-- **What:** the old badge still opens the freight door. Pho-boman strolls past the drones,
-  which cannot see him. A temperature sticker does, and it sends a janitor (E12).
-- **Turn:** they are in, and it is funny.
-- **Heard:** Narrator: "The drone net was not notified. The janitor was." (E12)
+### 8. One of three · 1:30 · the café and the street
+- Primm leaves through the wall. He is free. He looks back and returns to shield them. He
+  tries to phase: blue, then nothing. Again. Nothing. Sticker, box, lid.
+- **We must understand:** he came back for them, and steel is why he cannot leave.
 
-### 10. AEGIS-3 · 1:00
-- **Where:** records corridor, sublevel 2.
-- **What:** a shelf of closed files. AEGIS-3: the same form, the same two columns, every line
-  stamped COMPLETE. The comedy stops.
-- **Turn:** the threat is real, and there is proof of it.
-- **Heard:** nothing.
+## 3. Forgiveness
 
-### 11. The chamber · 2:00
-- **Where:** reintegration chamber, sublevel 3.
-- **What:** Primm is in place and the machine starts. Windman steps in to pull him out and
-  both begin to blur into one figure. They let go of the pull, not of each other's hand.
-  Tiebi braces the machine open; Pho-boman floods it.
-- **Turn:** they learn what they are, and stay two.
-- **Heard:** Windman: "It felt like a word." Primm: "We don't need it." (after E18)
+### 9. Alone · 1:15 · street, lobby, basement stairs
+- Windman walks away. Pho-boman leaves Marcel a bowl of soup and follows.
+- Marcel eats it, gets up and goes in. By the machine hangs a cheerful picture manual, as on
+  a plane: two figures become one robot, two go into the bin. He recognises all four.
+- **We must understand:** what "return" really means, and that he goes anyway.
 
-### 12. Tomorrow is Friday · 1:30
-- **Where:** a rooftop, before dawn on Friday.
-- **What:** Tiebi asks each of them what he wants. Windman and Primm: no merger. Nobody has
-  ever asked Pho-boman anything; he takes a while. They look at the demo poster.
-- **Turn:** they stop running.
-- **Heard:** Tiebi: "They have an audience at ten."
+### 10. The machine · 2:15 · basement
+- Primm is inside. The screen lights up with the deal: he only has to do nothing. He jams the
+  badge into the machine and the picture of his daughter goes dark. It is not enough; he
+  cannot hold the machine alone.
+- Windman and Pho-boman are in the doorway and saw it. Soup floods the machine. Windman takes
+  Primm's hand and the two start to become one silhouette. They undo the silhouette, not the
+  hands.
+- **We must understand:** he gave up his wish for them, and they stay two by choice.
 
-## Act 3: The demo (6:45)
+### 11. What do you want? · 1:15 · rooftop before dawn
+- Windman and Primm: to be themselves. Pho-boman thinks for a very long time. "Dinner."
+- Below, windows light up: a hundred robots under tablecloths, for sale tomorrow.
+- **We must understand:** running will not help.
 
-### 13. A safe product · 0:45
-- **Where:** demo hall, Friday morning. Low ceiling, folding chairs, catering.
-- **What:** with AEGIS-4 gone, the company shows GD-RTV-02 instead.
-- **Turn:** the hunter is on stage, in front of the state.
-- **Heard:** Exec: "It always follows procedure."
+## 4. Crime Kickers
 
-### 14. Procedure · 1:00
-- **What:** the four enter by the front door. The unit locks on to its targets and opens a
-  disposal container. Marcel gives his full name and job. It scans him: T-04, merchandise.
-- **Turn:** the officials see the product do exactly what it was built for.
-- **Heard:** Marcel: "I work here."
+### 12. Family day · 1:30 · demo hall
+- Flags, children, officials. The daughter came on the family-day bus and sits beside an
+  empty chair marked DAD. The boss puts a sticker on a dummy; the robot boxes it. Applause.
+- The four walk in. The boss smiles and shows the deal. Press, and go home. The hall waits.
 
-### 15. Four-body solution · 1:45
-- **What:** the truck scene repeated, on purpose this time. Broth fogs the scanner. Windman
-  lifts the unit off the floor; Primm, clear of its steel, tips it with two blades and a
-  borrowed piece of ceiling. Marcel grows through the low ceiling and pins it down.
-- **Turn:** they win as four, with nobody merged.
-- **Heard:** all four sound effects, no words.
+### 13. The sticker · 0:45
+- Marcel shrinks and is gone. A second later his sticker is on the boss. "I am a person!"
+  The robot takes out a box. "I work here!"
+- **We must understand:** the officials nearly bought this.
 
-### 16. Two forms · 0:45
-- **What:** dust and daylight through the roof. Marcel lays AEGIS-3 and his own form side by
-  side on the officials' table.
-- **Turn:** what the company did now has witnesses.
-- **Heard:** Marcel: "This one is closed. This one is me."
+### 14. ALL · 2:30
+- From the box the boss hits a button: ALL. The tablecloths fall and a hundred robots start
+  to label everyone.
+- Steam blinds the robots, and Windman too, so Primm leads him by the hand. Windman blows the
+  robots into a heap, away from Primm. Clear of steel, Primm turns blue, goes through a wall
+  and pulls the main switch.
+- The ceiling falls towards the children. Marcel grows and holds it on his back.
 
-### 17. Closed · 0:45
-- **What:** seals on doors, boxes carried out, drones landing one by one. The Lunch Lady
-  serves the inspectors.
-- **Turn:** the corporation is over and the recall has no owner.
-- **Heard:** Narrator: "Grounds for immediate closure: soup in a laboratory." Lunch Lady:
-  "Sufficient." (E20)
+### 15. "Dad" · 1:00
+- He is afraid she will be afraid. She straightens the beret she does not have. He
+  straightens his, calms down and becomes his own height, with no machine.
 
-### 18. The name · 1:00
-- **What:** an official offers Marcel his papers, a pension, an ordinary life. Same sign-in
-  sheet as in scene 1. He looks at the three outside, leaves the badge, straightens the
-  beret.
-- **Turn:** he can have what he wanted and picks what he found.
-- **Heard:** Official: "Name?" He is already gone.
+### 16. Closed · 0:20
+- Seals on the doors. Official reason: soup in a laboratory. The Lunch Lady serves the
+  inspectors. "Sufficient."
 
-### 19. Crime Kickers · 0:45
-- **What:** the seized case file is labelled CRIME KICKERS. Elsewhere another company skips a
-  step. Four figures walk away from us in one direction, answering the end of E01.
-- **Turn:** they have a job.
-- **Heard:** Narrator: "Four people noticed this. This time for the same reason."
+### 17. Dinner, and a call · 1:45 · home, a scrapyard, far away
+- Everyone at one small table. On the fridge, her drawing: four figures kicking a robot, and
+  the words CRIME KICKERS.
+- In a scrapyard a broken robot blinks for the last time. We follow the spark over the sea
+  into a dark hall. One stripe lights up, then ten, then a thousand. A strange voice:
+  "Found them."
+- The phone rings. Marcel straightens his beret. Pho-boman puts the lid on the pot and takes
+  it with him.
+- **END OF PART ONE**
+
+## What has to be built
+
+| Kind | Ready | Missing |
+| --- | --- | --- |
+| Cast | Marcel/Tiebi, Windman, Primm, Pho-boman, the robot | Daughter, boss, Lunch Lady, a few plain people for the crowd |
+| Places | Lobby | Home, lab, street with café and truck, cold store, basement, rooftop, demo hall |
+| Effects | — | Spark, size change, phasing, frost, steam, wind sight, splitting silhouette |
+| Things | Badge | Sticker, box, bus, truck, ladle, photo, manual, drawing |
