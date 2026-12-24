@@ -281,6 +281,10 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | The signal's flight through the stratosphere over a map is accepted; the end of the film is "good, like it". |
 | 2026-12-24 | The 3D models of the daughter, the boss and the Lunch Lady approved. |
 | 2026-12-24 | The author wants proof by a real 3D clip before the rest is built. First clip shown: Family Day, 27 s (`crimekickersgen/film/scenes/s12.py`). Answer: right direction, but fix Marcel's hands at once; movement and faces are the weakest. Reworked: jointed hands, new faces for Marcel, a robot that grabs. Second version: **approved as the standard for the whole film**; the other scenes are to be built at this level. |
+| 2026-12-24 | Drafts of scene 1 (23 s, `out/film/s01_draft.mp4`) and scene 2 (32 s, `out/film/s02_draft.mp4`) accepted; both go to full quality. |
+| 2026-12-24 | The 3D places for the other scenes accepted (lab, kitchen, basement, cold store, street, vehicles, cafe, home). |
+| 2026-12-24 | **It is winter in the whole film:** snow on every street and roof, also where the storyboard shows summer. |
+| 2026-12-24 | The corporation has one front for the whole film: the door for people and the hatch for things stand side by side. |
 
 ## Next step
 
