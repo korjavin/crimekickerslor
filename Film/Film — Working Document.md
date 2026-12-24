@@ -258,6 +258,11 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | Scene 4 stays as drafted, with the monitor: the text on it is easy to read. The author is now reviewing the plot as a whole (`Фильм — Арка сюжета.md`). |
 | 2026-12-24 | Author's notes on the arc: the friends learn of the betrayal at the worst moment; Tiebi must do something to earn forgiveness; they bond by covering each other's weaknesses; family may be what makes Marcel's choice hard; Pho-boman "is not the smartest one". |
 | 2026-12-24 | **Main risk named by the author: will a viewer understand the story?** Motives, powers and weaknesses must be clear from the picture or the narration. Version 2 of the arc proposed in answer, not approved yet. |
+| 2026-12-24 | Marcel has a family (a daughter at least). At the end he comes home together with the team, instead of choosing the team over his old life. |
+| 2026-12-24 | "Dinner" is what Pho-boman wants, and the film ends with a dinner. |
+| 2026-12-24 | **Running time no longer matters**; showing things clearly does. |
+| 2026-12-24 | The badge's signal must be seen flying to the robot's head. The daughter's photo is in his wallet, not on the badge. |
+| 2026-12-24 | The finale of version 2 is rejected as unclear. The film must bring the Crime Kickers back as heroes and end on a cliffhanger. Version 3 proposed, not approved yet. |
 
 ## Next step
 
