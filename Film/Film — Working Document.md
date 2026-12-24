@@ -273,8 +273,11 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | Daughter: variant c, navy sweater and mustard skirt (`crimekickersgen/film/daughter/c.png`). Boss: variant a, thin with a fixed smile (`film/boss/a.png`). Lunch Lady: `film/lunchlady/a.png`. |
 | 2026-12-24 | Windman's side hair approved; his model is finished. |
 | 2026-12-24 | No fixed deadline, but the film should be ready soon. |
+| 2026-12-24 | The look of the scene 4 draft is approved for the whole film. |
+| 2026-12-24 | The storyboard of the whole film was watched up to about minute five: the story is right, with changes. The signal must be shown as a flight through the stratosphere over a map, not as a robot around the corner. The choice at Family Day feels forced and must be rethought. |
+| 2026-12-24 | The narrator's voice Ivan is dropped; a new one is to be chosen. |
 
 ## Next step
 
-A rough storyboard of the whole film with voices, to test whether it is understood; then
-the missing characters and places listed in [[Film — Scene List]].
+The storyboard is made (`crimekickersgen/film/board`, `out/film/board.mp4`). Now: the author's
+changes to it, then the missing places, effects and things listed in [[Film — Scene List]].
