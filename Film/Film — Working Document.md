@@ -285,8 +285,10 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | The 3D places for the other scenes accepted (lab, kitchen, basement, cold store, street, vehicles, cafe, home). |
 | 2026-12-24 | **It is winter in the whole film:** snow on every street and roof, also where the storyboard shows summer. |
 | 2026-12-24 | The corporation has one front for the whole film: the door for people and the hatch for things stand side by side. |
+| 2026-12-25 | Draft of scene 4 accepted, and the new narrator's voice ("detective") heard in scenes 2 and 4 and confirmed. All narrator lines are recorded again with it. |
+| 2026-12-25 | The author is away for a long time: the film is to be finished without further decisions. Open choices (shots, lengths, sounds, other voices, missing places) are made by Claude and logged here. |
 
 ## Next step
 
-The storyboard is made (`crimekickersgen/film/board`, `out/film/board.mp4`). The 3D clip of
-Family Day is approved as the standard. Now: the missing places, effects and things listed in [[Film — Scene List]].
+Drafts of scenes 1, 2 and 4 are accepted. Next: drafts of all other scenes, then the full-quality render,
+equal loudness, and the whole film in one file with a list of doubtful spots for the author.
