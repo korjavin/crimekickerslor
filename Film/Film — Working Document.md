@@ -250,6 +250,9 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | Windman's reference pictures approved (`film/windman/views/`): clean-shaven, red knot at the back of the bandage. |
 | 2026-12-24 | Pho-boman's reference pictures approved (`film/phoboman/views/`), including six expressions made of noodles and a leaf. |
 | 2026-12-24 | The security desk (scene 4) looks like variant b: one warm lamp over the desk, blue night around it (`film/sets/lobby/b.png`). |
+| 2026-12-24 | The 3D set of the security desk approved. |
+| 2026-12-24 | GD-RTV-02's 3D model and walk approved. |
+| 2026-12-24 | Scene 4, first draft (51 s): the author likes the style. Not rendered in full quality: the author is not sure the scene belongs in the plot. **Plot first, then production of scenes.** |
 
 ## Next step
 
