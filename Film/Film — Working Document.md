@@ -270,6 +270,9 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | **Version 3 of the arc accepted as the base for production.** Time is short: work in this direction and correct later. |
 | 2026-12-24 | The finale with the sticker on the boss: yes. The name Crime Kickers comes from the daughter's drawing. The cliffhanger with the flying signal stays; the audience will tell. |
 | 2026-12-24 | At home there is only the daughter, nobody else. |
+| 2026-12-24 | Daughter: variant c, navy sweater and mustard skirt (`crimekickersgen/film/daughter/c.png`). Boss: variant a, thin with a fixed smile (`film/boss/a.png`). Lunch Lady: `film/lunchlady/a.png`. |
+| 2026-12-24 | Windman's side hair approved; his model is finished. |
+| 2026-12-24 | No fixed deadline, but the film should be ready soon. |
 
 ## Next step
 
