@@ -79,7 +79,7 @@ itself is not reviewed yet. Fourteen scenes and a last shot, about ten minutes. 
 
 ### 9. Four walls · 0:35
 - Inside: he snaps the fan and sees four walls, nothing beyond. The box is carried off.
-- Outside: three friends in the dark, blind without him. The boss runs, and hits a shelf.
+- Outside: three friends follow the squeak of the wheels in the dark and lose it at a crossing. The boss runs, and hits a shelf.
 - **We must understand:** everyone is lost without the others, the boss too.
 
 ### 10. Asking · 1:05
@@ -90,7 +90,8 @@ itself is not reviewed yet. Fourteen scenes and a last shot, about ten minutes. 
 - **We must understand:** for the first time his wind asks for help, and he takes the hand himself.
 
 ### 11. The last three notes · 0:55
-- The robot turns; from the aerial a spark. On the beach thousands of stripes turn to the warehouse.
+- The robot turns; from the aerial a spark. On the beach robots with seaweed and a crab come out of
+  the surf and turn to the warehouse.
 - They find the boss in a corner. He looks at the empty box: that is what he would do. Windman holds out a hand: "It is dark. Hold on."
 - The smile goes. He whistles all eight notes, very quietly. His lips shake. Nobody outside can hear that.
 - **We must understand:** kindness got the tune, but it is too quiet.
@@ -99,7 +100,7 @@ itself is not reviewed yet. Fourteen scenes and a last shot, about ten minutes. 
 - Windman blows into a pipe: one clear note. The other pipes are full of ice. Only Pho-boman's steam can melt it, and steam blinds Windman.
 - While he can still see he lifts tiny Marcel to the aerial. Then he says it himself: "Boil."
 - The lines go out. Ice runs. Primm guides the hand with the fan from pipe to pipe. The gate breaks. The whole warehouse plays eight notes.
-  Marcel throws the switch, a spark goes up, and the stripes go out row by row.
+  The microphone on the aerial trembles, Marcel throws the switch, a spark goes up, and the stripes go out row by row.
 - **We must understand:** he chose to be blind, because he trusts them.
 
 ### 13. The empty box · 0:35

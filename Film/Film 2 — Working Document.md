@@ -22,3 +22,5 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Decided alone | It is still winter and the same evening as the end of film one. |
 | 2026-12-25 | Decided alone | The warehouse robot wears ear protectors, so the tune does not stop it. |
 | 2026-12-25 | Decided alone | The tune has eight notes, everybody stops after five. In the last shot a ninth is added. |
+| 2026-12-25 | Decided alone, after Neon's review | A microphone on the aerial hears the organ, then the spark flies. The friends lose the box at a crossing. The lift in scene 5 stays very short. |
+| 2026-12-25 | Shown to the author | Storyboard: 66 shots, 5:43, https://youtu.be/PRabLWs9-CU (unlisted). Waiting for a yes before any 3D. |
