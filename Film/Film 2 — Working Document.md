@@ -41,3 +41,5 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Decided alone | Scene 8: everybody turns at the robot's heavy steps, and the robot lifts Windman in the picture, so that no cut is unexplained. The camera ends on the box that jumps. |
 | 2026-12-25 | Shown to the author | Pilot scene 8 (41 s, with sound), warehouse and harbour. Waiting for a yes before the other scenes. |
 | 2026-12-25 | Author | **Pilot scene 8, warehouse and harbour accepted.** Go on with all other scenes as half-size drafts. The night harbour gets darker, its lamps warmer. |
+| 2026-12-25 | Author | Away for five to six hours: finish the film alone, decide what is needed. |
+| 2026-12-25 | Decided alone | Rendered straight in full size (1080p costs only a quarter more than half size); no draft round. Six agents build scenes at once, one Blender renders. |
