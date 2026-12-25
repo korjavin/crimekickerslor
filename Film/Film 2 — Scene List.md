@@ -79,6 +79,7 @@ itself is not reviewed yet. Fourteen scenes and a last shot, about ten minutes. 
   the box: "You are not an item. You are just bad." The boss climbs out and promises everything.
 - "Your breath is shaking." Too late: the robot is here. "Box. Empty." The three friends look at the robot. Behind them the boss
   pats Windman's back, and the sticker stays there. **Nobody sees it, only we do.**
+  He says nothing about it, or the others would hear: he steals away, and the robot finds the sticker by itself. "Item."
 - **We must understand:** he saved himself with the rule, and Windman was the only one who knew.
 
 ## 3. The hand

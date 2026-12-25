@@ -31,3 +31,7 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Decided alone | The boss still says "Marcel", and Tiebi corrects him. |
 | 2026-12-25 | Decided alone | All nine points of the blind viewer are mended in the second storyboard. The boss whistles every note at the organ. |
 | 2026-12-25 | Shown to the author | Second storyboard: 77 shots, 6:34, https://youtu.be/hr-SyubQrbo (unlisted). Waiting for a yes before any 3D. |
+| 2026-12-25 | Author | **Second storyboard accepted**: "very good, the rest is fine, like it". One change: the boss does not say "Take him!", the others would hear. The robot takes Windman because of the sticker. |
+| 2026-12-25 | Author | Draft videos stay on YouTube, do not ask to delete them. |
+| 2026-12-25 | Decided alone | The voices heard in the storyboard (teacher Alice, newsreader Daniel, "Tybee") count as accepted with it. |
+| 2026-12-25 | Decided alone | 3D begins with the warehouse, the harbour and beach, fingers and shadows. Pilot scene: 8, the boss and the sticker. |
