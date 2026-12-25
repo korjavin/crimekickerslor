@@ -298,9 +298,9 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-25 | Fix 1: the robot carries the box out of the door, Windman runs after it to the doorway. Narrator: "The box was made for one. It would come back for the others." Scene 9: Windman "You called it here." Marcel, his badge on the table: "I wanted to go home." Windman: "He came back for you.", and he goes. |
 | 2026-12-25 | Fix 2: when they let the light go, the machine flashes, dies and spits out the last soup; the wave takes their feet away, they fall on their backs hand in hand. Silence, Marcel and Pho-boman are frightened, then Primm giggles. |
 | 2026-12-25 | Author on the second version: "much, much better". It is on the Crime Kickers channel with English subtitles; on 2026-12-25 YouTube shows it as public (`film/subtitles.py` makes them from the finished film). |
+| 2026-12-25 | Author: the public version is **final** and will not be uploaded again. Known small flaws: fingers and shadows. What was learned is in the skill `make-film` for the next film. |
 
 ## Next step
 
-The film is finished: 17 scenes, 11:09 (second version), 1920x1080, `out/film/film.mp4` in the code repository folder (not in git).
-The author has watched it. One scene is rendered again with `film/film.py <work dir> <out dir> <scene>`,
-which also joins the film again. The film is not published without the author.
+The film is finished and final: 17 scenes, 11:09, public at https://youtu.be/Bwq8cD5vGCU. Nothing more is planned for it.
+The next film starts with the skill `.claude/skills/make-film/`.

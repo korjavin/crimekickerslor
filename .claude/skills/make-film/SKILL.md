@@ -1,0 +1,117 @@
+---
+name: make-film
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and every trap met on the first film.
+TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
+DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
+---
+
+# Make a film
+
+The first film (25 December 2026, 17 scenes, 11:09) took about a day of work and proved this method. The author's verdict on the second version: "much, much better",
+and after the premiere: good as a whole, small flaws in **fingers** and **shadows**.
+
+- **Code:** `../crimekickersgen/film/` (sibling of this vault). Heroes, places, effects, scenes and sounds are all code or small files in git.
+- **Story and decisions:** `Film/` in this vault. `Film/Film — Working Document.md` holds the decision log of film one.
+- **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
+- **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
+- Talk to the author in Russian, short, result first. The film itself is in English.
+
+## What matters most
+
+1. **Will a viewer understand it?** This is the author's main worry, above beauty. Both big corrections after the finished film were story holes, not picture faults.
+2. **Every cut must be earned.** For each cut ask: who left, how, and why? How did they get into this position? If the answer is only in our heads, a shot is missing.
+   Film one failed here twice: a robot took a hero and suddenly his friend was walking away; two heroes merged and suddenly lay on the floor.
+3. **A cause is shown, not told.** The signal had to be seen flying from the badge over the city into the robot's head. "A robot comes round the corner" was not clear.
+4. **Real movement.** Heroes act. No slide show of stills, no AI-generated video (characters change from clip to clip).
+5. **Plot before polish.** The author stopped the work on a nice scene because the plot was not settled. Do not build scenes for an unapproved story.
+6. **Everything is reusable.** Prefer a tool or a hero in the kit to one-off work. Free and our own before paid.
+
+## Working with the author
+
+- Generate, show, get a yes, go on. Show variants a / b / c, name your favourite, and ask one decision per question.
+- Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`.
+- Whole videos go to YouTube, never as files in the chat. Clips on a page: about 10 MB at most.
+- Show a **moving clip with sound** early. The author cannot judge the engine by stills, and asked for a real clip as proof.
+- The author looks first at hands, then faces, then the walk. Check these yourself before showing.
+- Log every decision the same day in the film's working document, and write "Decided alone" when nobody was asked. A choice such as winter or summer belongs to the whole film: ask once, early.
+- When the author is away: decide, take the simpler version, log it, do not stop. End with an honest list of doubtful spots.
+- Commit and push after every accepted step, both repos, only your own files. **Both repos are public:** no keys, e-mails, home paths. Other changed files there belong to the author.
+- ElevenLabs may be used freely and should be. **Any other paid service: ask first.** Keys only from stash (skill `stash`), never printed.
+- Only the author makes a video public. You upload as unlisted.
+
+## The road, step by step
+
+Each step ends with something the author has seen. Steps marked ✋ need a yes, unless the author has said to go on alone.
+
+### 0. Set up
+- Look at the branches and `git status` of both repos. Film one lives on branch `film` in both; its main branches do not have it unless somebody merged it.
+- Tag the code of the last film before you touch shared files (`kit.py`, `motion.py`, heroes): a change there changes old scenes when they are rendered again.
+- **The tools know only one film.** `film.py` (`SCENES`), `subtitles.py`, `board/shots.py`, `scenes/`, `sound/board/` and `out/film/` belong to film one. Give the new film its own
+  name in all of these first, without breaking film one's code. This is not built yet.
+- Check the disk: a full-size scene takes gigabytes until its clip is made. Keep 20 GB free.
+- Look at "Improve before the next film" below, and offer the author the first points.
+
+### 1. Plot ✋
+- One lead with one want. One line for the whole film. A main question that the end answers.
+- Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
+- Every scene gets a line **"We must understand: …"**. It is the test for the storyboard, the scene and the final check.
+- Choose three or four **signs** that carry the story without words. Show each first as a joke, later in earnest. Film one: the sticker, the signal, the size, the steel.
+- Show a power and its weakness before the story needs them.
+- What did not work: turns that happen by reading a document; a forced moral choice; a signature that defeats a corporation; several separate beginnings.
+- Canon questions go to the author. Film-only facts are logged as film-only.
+
+### 2. Storyboard with sound ✋
+- `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
+- This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
+- Suggested, not tried yet: give the pictures and lines to an agent that does not know the plot, let it retell the story, and mend what it gets wrong.
+
+### 3. Voices ✋
+- `voice.py` gives the sound and the time of every letter, which moves the mouth. Lengths of lines set the lengths of shots, so voices come **before** scenes.
+- Let the author hear voices with real lines. `audition.py` makes new narrators from a description. The narrator of film one is the "tired detective" (id in `board/shots.py`, `N`); the author rejected "Ivan".
+- When a voice changes, record **all** its lines again at once and search for leftovers. The old narrator stayed in some scenes, and the author noticed.
+- Narrator: dry, short, one or two sentences. He explains what a picture cannot, and never repeats what we see.
+
+### 4. Heroes and places ✋
+- What exists: heroes `tiebi, windman, primm, phoboman, rtv02, daughter, boss, lunchlady, children` in `heroes/`; places in `sets/`; `things.py`, `fx.py`, music and sounds in `sound/`. List them before making anything new.
+- New hero: reference pictures (front, side, back) → ✋ → model in code → sheet from all sides beside the reference → walk clip → ✋. Agents can do heroes and places in parallel.
+
+### 5. One pilot scene ✋
+- Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard.
+
+### 6. All scenes as half-size drafts ✋
+- One file per place in a scene (`scenes/s10_two.py`). Newer files are better examples than old ones: `s16_front.py`, `s10_two.py`, with `s09_common.py` and `s07_people.py`.
+- Stills first, then the whole scene in half size, then a sheet of every 12th frame that you look at yourself.
+- Watch the half-size film in order: story, clothes, light, time of day, who holds what, sound. Faults between scenes are only seen here.
+
+### 7. Full size
+- `python3 film/film.py <work dir> <out dir> [half] [scene …]`, in the background. It resumes, runs three Blenders, levels the sound, joins the film and deletes used frames.
+- Film one: 0.5 s a frame for a simple picture, about 2 s and more for rich ones; the whole film needs a night, one scene 15 to 60 minutes.
+- It compares only the scene's own scripts. After a change in the kit or a hero, delete the clips that must be made again.
+
+### 8. Check, then subtitles
+- With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
+- `$B subtitles.py <out dir> <out.srt>` finds every line in the finished film. Read its list "not heard anywhere".
+- `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
+  It finds the flap of cloth that covered a face for one frame, which a sheet of every 12th frame misses. A very short word ("No.") may be reported as not heard.
+- Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
+
+### 9. YouTube ✋
+- `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
+- Subtitles: the author adds the `.srt` in YouTube Studio (Subtitles → Upload file → With timing). Our key may not do it.
+- After notes: change the scene, draft, look, full size, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
+
+### 10. Close
+- Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
+- **Add what you learned to this skill.** Correct what is no longer true.
+
+## Improve before the next film
+
+The first two come from the author.
+
+1. **Fingers.** They pass through things or do not close well. Look at `hands.py` and the grips in `things.WAYS`; the thumb of the robot does not move at all.
+2. **Shadows.** Ragged or jumping where two things nearly touch (coat on trousers, straps). `primm.clean_shadows` and `rtv02.crisp` are two separate cures that disturb each other; one shared cure belongs in `kit.py`.
+3. The tools for more than one film (step 0).
+4. Render again only the frames that changed. Now one bad second costs the whole scene.
+5. Measure where the 2 seconds a frame go, before any attempt to speed up.
+6. Background people hardly react. Snowflakes close to the camera look like white balls (film one, 6:50).
+7. Helpers that live in scene or hero files and belong in the kit: `s09_common.py`, `s07_people.py`, and `soften / ribbon / square / along` in `heroes/primm.py`.
