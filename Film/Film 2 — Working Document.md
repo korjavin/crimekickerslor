@@ -40,3 +40,4 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Decided alone | Warehouse: gate, aerial and organ stand together at one end. In shot 208f the box carries no sticker, because the only one is on Windman's back. |
 | 2026-12-25 | Decided alone | Scene 8: everybody turns at the robot's heavy steps, and the robot lifts Windman in the picture, so that no cut is unexplained. The camera ends on the box that jumps. |
 | 2026-12-25 | Shown to the author | Pilot scene 8 (41 s, with sound), warehouse and harbour. Waiting for a yes before the other scenes. |
+| 2026-12-25 | Author | **Pilot scene 8, warehouse and harbour accepted.** Go on with all other scenes as half-size drafts. The night harbour gets darker, its lamps warmer. |
