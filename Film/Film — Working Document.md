@@ -297,9 +297,10 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-25 | Author, after watching: two weak moments. (1) The robot takes Primm and suddenly Windman is leaving; nobody shows the robot go or why Windman goes. (2) Windman and Primm merge and suddenly lie on the floor. |
 | 2026-12-25 | Fix 1: the robot carries the box out of the door, Windman runs after it to the doorway. Narrator: "The box was made for one. It would come back for the others." Scene 9: Windman "You called it here." Marcel, his badge on the table: "I wanted to go home." Windman: "He came back for you.", and he goes. |
 | 2026-12-25 | Fix 2: when they let the light go, the machine flashes, dies and spits out the last soup; the wave takes their feet away, they fall on their backs hand in hand. Silence, Marcel and Pho-boman are frightened, then Primm giggles. |
+| 2026-12-25 | Author on the second version: "much, much better". It is on the Crime Kickers channel, unlisted, with English subtitles (`film/subtitles.py` makes them from the finished film). |
 
 ## Next step
 
 The film is finished: 17 scenes, 11:09 (second version), 1920x1080, `out/film/film.mp4` in the code repository folder (not in git).
-Next: the author watches it and says what to correct. One scene is rendered again with `film/film.py <work dir> <out dir> <scene>`,
+The author has watched it. Next: the author decides when it becomes public. One scene is rendered again with `film/film.py <work dir> <out dir> <scene>`,
 which also joins the film again. The film is not published without the author.
