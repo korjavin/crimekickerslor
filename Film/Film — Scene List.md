@@ -93,7 +93,8 @@ Marcel and his daughter hand in hand. Seen in 4 and 10.
 ## 3. Forgiveness
 
 ### 9. Alone · 1:15 · street, lobby, basement stairs
-- Windman walks away. Pho-boman leaves Marcel a bowl of soup and follows.
+- The robot has carried Primm away. Windman, in the doorway: "You called it here." Marcel: "I wanted to
+  go home." Windman: "He came back for you." He walks away. Pho-boman leaves Marcel a bowl of soup and follows.
 - Marcel eats it, gets up and goes in. By the machine hangs a cheerful picture manual, as on
   a plane: two figures become one robot, two go into the bin. He recognises all four.
 - **We must understand:** what "return" really means, and that he goes anyway.
@@ -104,7 +105,7 @@ Marcel and his daughter hand in hand. Seen in 4 and 10.
   cannot hold the machine alone.
 - Windman and Pho-boman are in the doorway and saw it. Soup floods the machine. Windman takes
   Primm's hand and the two start to become one silhouette. They undo the silhouette, not the
-  hands.
+  hands. The machine dies and its last wave of soup throws them on their backs; silence, then laughter.
 - **We must understand:** he gave up his wish for them, and they stay two by choice.
 
 ### 11. What do you want? · 1:15 · rooftop before dawn
