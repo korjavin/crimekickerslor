@@ -8,11 +8,11 @@ DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no fi
 # Make a film
 
 The first film (25 December 2026, 17 scenes, 11:09) took about a day of work and proved this method. The author's verdict on the second version: "much, much better",
-and after the premiere: good as a whole, small flaws in **fingers** and **shadows**.
+and after the premiere: good as a whole, small flaws in **fingers** and **shadows**. The second film (15 scenes) was made the same day with the same method.
 
 - **Code:** `../crimekickersgen/film/` (sibling of this vault). Heroes, places, effects, scenes and sounds are all code or small files in git.
 - **Story so far:** `Film/Series/`. Read `Сериал — Начать здесь.md` (world, heroes, signs, the author's taste) and the file of the last part first. For the plot you need nothing else from the vault.
-- **Decisions:** `Film/Film — Working Document.md` holds the decision log of film one. A new film gets its own working document.
+- **Decisions:** `Film/Film — Working Document.md` (film one), `Film/Film 2 — Working Document.md`. A new film gets its own working document.
 - **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
 - **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
 - Talk to the author in Russian, short, result first. The film itself is in English.
@@ -47,8 +47,8 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 0. Set up
 - Look at the branches and `git status` of both repos. Film one lives on branch `film` in both; its main branches do not have it unless somebody merged it.
 - Tag the code of the last film before you touch shared files (`kit.py`, `motion.py`, heroes): a change there changes old scenes when they are rendered again.
-- **The tools know only one film.** `film.py` (`SCENES`), `subtitles.py`, `board/shots.py`, `scenes/`, `sound/board/` and `out/film/` belong to film one. Give the new film its own
-  name in all of these first, without breaking film one's code. This is not built yet.
+- **The tools know films by name.** Film two is the word `two`: `film.py` (`TWO`), `subtitles.py`, `board/shots_two.py`. Ids and scene files of film N start with N (`205a`, `s205_dark.py`),
+  so pictures, voices and clips of all films lie side by side. Add film three in the same way.
 - Check the disk: a full-size scene takes gigabytes until its clip is made. Keep 20 GB free.
 - Look at "Improve before the next film" below, and offer the author the first points.
 
@@ -65,7 +65,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 2. Storyboard with sound ✋
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
-- Suggested, not tried yet: give the pictures and lines to an agent that does not know the plot, let it retell the story, and mend what it gets wrong.
+- **Blind viewer:** give the pictures and lines to an agent that does not know the plot and let it retell the story. In film two it found nine places to mend before any 3D.
 
 ### 3. Voices ✋
 - `voice.py` gives the sound and the time of every letter, which moves the mouth. Lengths of lines set the lengths of shots, so voices come **before** scenes.
@@ -80,21 +80,25 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 5. One pilot scene ✋
 - Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard.
 
-### 6. All scenes as half-size drafts ✋
-- One file per place in a scene (`scenes/s10_two.py`). Newer files are better examples than old ones: `s16_front.py`, `s10_two.py`, with `s09_common.py` and `s07_people.py`.
-- Stills first, then the whole scene in half size, then a sheet of every 12th frame that you look at yourself.
-- Watch the half-size film in order: story, clothes, light, time of day, who holds what, sound. Faults between scenes are only seen here.
+### 6. All scenes, full size at once
+- Film two skipped the half-size draft: 1080p costs only a quarter more. Stills in half size replace the draft. A half-size round is worth it only when the author wants to see a draft first.
+- One file per place in a scene. Best examples: `s205_dark.py`, `s208*.py`, `s210_hand.py`, `s212_organ.py`, with `two_common.py`.
+- Six agents built the scenes of film two in parallel, two to three neighbouring scenes each. They only write code and look at stills (`batch/still.sh`); one queue renders.
+- Render queue: `film/batch/run.sh <work>` in the background, **two of them**: two Blenders give about 1.4 frames a second together, three get slower (16 GB of memory).
+  A scene is ordered with `touch <work>/ready/205`. The queue makes a sheet of every 9th frame and packs the frames of finished scenes.
+- Look at every sheet yourself as soon as it is there. Bad range: `batch/redo.sh <work> <scene> <part> [first last]` renders only these frames.
+- Look at sheets in story order: clothes, light, time of day, who holds what. Faults between scenes are only seen here.
 
-### 7. Full size
-- `python3 film/film.py <work dir> <out dir> [half] [scene …]`, in the background. It resumes, runs three Blenders, levels the sound, joins the film and deletes used frames.
-- Film one: 0.5 s a frame for a simple picture, about 2 s and more for rich ones; the whole film needs a night, one scene 15 to 60 minutes.
-- It compares only the scene's own scripts. After a change in the kit or a hero, delete the clips that must be made again.
+### 7. Join
+- `python3 film/film.py <work dir> <out dir> two` levels the sound and joins the film. It renders again what is older than its own script, so do not touch a script after its last render.
+- After a change in the kit or a hero, order the scenes that must be made again.
 
 ### 8. Check, then subtitles
 - With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
 - `$B subtitles.py <out dir> <out.srt>` finds every line in the finished film. Read its list "not heard anywhere".
 - `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
   It finds the flap of cloth that covered a face for one frame, which a sheet of every 12th frame misses. A very short word ("No.") may be reported as not heard.
+- `$B sound_places.py <work dir> <out dir> [two]` compares the place of every sound with its plan. ffmpeg once mixed one clip 20 seconds off without an error; `join.py` again mends it. Run it after every join.
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
 ### 9. YouTube ✋
@@ -109,12 +113,9 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 
 ## Improve before the next film
 
-The first two come from the author.
+1. Background people hardly react. Snowflakes close to the camera look like white balls.
+2. Hands that change a thing over (cup, bowl) are the weakest moments: a hand passes a thing without a clear moment of letting go.
+3. Helpers that live in scene or hero files and belong in the kit: `s09_common.py`, `s07_people.py`, `two_common.py`, and `soften / ribbon / square / along` in `heroes/primm.py`.
+4. Nobody but the author hears the film before it is shown. We measure loudness and find words, not whether the sound is right.
 
-1. **Fingers.** They pass through things or do not close well. Look at `hands.py` and the grips in `things.WAYS`; the thumb of the robot does not move at all.
-2. **Shadows.** Ragged or jumping where two things nearly touch (coat on trousers, straps). `primm.clean_shadows` and `rtv02.crisp` are two separate cures that disturb each other; one shared cure belongs in `kit.py`.
-3. The tools for more than one film (step 0).
-4. Render again only the frames that changed. Now one bad second costs the whole scene.
-5. Measure where the 2 seconds a frame go, before any attempt to speed up.
-6. Background people hardly react. Snowflakes close to the camera look like white balls (film one, 6:50).
-7. Helpers that live in scene or hero files and belong in the kit: `s09_common.py`, `s07_people.py`, and `soften / ribbon / square / along` in `heroes/primm.py`.
+Done for film two: fingers close joint by joint until they touch, one shadow cure for all (`kit.clean_light`), the robot's thumb moves, missing frames only.

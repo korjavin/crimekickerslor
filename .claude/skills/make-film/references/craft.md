@@ -12,6 +12,7 @@ Paths are inside `crimekickersgen/film/`. The docstring at the top of each file 
 | `fx.py`, `spark.py`, `things.py` | steam, wind, soup, frost, phasing, snow; the signal; hand props and stickers |
 | `voice.py`, `sfx.py`, `music.py`, `picture.py` | ElevenLabs; each result is made once and kept |
 | `sheet.py`, `faces.py`, `set_view.py` | a hero from all sides; heads and hands close; a place |
+| `batch/` | render queue, stills in one sheet, redo of single frames |
 | `mix.py`, `join.py`, `film.py` | frames + sounds → part; parts → scene; scenes → film |
 | `subtitles.py`, `check.py`, `youtube.py` | after the film is joined |
 | `cut.py` | editing through FilmCraft, used for the storyboard. Never overwrite a `.fcproj` the author may have changed |
@@ -82,7 +83,7 @@ Without `jumps()` a cut becomes a glide. A scene must render in frame ranges and
 Keep a list per scene and check it across cuts: clothes, stickers, badge, swords, who holds what, where the box stands, time of day, weather. Faults of film one: swords that came back by themselves, a box that moved between stage and floor, night followed by sunset.
 
 ## Machine and shell
-- At most **three** Blenders in total, agents included. Count: `pgrep -f "MacOS/Blender -b" | wc -l` (capital B). `film.py` waits by itself.
+- At most **three** Blenders in total, agents included; two renders at once are the fastest. Count: `pgrep -f "MacOS/Blender -b" | wc -l` (capital B). `film.py` waits by itself.
 - System python3 has no numpy or pillow: use Blender's own Python, or `uv run --no-project --with numpy --with pillow python x.py`.
 - zsh: a glob without a match is an error. The shell goes back to the vault after each call: `cd` in every command.
 - Split long work into parallel parts and run it in the background. Wait for the notice; never read `tasks/*.output` by wildcard (a file once grew to 5 GB by reading itself).

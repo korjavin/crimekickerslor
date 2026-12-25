@@ -43,3 +43,11 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Author | **Pilot scene 8, warehouse and harbour accepted.** Go on with all other scenes as half-size drafts. The night harbour gets darker, its lamps warmer. |
 | 2026-12-25 | Author | Away for five to six hours: finish the film alone, decide what is needed. |
 | 2026-12-25 | Decided alone | Rendered straight in full size (1080p costs only a quarter more than half size); no draft round. Six agents build scenes at once, one Blender renders. |
+| 2026-12-25 | Decided alone | Scene 4: the tunnel is a real crawl, dark blue, with the bowl in the picture. Scene 5: the torch beam ends in a pool on the floor. |
+| 2026-12-25 | Decided alone | Last shot: the hall is dark and only the robot's stripe burns; the camera goes closer. |
+| 2026-12-25 | Decided alone | Scene 12: the second, nearly equal shot of the gate is gone; its "Now!" is spoken in shot 212fa. |
+| 2026-12-25 | Checked | Film joined: 6:59, 1080p, 15 scenes and a title. No black frames, no silence, −18 LUFS, every line found by speech recognition. Nobody has listened to it or watched it in motion yet. |
+| 2026-12-25 | Decided alone, after a blind viewer of the finished film | Scene 12: the steam is made of small puffs (it looked like boulders), and the camera goes close to tiny Tiebi while he pulls the lever. |
+| 2026-12-25 | Checked | ffmpeg once put the sounds of scene 12 about 20 s late; joined again, right now. The new check `sound_places.py` compares every sound with its plan. |
+| 2026-12-25 | Shown to the author | **Whole film**, 6:59: https://youtu.be/YG8TkYK6H24 (unlisted). Waiting for notes. |
+| 2026-12-25 | Open, from the blind viewer | The rule of the boxes in scene 6 is hard to read in stills; the names are hardly tied to the faces; it is not clear why the lunch lady knows where the boss is. |
