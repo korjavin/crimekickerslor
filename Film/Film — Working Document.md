@@ -287,7 +287,7 @@ canon, ask the author and log the answer; never resolve it silently.
 | 2026-12-24 | The corporation has one front for the whole film: the door for people and the hatch for things stand side by side. |
 | 2026-12-25 | Draft of scene 4 accepted, and the new narrator's voice ("detective") heard in scenes 2 and 4 and confirmed. All narrator lines are recorded again with it. |
 | 2026-12-25 | The author is away for a long time: the film is to be finished without further decisions. Open choices (shots, lengths, sounds, other voices, missing places) are made by Claude and logged here. |
-| 2026-12-25 | Decided alone: the film is 17 scenes, about 10:49, ending with the card "CRIME KICKERS / END OF PART ONE". No title at the start: the name first appears on the daughter's drawing. |
+| 2026-12-25 | Decided alone: the film is 17 scenes, 10:51, ending with the card "CRIME KICKERS / END OF PART ONE". No title at the start: the name first appears on the daughter's drawing. |
 | 2026-12-25 | Decided alone: Pho-boman thaws in the picture when the cold store opens (scene 5). |
 | 2026-12-25 | Decided alone: the orange box and the robot stand on the stage in 12b, 13c and 14a, but on the floor in the accepted clip of scene 12. The accepted clip stays as it is. |
 | 2026-12-25 | Decided alone: Primm does not draw the swords in 14d, so that they are on the back when they walk through the wall. |
@@ -297,5 +297,6 @@ canon, ask the author and log the answer; never resolve it silently.
 
 ## Next step
 
-All 17 scenes exist as drafts and are joined into one half-size film. Next: the full-quality render (`film/film.py`
-in the code repository), checks, and the list of doubtful spots for the author. The film is not published without the author.
+The film is finished: 17 scenes, 10:51, 1920x1080, `out/film/film.mp4` in the code repository folder (not in git).
+Next: the author watches it and says what to correct. One scene is rendered again with `film/film.py <work dir> <out dir> <scene>`,
+which also joins the film again. The film is not published without the author.
