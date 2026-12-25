@@ -35,3 +35,6 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Author | Draft videos stay on YouTube, do not ask to delete them. |
 | 2026-12-25 | Decided alone | The voices heard in the storyboard (teacher Alice, newsreader Daniel, "Tybee") count as accepted with it. |
 | 2026-12-25 | Decided alone | 3D begins with the warehouse, the harbour and beach, fingers and shadows. Pilot scene: 8, the boss and the sticker. |
+| 2026-12-25 | Decided alone | Fingers close joint by joint until they touch the thing. One shared cure for ragged shadows, `kit.clean_light`. The robot's thumb moves. |
+| 2026-12-25 | Decided alone | Film and subtitle tools take the word `two` for this film. |
+| 2026-12-25 | Decided alone | Warehouse: gate, aerial and organ stand together at one end. In shot 208f the box carries no sticker, because the only one is on Windman's back. |
