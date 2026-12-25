@@ -125,3 +125,17 @@ itself is not reviewed yet. Fourteen scenes and a last shot, about ten minutes. 
 | Places | Kitchen, front of the building, lab, dark hall | Warehouse (biggest work), harbour and beach, harbour road |
 | Effects | Wind sight, wind, steam, phasing, spark, size | Breath, thread of air, melting ice |
 | Sound | Voices, music tools | The tune itself: whistle, hum, organ |
+
+## To mend after the blind viewer (2026-12-25)
+
+An agent that did not know the plot retold the storyboard from pictures and lines. It understood the want and the change of Windman, the tune, "Box. Empty.", the blindness and the hand. It got lost here:
+
+1. **8, the sticker:** nobody saw how it got on Windman's back. Add a shot: the boss pats his back, the sticker stays.
+2. **9, the box:** orange when it closes, cardboard when he breaks out. It must be the same orange box. Add a shot of the robot carrying it off and putting it between steel shelves.
+3. **11, the boss:** his turn is too sudden. Before the hand, show him alone in the dark and afraid; he runs and finds no way out.
+4. **12, the boss:** he disappears. He must be needed: he whistles each note quietly, Windman gives it to the pipes.
+5. **13, the sticker:** show Windman taking it off his own back.
+6. **2, the stripe:** first the whole robot, then close, so that we know what we look at.
+7. **6, the ladle:** kettle and ladle change places between shots. The ear protectors need one clear look.
+8. **5, the aerial and the pipes:** one clear look each, because scene 12 needs them.
+9. **15, the last hall:** the marks on the floor are not read as places where robots stood. One robot must still stand there, with its stripe on.

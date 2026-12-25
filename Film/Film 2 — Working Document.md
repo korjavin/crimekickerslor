@@ -24,3 +24,4 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Decided alone | The tune has eight notes, everybody stops after five. In the last shot a ninth is added. |
 | 2026-12-25 | Decided alone, after Neon's review | A microphone on the aerial hears the organ, then the spark flies. The friends lose the box at a crossing. The lift in scene 5 stays very short. |
 | 2026-12-25 | Shown to the author | Storyboard: 66 shots, 5:43, https://youtu.be/PRabLWs9-CU (unlisted). Waiting for a yes before any 3D. |
+| 2026-12-25 | Decided alone, after a blind viewer (Helium) | Nine places in the storyboard to mend, listed at the end of the scene list. Mend them together with the notes of the author. |
