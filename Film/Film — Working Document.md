@@ -7,7 +7,9 @@ status: active
 
 # Film — Working Document
 
-**Start here in a new session.** This note carries enough context to work on the film
+> **A new film starts from [[Сериал — Начать здесь]].** This note is the history of film one.
+
+**Written as the start of film one.** This note carries enough context to work on the film
 without re-reading the vault. Open other notes only when a step needs them (see
 [Reading map](#reading-map)). Record every author decision in the
 [Decision log](#decision-log).
@@ -303,4 +305,4 @@ canon, ask the author and log the answer; never resolve it silently.
 ## Next step
 
 The film is finished and final: 17 scenes, 11:09, public at https://youtu.be/Bwq8cD5vGCU. Nothing more is planned for it.
-The next film starts with the skill `.claude/skills/make-film/`.
+The next film starts from [[Сериал — Начать здесь]] and the skill `.claude/skills/make-film/`.

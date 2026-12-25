@@ -11,7 +11,8 @@ The first film (25 December 2026, 17 scenes, 11:09) took about a day of work and
 and after the premiere: good as a whole, small flaws in **fingers** and **shadows**.
 
 - **Code:** `../crimekickersgen/film/` (sibling of this vault). Heroes, places, effects, scenes and sounds are all code or small files in git.
-- **Story and decisions:** `Film/` in this vault. `Film/Film — Working Document.md` holds the decision log of film one.
+- **Story so far:** `Film/Series/`. Read `Сериал — Начать здесь.md` (world, heroes, signs, the author's taste) and the file of the last part first. For the plot you need nothing else from the vault.
+- **Decisions:** `Film/Film — Working Document.md` holds the decision log of film one. A new film gets its own working document.
 - **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
 - **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
 - Talk to the author in Russian, short, result first. The film itself is in English.
@@ -52,6 +53,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
+- Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the two series files as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
 - Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
 - Every scene gets a line **"We must understand: …"**. It is the test for the storyboard, the scene and the final check.
@@ -102,6 +104,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 
 ### 10. Close
 - Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
+- **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how).
 - **Add what you learned to this skill.** Correct what is no longer true.
 
 ## Improve before the next film
