@@ -1,19 +1,20 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and every trap met on the first film.
-TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and every trap met on the first two films.
+TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
 
 # Make a film
 
 The first film (25 December 2026, 17 scenes, 11:09) took about a day of work and proved this method. The author's verdict on the second version: "much, much better",
-and after the premiere: good as a whole, small flaws in **fingers** and **shadows**. The second film (15 scenes) was made the same day with the same method.
+and after the premiere: good as a whole, small flaws in **fingers** and **shadows**. The second film (15 scenes, 6:59) took one more day; the author after watching: "great".
 
 - **Code:** `../crimekickersgen/film/` (sibling of this vault). Heroes, places, effects, scenes and sounds are all code or small files in git.
-- **Story so far:** `Film/Series/`. Read `Сериал — Начать здесь.md` (world, heroes, signs, the author's taste) and the file of the last part first. For the plot you need nothing else from the vault.
+- **Story so far:** `Film/Series/`. Read, in this order, `Сериал — Начать здесь.md` (world, heroes, signs, the author's taste), `Сериал — Факты.md` (what must not be broken: looks, limits of powers, where every thing is now, open questions) and the file of the last part. Exact words of the films: `Часть N — реплики.md`; pictures in order: `Часть N — кадры.jpg`. For the plot you need nothing else from the vault.
 - **Decisions:** `Film/Film — Working Document.md` (film one), `Film/Film 2 — Working Document.md`. A new film gets its own working document.
 - **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
+- **Film two** is at https://youtu.be/YG8TkYK6H24, uploaded as unlisted. Its film, subtitles and scene clips are in `crimekickersgen/out/film2/` on the author's Mac only (not in git).
 - **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
 - Talk to the author in Russian, short, result first. The film itself is in English.
 
@@ -26,6 +27,8 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 4. **Real movement.** Heroes act. No slide show of stills, no AI-generated video (characters change from clip to clip).
 5. **Plot before polish.** The author stopped the work on a nice scene because the plot was not settled. Do not build scenes for an unapproved story.
 6. **Everything is reusable.** Prefer a tool or a hero in the kit to one-off work. Free and our own before paid.
+7. **The lore is a test, not a memory.** Check the plot and then the storyboard line by line against `Сериал — Факты.md`. A conflict goes to the author; it is never solved silently.
+8. **The deciding action fills the picture.** In film two tiny Tiebi pulled the lever that saves everybody, and a fresh viewer did not see it until the camera went close.
 
 ## Working with the author
 
@@ -45,31 +48,37 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 Each step ends with something the author has seen. Steps marked ✋ need a yes, unless the author has said to go on alone.
 
 ### 0. Set up
-- Look at the branches and `git status` of both repos. Film one lives on branch `film` in both; its main branches do not have it unless somebody merged it.
+- Look at the branches and `git status` of both repos. Both films and this skill live on branch `film` in both repos; the main branches do not have them unless somebody merged them.
 - Tag the code of the last film before you touch shared files (`kit.py`, `motion.py`, heroes): a change there changes old scenes when they are rendered again.
 - **The tools know films by name.** Film two is the word `two`: `film.py` (`TWO`), `subtitles.py`, `board/shots_two.py`. Ids and scene files of film N start with N (`205a`, `s205_dark.py`),
-  so pictures, voices and clips of all films lie side by side. Add film three in the same way.
+  so pictures, voices and clips of all films lie side by side. Add film three in the same way: `THREE` in `film.py`, `shots_three.py`, ids `3xx`, and the word `three` in every tool that knows `two` (`grep -n '"two"' *.py board/*.py`).
+- **Tag the finished film** in the code repo (`film-one`, `film-two`).
+- Keep the work folder of the render where it survives (`crimekickersgen/out/`, git-ignored), not in a scratch folder.
 - Check the disk: a full-size scene takes gigabytes until its clip is made. Keep 20 GB free.
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
-- Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the two series files as its brief.
+- Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the introduction, the facts and the last part as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
 - Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
 - Every scene gets a line **"We must understand: …"**. It is the test for the storyboard, the scene and the final check.
 - Choose three or four **signs** that carry the story without words. Show each first as a joke, later in earnest. Film one: the sticker, the signal, the size, the steel.
 - Show a power and its weakness before the story needs them.
 - What did not work: turns that happen by reading a document; a forced moral choice; a signature that defeats a corporation; several separate beginnings.
+- Film two worked because one weakness (wind cannot look into a closed box) was the joke, the trap and the lesson. Look for such a knot.
+- Do not let a hero say aloud what the others must not hear, and ask of every line: who else is in the room?
 - Canon questions go to the author. Film-only facts are logged as film-only.
 
 ### 2. Storyboard with sound ✋
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
 - **Blind viewer:** give the pictures and lines to an agent that does not know the plot and let it retell the story. In film two it found nine places to mend before any 3D.
+- Check small things in every picture: bowls of people who still wait for soup are empty; who can see the sticker; which name each person uses.
 
 ### 3. Voices ✋
 - `voice.py` gives the sound and the time of every letter, which moves the mouth. Lengths of lines set the lengths of shots, so voices come **before** scenes.
 - Let the author hear voices with real lines. `audition.py` makes new narrators from a description. The narrator of film one is the "tired detective" (id in `board/shots.py`, `N`); the author rejected "Ivan".
+- An odd name is written for the voice as it sounds ("Tybee") and in subtitles as it is spelled ("Tiebi"): `subtitles.py` turns it back.
 - When a voice changes, record **all** its lines again at once and search for leftovers. The old narrator stayed in some scenes, and the author noticed.
 - Narrator: dry, short, one or two sentences. He explains what a picture cannot, and never repeats what we see.
 
@@ -78,7 +87,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - New hero: reference pictures (front, side, back) → ✋ → model in code → sheet from all sides beside the reference → walk clip → ✋. Agents can do heroes and places in parallel.
 
 ### 5. One pilot scene ✋
-- Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard.
+- Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard; in film two scene 8 (`s208_boss.py`).
 
 ### 6. All scenes, full size at once
 - Film two skipped the half-size draft: 1080p costs only a quarter more. Stills in half size replace the draft. A half-size round is worth it only when the author wants to see a draft first.
@@ -99,16 +108,19 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
   It finds the flap of cloth that covered a face for one frame, which a sheet of every 12th frame misses. A very short word ("No.") may be reported as not heard.
 - `$B sound_places.py <work dir> <out dir> [two]` compares the place of every sound with its plan. ffmpeg once mixed one clip 20 seconds off without an error; `join.py` again mends it. Run it after every join.
+- **Blind viewer of the finished film:** an agent that knows nothing gets the `.srt` and sheets with a still every 1.5 seconds, and retells the story. In film two it found steam that looked like boulders and the lever nobody saw. Check each of its picture complaints at full size: several were false.
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
 ### 9. YouTube ✋
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
 - Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
-- After notes: change the scene, draft, look, full size, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
+- Name: `Crime Kickers — Part Two`, the same pattern for every part. Drafts stay on YouTube.
+- After notes: change the scene, look at stills, render, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
 
 ### 10. Close
 - Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
-- **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how).
+- **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how) and `Сериал — Факты.md` (where every thing and person is now, new rules, new open questions).
+- Make the pages of words and pictures: `python3 film/lines.py <film.srt> "<vault>/Film/Series/Часть N — реплики.md" "Часть N: реплики" [two]`, and a sheet with ffmpeg (`-vf "fps=1/6,scale=320:-1,tile=7x10" -frames:v 1`).
 - **Add what you learned to this skill.** Correct what is no longer true.
 
 ## Improve before the next film
@@ -116,6 +128,9 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 1. Background people hardly react. Snowflakes close to the camera look like white balls.
 2. Hands that change a thing over (cup, bowl) are the weakest moments: a hand passes a thing without a clear moment of letting go.
 3. Helpers that live in scene or hero files and belong in the kit: `s09_common.py`, `s07_people.py`, `two_common.py`, and `soften / ribbon / square / along` in `heroes/primm.py`.
-4. Nobody but the author hears the film before it is shown. We measure loudness and find words, not whether the sound is right.
+4. A new viewer hardly connects names with faces: let somebody say each hero's name while we see that hero, early.
+5. A rule must be readable from the picture alone. The box that is never empty (scene 6) needed the narrator.
+6. If a person knows something important, show how. Nobody understood why the lunch lady knew where the boss was.
+7. Nobody but the author hears the film before it is shown. We measure loudness and find words, not whether the sound is right.
 
 Done for film two: fingers close joint by joint until they touch, one shadow cure for all (`kit.clean_light`), the robot's thumb moves, missing frames only.
