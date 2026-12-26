@@ -1,6 +1,6 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and every trap met on the first two films.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first three films.
 TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
@@ -76,6 +76,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 2. Storyboard with sound ✋
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
+- Follow one prop through the cut. Point to who holds it before and after each shot. If a second attempt teaches the same rule, try cutting it. In part three Primm stays down, the robots pass the box and Windman scans the route. Losing the box again cost nine seconds and made it look as if there were two boxes.
 - **Blind viewer:** give the pictures and lines to an agent that does not know the plot and let it retell the story. In film two it found nine places to mend before any 3D.
 - Check small things in every picture: bowls of people who still wait for soup are empty; who can see the sticker; which name each person uses.
 
@@ -102,9 +103,17 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at every sheet yourself as soon as it is there. Bad range: `batch/redo.sh <work> <scene> <part> [first last]` renders only these frames.
 - Look at sheets in story order: clothes, light, time of day, who holds what. Faults between scenes are only seen here.
 
+#### Contacts and cuts before review
+
+- For a handoff, find the last frame held by A alone, the shared grip and the first frame held by B alone. Drive the prop from the posed hands. Compare both proposed positions and angles at the switch. In `s310_tea.py` Primm holds the handle, Windman supports the base and the positions agree within 1 mm before Primm releases.
+- Check **every frame** around contact and release in the final camera. Every ninth frame can miss a hand crossing a face. If the view is ambiguous, inspect from the side to distinguish overlap from penetration. Check the path of wrists, elbows, feet and moving lids. In part three the fingers clear the carton before the flaps close. On the way out Tiebi holds on until his boots touch snow.
+- Check the last second of one scene together with the first second of the next. Match poses, screen direction and hand occupancy. If someone changes sides, show the crossing or establish the new angle. In 308–309 we had to show Primm getting up beside Windman and Pho-boman approaching.
+- Inspect a short clip at normal speed and in slow motion when playback is available. If working from stills, use consecutive frames from the joined video and say what remains unverified. A blind retelling tests comprehension. It can miss a bad grip.
+
 ### 7. Join
 - `python3 film/film.py <work>/work <work>/out three` (the queue keeps frames in `<work>/work` and clips in `<work>/out`; `three` names the film) levels the sound and joins the film. It renders again what is older than its own script, so do not touch a script after its last render.
 - After a change in the kit or a hero, order the scenes that must be made again.
+- For a partial render, follow `film/batch/README.md`. Check the decoded audio length and cue positions across the first restored frame. Keep the video filter separate from the audio mix in `mix.py`. A change between RGB and RGBA once restarted the sound while the reported track lengths still matched.
 
 ### 8. Check, then subtitles
 - With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
@@ -120,6 +129,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
 - Name: `Crime Kickers — Part Two`, the same pattern for every part. Drafts stay on YouTube.
 - After notes: change the scene, look at stills, render, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
+- Match notes to the action in the version the author saw. After shortening a scene, update the board, dialogue cues and scene list, regenerate subtitles from the new master and give the author the **new** review times. Check that YouTube reports processing succeeded and captions available.
 
 ### 10. Close
 - Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
