@@ -54,3 +54,24 @@ The full board is under review. Helium received only seven contact sheets and th
 | 2026-12-26 | Decided alone | Use the existing kit and 24 fps voices. Render full size after checking poses at half size. Overlap the pilot and other scenes to use the available time. Keep all review clips local. |
 
 The third animatic runs 7,335 frames (5:05.625). The changed rescue begins at 2:10 and the hook at 4:51. The local review copy is `out/film3/review-v3.mp4`. Work, packed frames, sheets and full-size scene clips are under `out/film3/render/` in the code repository.
+
+## Production decisions · 2026-12-26
+
+| Scene | Decision made during the author's absence | Check on return |
+| --- | --- | --- |
+| 301–303 | Keep one carton in view through the relay. The new route appears on a dark display in blue. Let the audience see the bootprints before the handoff. | Can you follow the same package from the shore to the boat? |
+| 304–305 | Light travels from the touching fingers. Build the carrier from the boots up, then keep the blue visor as a way to follow our pair among identical machines. | Does the reunion feel good before the machine takes over? |
+| 306–307 | Rest the carton on the snowy parapet. Give both answering taps to the left index finger. Inside, show the shirt and peel ITEM in close-up. Outside, the carrier sees its own labelled finger. | Are the two taps and the switch clear at normal speed? |
+| 308–309 | Separate the soup memory from the present. Have Primm slide the label off the finger like a ring. Pho-boman still holds the dragon mug as it changes hands. | Does the shortened rescue hold your attention? |
+| 310 | Primm shuffles twice towards Windman on the bench. Both hold the cup for a beat before Primm lets go. I moved them closer after the first pose test left a gap. | Does the last handoff answer the first? |
+| 311 | Match the projected shirt to the shirt on the pier, then pull back until we see Pho-boman and the spark. | Is “Find him” the direction you want for part four? |
+
+All scenes now have Blender scripts. The source for this pass is `098a004` in the code repository. Two workers render the scenes at 1920 × 1080. The closing scene was rendered early so the new hook can be reviewed on its own in `out/film3/render/out/s311_full.mp4`. Nothing has been published.
+
+Watch for sliding feet during the turn in 305, fingers intersecting the lid in 306, and the ladle and glove in 308. The sampled poses cannot settle those questions. Music continues across the cuts into 302 and 309. The joiner now translates a fade's end frame as well as its start when a cue begins partway through a scene. The end card uses the third film's own closing cue.
+
+### First sound check
+
+The temporary edit in `out/film3/early/film.mp4` uses pose tests between finished scenes. It is for timing and sound. Two early shots (301b and 301d) initially use neighbouring poses. The full render has its own animation for each shot. In the first mix, the march covered the count in 305 and a line in 306. I reduced the march gain from 0.48 to 0.10. The next local check matched all 87 voice files at the planned times and produced 89 subtitle cues. These are signal measurements. They do not establish how the performance sounds to a listener. Code revision `0f76711`.
+
+The final assembly waits for twelve clips, twenty packed parts and a total of 7,335 frames. The intended review files are `out/film3/render/out/film.mp4` and `film.srt`. Check the completed mix separately.
