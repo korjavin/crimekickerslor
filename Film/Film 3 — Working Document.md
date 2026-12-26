@@ -101,3 +101,7 @@ Open `out/film3/render/out/film.mp4` in the code repository with the adjacent `f
 A fresh viewer saw a still every 1.5 seconds and the subtitles. They understood the merger, takeover, label switch, soup, cup and new target. They missed the initial transfer of ITEM and the thaw. I checked the palm releasing the sticker at 0:32 and Windman handing over the steaming thermos at 1:10 in the full cut. I kept both shots. The viewer understood “Under” only when the carrier resurfaced. I left that delayed recognition in place. Tiebi puts his shirt back on off camera while the robot inspects its finger. This is the one wardrobe gap to watch at 2:51–2:59.
 
 All 87 dialogue recordings matched near their planned times. There are 89 subtitle cues. Speech recognition flagged six lines containing character names at 0:14, 0:29, 1:37, 2:37, 3:06 and 3:42. The waveforms are present. Please listen for the names on playback. Some quiet effects did not match clearly against the mix. Integrated loudness is −18.1 LUFS and peak is −0.6 dBFS. No black frames or detected silence. I reviewed all 26 flagged changes against their neighbours and found no stray shot. I inspected sampled frames and measured audio. I could not judge continuous movement or listen to the performances.
+
+### YouTube review · 2026-12-26
+
+At the author’s request I uploaded “Crime Kickers — Part Three” as unlisted. YouTube confirmed processing succeeded and English captions are available. The viewing link stays in the author’s chat.
