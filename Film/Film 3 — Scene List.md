@@ -24,9 +24,9 @@ Noodles freeze in the cold water. Tiebi shoves Pho-boman and the rescued cup ont
 
 **We must understand:** Tiebi saves his friend and gets tagged in his place. The carton fits tiny Tiebi.
 
-## 303 · Three steps
+## 303 · Pass it on
 
-Primm takes the carton with surprising ease. “Merci.” The next pair of hands immediately retrieves it. Sparks pass along the breakwater. A carrier takes a detour around a frozen boat. Everybody waits. Primm tries the same trick and loses the box on step three. Windman traces the detour in the wind, leaves Pho-boman the thermos and joins Primm. Beyond the last carrier there is only open water.
+Primm lands on his back clutching the carton. “Merci.” A robot takes it straight out of his hands. Primm stays in the snow while the carrier walks to the boat and passes the carton to the next pair of hands. Windman scans the route, leaves Pho-boman the thermos and joins Primm. Beyond the last carrier there is only open water.
 
 **We must understand:** Anyone can take the box. Only a robot can walk away with it.
 
@@ -56,19 +56,19 @@ A cyan pinprick shines through the lid. Tiebi asks for two taps and hears exactl
 
 ## 308 · A box for one
 
-The carrier studies its marked finger, opens the carton, lifts Tiebi out and sets him down to pack itself. Its backside dwarfs the carton. Sitting brings its lid within reach of Pho-boman. Tiebi grows with relief. A sepia memory of the cook pouring soup and the two friends flying apart answers his question. A tap of the ladle, a gust from inside, soup into the open head. A luminous seam opens down the machine and the friends fly apart on the pier, matching the memory. ITEM still circles Primm’s finger.
+The carrier studies its marked finger, opens the carton and lowers a hand. Tiebi hangs on with both hands. The carrier lifts him clear of the rim, swings him over the snow and lowers him to his feet before trying to pack itself. Its backside dwarfs the carton. Sitting brings its lid within reach of Pho-boman. Tiebi grows with relief. A sepia memory of the cook pouring soup and the two friends flying apart answers his question. A tap of the ladle, a gust from inside, soup into the open head. A luminous seam opens down the machine and the friends fly apart on the pier, matching the memory. ITEM still circles Primm’s finger.
 
 **We must understand:** Each friend helps repeat the accident deliberately. Primm is still marked.
 
 ## 309 · Delivery
 
-The last carrier climbs the ramp from the water. As it reaches for him, Primm transfers ITEM to the offered dragon cup. The carrier boxes it and walks underwater. Only the awakened row follows. “My cup.”
+The last carrier climbs the ramp from the water. Primm rises beside Windman as the carrier approaches. Pho-boman brings the cup into reach and Primm transfers ITEM to it. The carrier boxes it and walks underwater. Only the awakened row follows. “My cup.”
 
 **We must understand:** The carrier has its marked item and leaves all four friends behind.
 
 ## 310 · Terms
 
-Three cups for four friends. From opposite ends of the bench they agree never to merge again, then immediately negotiate exceptions. Primm slides over to share a cup. Windman takes it without hesitation.
+Three cups for four friends. From opposite ends of the bench they agree never to merge again, then immediately negotiate exceptions. Primm slides over to share a cup. Primm holds the handle until Windman has a palm under the cup, then lets go.
 
 **We must understand:** They will risk it for each other in an emergency. They like being two.
 

@@ -105,3 +105,19 @@ All 87 dialogue recordings matched near their planned times. There are 89 subtit
 ### YouTube review · 2026-12-26
 
 At the author’s request I uploaded “Crime Kickers — Part Three” as unlisted. YouTube confirmed processing succeeded and English captions are available. The viewing link stays in the author’s chat.
+
+## Second 3D cut · 2026-12-26
+
+The author flagged five sequences in the first YouTube review. These are the new viewing times. The original review remains available. The new master lives in `out/film3/cut2/out/`.
+
+| Time | Change |
+| --- | --- |
+| 0:32–0:48 | The sticker follows the magnet. Primm reaches for the near edge of the label. His glove briefly covers the beret as Tiebi shrinks out of reach. The robot lowers Tiebi feet first, withdraws its fingers, folds the flaps in pairs and takes the carton by its sides. |
+| 0:48–1:01 | Primm stays on the snow. The carrier takes the box and walks past him. The second carrier takes the weight before the first releases it. Windman scans the departing robot. Removed the second chase and “Three steps.” The later count to four stays. |
+| 2:47–2:52 | Tiebi takes hold of the lowered fingers. He swings clear of the rim before the robot sets him down. The hand moves up before retracting. |
+| 3:47–3:51 | The shot opens on the same pair on the ground. Primm gets up as Pho-boman comes around Windman with the cup. The camera follows them into the close-up. |
+| 4:12–4:33 | Turn the handle towards Primm. Tie the cup to his grip until Windman has his palm under the base. Both hands agree on the position of the cup at the changeover. |
+
+The cut removes 216 frames, nine seconds. The scene changes are in `4454e36`. Mixing restored RGB frames with new RGBA frames caused FFmpeg to restart the audio at image format changes. Revision `1949121` separates the audio and video filters. The shortened relay uses a new mix of the existing recordings. The other previously mixed scenes with the same duration retain their approved sound.
+
+The second cut runs 7,119 frames at 24 fps. Picture and audio each last 296.625 seconds. All 86 dialogue files matched and produced 88 subtitle cues. The check found no black frames or silent gaps. I inspected the 27 flagged changes against adjacent frames and saw no stray frame. A continuous playback review is still useful for the hand contacts. YouTube confirmed processing and English captions on the new unlisted upload.
