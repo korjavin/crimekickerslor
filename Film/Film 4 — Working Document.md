@@ -40,3 +40,19 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 - Author flagged the repeated Windman steam gag and the unresolved citywide search. Remove the gag and show the whole force leaving.
 - Decided alone after separate Claude, AGY and Codex readings. All three extended the draft’s green door marker to Budapest. Reject the decoy dragon because the scan in part three also shows a face. Reject sending the search into another city.
 - Proposed revision under review. The robots bring their own sign. A dog demonstrates the building recall. Pho-boman and Windman use the baking tray to slide the sentry onto the city pedal. A fresh reader followed the signal from the building to the city and understood the withdrawal. The sign system and the sentry playing after the credits are proposals only.
+
+## 2026-12-26 · Storyboard
+
+- Author approved [[Фильм 4 — Арка сюжета]] and requested an autonomous storyboard pass. The last story review closed without annotations.
+- Decided alone to use “Three Steps” as a working title. The neighbour has a silver braid, maroon cardigan, pale blue mitts and Matilda’s voice. The street window faces the quay and the kitchen windows share a sloping gutter. The camera keeps the pedal on the right during the slide.
+- Decided alone to let Pho-boman ask to stay for dinner. Leave the last kick silent. Retain the series title design after an early title sketch introduced strangers.
+- The previous code version is tagged film-three. [[Film 4 — Scene List]] gives the comprehension checks. Source panels and dialogue live in board/shots_four.py, board/four_middle.py and board/four_climax.py in the code repository.
+
+### Second storyboard cut · 2026-12-26
+
+85 panels, 93 recorded English lines, eight original instrumental cues, 7,780 frames at 24 fps. The local viewing copy is `out/film4/Three-Steps.mp4` with selectable English captions. The illustrated reading copy is `panels.html`. The FilmCraft project is `board.fcproj`. Source revision `12188d0`. Nothing uploaded to YouTube.
+
+- A fresh reader of the first half confused the neighbouring building with the whole city and lost Tiebi’s size. Show green 8 and 24, have Tiebi distinguish the buildings, and keep him tiny. Show the family in blankets at 408f.
+- A second reader saw the full panel sequence and English lines without the story. They understood the city recall and the decision to keep Tiebi safe. They saw play after the credits, with no threat implied. Decided alone to keep that quiet ending.
+- In the second cut move the board back to the river in 403h, make the falling peas clearly accidental and use “Between him and the pedal” for the tray. Check the tray path, the placement of the mitts, the sentry’s turn and the size of the city board again in 3D. Some drawings still vary in scale and shape.
+- All 93 recordings matched their scheduled starts in the second mix. No black interval of 0.25 seconds or more detected. The viewing copy measures −20.2 LUFS with true peak −0.8 dBFS. These checks do not judge performances by ear. The final three panels begin at 5:12. Only the title cards have been animated in Blender.
