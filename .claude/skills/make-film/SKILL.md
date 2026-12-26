@@ -14,7 +14,7 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 - **Story so far:** `Film/Series/`. Read, in this order, `Сериал — Начать здесь.md` (world, heroes, signs, the author's taste), `Сериал — Факты.md` (what must not be broken: looks, limits of powers, where every thing is now, open questions) and the file of the last part. Exact words of the films: `Часть N — реплики.md`; pictures in order: `Часть N — кадры.jpg`. For the plot you need nothing else from the vault.
 - **Decisions:** `Film/Film — Working Document.md` (film one), `Film/Film 2 — Working Document.md`. A new film gets its own working document.
 - **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
-- **Film two** is at https://youtu.be/YG8TkYK6H24, uploaded as unlisted. Its film, subtitles and scene clips are in `crimekickersgen/out/film2/` on the author's Mac only (not in git).
+- **Film two** is at https://youtu.be/YG8TkYK6H24, accepted by the author on 26 December 2026, who publishes it on a schedule. Do not render or upload it again. When it is public, set `status: released` in `Сериал — Часть 2.md`. Its film, subtitles and scene clips are in `crimekickersgen/out/film2/` on the author's Mac only (not in git).
 - **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
 - Talk to the author in Russian, short, result first. The film itself is in English.
 

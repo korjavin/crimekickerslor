@@ -53,3 +53,4 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Open, from the blind viewer | The rule of the boxes in scene 6 is hard to read in stills; the names are hardly tied to the faces; it is not clear why the lunch lady knows where the boss is. |
 | 2026-12-26 | Author | The YouTube key may now add subtitles. English subtitles are on film two. |
 | 2026-12-26 | Author | "Great" after watching. Everything learned goes into the skill `make-film`, and the facts of the story into `Film/Series/`, because part three starts in a new session. |
+| 2026-12-26 | Author | **Film two accepted**: "second is good". The author publishes it on a schedule. |
