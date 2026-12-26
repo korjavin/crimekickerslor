@@ -56,3 +56,9 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 - A second reader saw the full panel sequence and English lines without the story. They understood the city recall and the decision to keep Tiebi safe. They saw play after the credits, with no threat implied. Decided alone to keep that quiet ending.
 - In the second cut move the board back to the river in 403h, make the falling peas clearly accidental and use “Between him and the pedal” for the tray. Check the tray path, the placement of the mitts, the sentry’s turn and the size of the city board again in 3D. Some drawings still vary in scale and shape.
 - All 93 recordings matched their scheduled starts in the second mix. No black interval of 0.25 seconds or more detected. The viewing copy measures −20.2 LUFS with true peak −0.8 dBFS. These checks do not judge performances by ear. The final three panels begin at 5:12. Only the title cards have been animated in Blender.
+
+### First 3D pass · 2026-12-26
+
+- The author approved production after the second storyboard cut, requested a pause for disk cleanup and then resumed with lower priority for interactive work.
+- Source revision `56ca883` stages scenes 401–413. Decided alone to render one part at a time with background scheduling, nice +15, three Blender threads and two encoding threads. Stream each frame into the encoder to limit temporary storage. The queue checks for 3 GB free before each new part.
+- Run `python3 batch/four.py --check` from `film/` to count finished frames. Run `python3 batch/four.py` to resume missing parts and assemble the picture with the storyboard mix and English captions. The first two clips passed the frame count check. Visual review and final sound checks remain open.
