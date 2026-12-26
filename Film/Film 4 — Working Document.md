@@ -1,0 +1,22 @@
+---
+tags: [film, series, working-doc]
+canon: draft
+status: active
+---
+
+# Film 4 — Working Document
+
+## 2026-12-26 · Story only
+
+| Who | Decision |
+| --- | --- |
+| Author | Explore three smaller stories with physical comedy, surprise and emotional weight. Each must work for a new viewer. No production before story approval. |
+| Decided alone | Use [[Сериал — Часть 3]] and the second cut record in [[Film 3 — Working Document]]. The scene timing totals 7,119 frames and 86 recordings. The local master and SRT were missing. The dialogue page uses recording metadata. A frame sheet and playback check remain open. |
+| Decided alone | Treat the scan and “Wrong item. Find him.” as the starting action. Keep the sender, the purpose of the search and the ninth note open. New robot behaviour and any new target in the pitches await author approval. |
+| Decided alone | Compare three wants. Pho-boman wants to be in the picture, skate a metre unaided or share a meal with the lunch lady. Keep the pitches outside the vault during review. |
+
+## Independent readings
+
+Codex and Spark both suggested a fogged family picture. AGY and Codex both explored using the dragon shirt as a decoy. Moving the target onto another friend repeats Tiebi’s sacrifice. AGY’s tiny Tiebi under an oversized shirt is worth saving as a gag. Spark’s fourth chair and Codex’s hot meal for the lunch lady suggested asking who actually gets to sit down.
+
+A fresh reader saw the three stories alone and chose the meal for the second plate and spare timer. The reader questioned the closed window, the return to unsafe ice and the courier’s intent. Decided alone to open the window, separate the rink from the pond and show the courier carrying the carton from the start. The voice in the recovered mug is a proposed hook. No identity assigned.
