@@ -20,3 +20,9 @@ status: active
 Codex and Spark both suggested a fogged family picture. AGY and Codex both explored using the dragon shirt as a decoy. Moving the target onto another friend repeats Tiebi’s sacrifice. AGY’s tiny Tiebi under an oversized shirt is worth saving as a gag. Spark’s fourth chair and Codex’s hot meal for the lunch lady suggested asking who actually gets to sit down.
 
 A fresh reader saw the three stories alone and chose the meal for the second plate and spare timer. The reader questioned the closed window, the return to unsafe ice and the courier’s intent. Decided alone to open the window, separate the rink from the pond and show the courier carrying the carton from the start. The voice in the recovered mug is a proposed hook. No identity assigned.
+
+## 2026-12-26 · The skating lesson
+
+- Author preferred B and requested discussion with Neon. Story approval remains open.
+- Decided alone to test a promise to catch the pupil, a flinch repeated at the gate and Pho-boman deliberately letting the hunter see him. The hunter pulls both to shore. The proposed ending lets the teacher catch his pupil once and see him skate past the next day.
+- A fresh reader lost the geography after “Here” and questioned the whistle. Keep the robot on the bank, introduce the interrupted lullaby early and let each person hold one side of the chair. Keep the final chair gag. The proposed signal carrying a recording and the robot’s grip on falling asleep need author review.
