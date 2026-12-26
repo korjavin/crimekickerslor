@@ -26,3 +26,11 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 - Author preferred B and requested discussion with Neon. Story approval remains open.
 - Decided alone to test a promise to catch the pupil, a flinch repeated at the gate and Pho-boman deliberately letting the hunter see him. The hunter pulls both to shore. The proposed ending lets the teacher catch his pupil once and see him skate past the next day.
 - A fresh reader lost the geography after “Here” and questioned the whistle. Keep the robot on the bank, introduce the interrupted lullaby early and let each person hold one side of the chair. Keep the final chair gag. The proposed signal carrying a recording and the robot’s grip on falling asleep need author review.
+
+## 2026-12-26 · The apartment search
+
+- Author established Budapest as the setting of the films and the location of GastroDefense. Recorded separately from facts stated on screen. No game events imported.
+- Author replaced the skating lesson. Leave the boss out. After the mug reaches the hall, robots arrive by sea and up the Danube to find Pho-boman. They search homes systematically. The four flee together. The machines learn to open windows and refrigerators. Pho-boman slows down in the cold and needs his friends.
+- Decided alone to test a single courtyard building as the centre of the chase. Outdoor air chills the rooms. Freezer drawers and their contents put the cold directly in Pho-boman’s path. The escape and the ending remain proposals.
+
+- Decided alone after independent brainstorming to combine a warm refrigerator coil, hot potatoes and a three-step walk. The fresh reader understood the escape and singled out the beret between the potatoes. Show the catch against Pho-boman’s chest and the loose noodle before the tag. Added reversible door numbers to explain why the patrol passes. The prop, the neighbour, the flat and the tag are pitches only.
