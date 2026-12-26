@@ -157,3 +157,7 @@ The second review set uses only Part One. The cuts below replace the second row 
 | Primm | switch | 10.125 s | The robot army shuts down |
 
 The switch cut reveals a late action payoff. Keep it last if the author wants the other three to introduce the film first.
+
+### Round two decisions
+
+The author approved keyhole, steam and switch in that order. YouTube confirmed scheduled releases two days apart. Record each baseline from its actual public release. The frozen rescue stays out of the rotation. Its replacement, **When Your Lunch Gets Hungry** (lunch, 12.875 s), cuts from the lunch lady pouring soup to Pho-boman coming to life and asking for dinner. Awaiting review.
