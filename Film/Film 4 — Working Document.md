@@ -34,3 +34,9 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 - Decided alone to test a single courtyard building as the centre of the chase. Outdoor air chills the rooms. Freezer drawers and their contents put the cold directly in Pho-boman’s path. The escape and the ending remain proposals.
 
 - Decided alone after independent brainstorming to combine a warm refrigerator coil, hot potatoes and a three-step walk. The fresh reader understood the escape and singled out the beret between the potatoes. Show the catch against Pho-boman’s chest and the loose noodle before the tag. Added reversible door numbers to explain why the patrol passes. The prop, the neighbour, the flat and the tag are pitches only.
+
+## 2026-12-26 · Courtyard review
+
+- Author flagged the repeated Windman steam gag and the unresolved citywide search. Remove the gag and show the whole force leaving.
+- Decided alone after separate Claude, AGY and Codex readings. All three extended the draft’s green door marker to Budapest. Reject the decoy dragon because the scan in part three also shows a face. Reject sending the search into another city.
+- Proposed revision under review. The robots bring their own sign. A dog demonstrates the building recall. Pho-boman and Windman use the baking tray to slide the sentry onto the city pedal. A fresh reader followed the signal from the building to the city and understood the withdrawal. The sign system and the sentry playing after the credits are proposals only.
