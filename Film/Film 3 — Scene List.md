@@ -1,0 +1,79 @@
+---
+tags: [film, series, story, working-doc]
+canon: draft
+status: active
+---
+
+# Film 3 — Pass It On
+
+[[Фильм 3 — Арка сюжета]] · [[Film 3 — Working Document]]
+
+Primm needs to get Tiebi ashore before the last carrier walks into the sea. Can he still choose what to do once he shares a body with Windman?
+
+Follow four things. The dragon cup makes a ridiculous rescue worth the trouble twice. The outstretched hands wait for a carrier but take cargo from a person. Blue light marks Primm inside the machine. The ITEM sticker travels from a wet shirt to one finger to the cup.
+
+## 301 · Tea on the seawall
+
+Four cups, one thermos, sleeping rows in the surf. The wind takes the empty dragon cup. Windman protests before anybody blames him. Pho-boman fishes it out between two enormous feet. An amber spark crosses the water and enters the head above him. “Found them.”
+
+**We must understand:** The spark wakes this particular robot while Pho-boman is within reach.
+
+## 302 · The wrong back
+
+Noodles freeze in the cold water. Tiebi shoves Pho-boman and the rescued cup onto the steps. The descending sticker lands squarely between Tiebi’s shoulders. He turns for Primm to peel it off, shrinks below his grasp and goes into a small carton.
+
+**We must understand:** Tiebi saves his friend and gets tagged in his place. The carton fits tiny Tiebi.
+
+## 303 · Three steps
+
+Primm takes the carton with surprising ease. “Merci.” The next pair of hands immediately retrieves it. Sparks pass along the breakwater. A carrier takes a detour around a frozen boat. Everybody waits. Primm tries the same trick and loses the box on step three. Windman traces the detour in the wind, leaves Pho-boman the thermos and joins Primm. Beyond the last carrier there is only open water.
+
+**We must understand:** Anyone can take the box. Only a robot can walk away with it.
+
+## 304 · Both hands
+
+Primm offers both hands. Keep the two friends in sight as four hands become two and visor and blindfold meet. One lid closes. Windman asks “Primm?” Primm answers “Here.” Both voices come from the same head. One pair of arms holds itself until the carton passes.
+
+**We must understand:** They choose to become their original robot. Neither friend is left on the pier.
+
+## 305 · Step four
+
+Two voices argue about whose left to take. One body nearly falls into the sea. They cut in just before the last carrier. Follow the carton from one grip to the next until the first hands let go. The faint blue line turns shoreward. Four steps. The waiting hands stay open. One hand muffles both voices. Pho-boman retreats until he hears “It’s us.” He offers two cups.
+
+**We must understand:** The line accepts the friends as a carrier. They have safely reached the steps.
+
+## 306 · The beret
+
+The shared robot sets the carton down and lifts Tiebi out. Its fingers lift a corner of ITEM, then smooth it back down. It straightens the beret, packs him away and cuts Primm’s “Sepa…” short with “Box.” It walks back toward the waiting hands. Pho-boman follows with the dragon cup.
+
+**We must understand:** The same hands that freed Tiebi now obey the sticker against both friends’ wishes.
+
+## 307 · One finger
+
+Inside the carton Tiebi wriggles out of his shirt and peels off ITEM. He knocks and asks Primm for one finger. A metal fingertip lifts the flap and glows blue. Tiebi wraps the sticker around it. The foot above the wet edge stops.
+
+**We must understand:** Primm can still move one finger. Tiebi makes the carrier its own cargo.
+
+## 308 · A box for one
+
+At the end of the breakwater the carrier sets Tiebi down to pack itself. Its backside dwarfs the carton. Sitting brings its lid within reach of Pho-boman. Tiebi asks about the first accident. A tap of the ladle, a gust from inside, soup into the open head. The flash clears on two friends sitting apart. ITEM still circles Primm’s finger.
+
+**We must understand:** Each friend helps repeat the accident deliberately. Primm is still marked.
+
+## 309 · Delivery
+
+As the last carrier reaches for him, Primm transfers ITEM to the offered dragon cup. The carrier boxes it and walks underwater. Only the awakened row follows. “My cup.”
+
+**We must understand:** The carrier has its marked item and leaves all four friends behind.
+
+## 310 · Terms
+
+Three cups for four friends. From opposite ends of the bench they agree never to merge again, then immediately negotiate exceptions. Primm slides over to share a cup. Windman takes it without hesitation.
+
+**We must understand:** They will risk it for each other in an emergency. They like being two.
+
+## 311 · After the credits
+
+Across the ocean wet footprints lead to the robot that stayed behind. Open the carton on the little red dragon. A long pause. “One of four.”
+
+**We must understand:** The delivery reached the hall. The count is right for the tea service.
