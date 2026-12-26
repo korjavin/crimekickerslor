@@ -51,3 +51,4 @@ Code of film one before any change: tag `film-one` in `crimekickersgen`.
 | 2026-12-25 | Checked | ffmpeg once put the sounds of scene 12 about 20 s late; joined again, right now. The new check `sound_places.py` compares every sound with its plan. |
 | 2026-12-25 | Shown to the author | **Whole film**, 6:59: https://youtu.be/YG8TkYK6H24 (unlisted). Waiting for notes. |
 | 2026-12-25 | Open, from the blind viewer | The rule of the boxes in scene 6 is hard to read in stills; the names are hardly tied to the faces; it is not clear why the lunch lady knows where the boss is. |
+| 2026-12-26 | Author | The YouTube key may now add subtitles. English subtitles are on film two. |

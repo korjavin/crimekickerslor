@@ -103,7 +103,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 
 ### 9. YouTube ✋
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
-- Subtitles: the author adds the `.srt` in YouTube Studio (Subtitles → Upload file → With timing). Our key may not do it.
+- Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
 - After notes: change the scene, draft, look, full size, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
 
 ### 10. Close
