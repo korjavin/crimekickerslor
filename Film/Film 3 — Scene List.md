@@ -74,6 +74,6 @@ Three cups for four friends. From opposite ends of the bench they agree never to
 
 ## 311 · After the credits
 
-Across the ocean wet footprints lead to the robot that stayed behind. Open the carton on the little red dragon. A long pause. “One of four.”
+In the hall the carrier presents the carton. “Wrong item.” A thin line of amber light scans the dragon on the mug. A projection of Pho-boman appears. “Find him.” Match the red dragon on his shirt to the real one at the seawall. An amber spark flies in behind him.
 
-**We must understand:** The delivery reached the hall. The count is right for the tea service.
+**We must understand:** The robots are coming for Pho-boman. Who sent the signal remains open.
