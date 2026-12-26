@@ -34,7 +34,7 @@ The plot comes first and needs the author's yes. No storyboard, voices or 3D bef
 
 ## Codex sandbox (tried on 26 December 2026)
 
-- Start in this folder with the second repo writable: `codex --add-dir ../crimekickersgen`.
+- Start in this folder with the second repo writable: `codex --sandbox workspace-write --add-dir ../crimekickersgen`. Without `--sandbox` a folder that Codex does not trust yet opens read-only, and `--add-dir` is ignored.
 - **Blender finds no graphics card inside the sandbox.** It ends without a picture and hardly says why ("no default Metal device available"). Run every command that starts Blender outside the sandbox, with the author's approval: `blender`, `film.py`, `batch/run.sh`, `batch/still.sh`.
 - `.git` is read-only in the sandbox: `git commit` needs approval too.
 - `kv`, `agtermctl` and the network work inside, if network access is on in Codex's settings.
