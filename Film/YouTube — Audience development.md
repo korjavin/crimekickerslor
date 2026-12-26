@@ -160,4 +160,4 @@ The switch cut reveals a late action payoff. Keep it last if the author wants th
 
 ### Round two decisions
 
-The author approved keyhole, steam and switch in that order. YouTube confirmed scheduled releases two days apart. Record each baseline from its actual public release. The frozen rescue stays out of the rotation. Its replacement, **When Your Lunch Gets Hungry** (lunch, 12.875 s), cuts from the lunch lady pouring soup to Pho-boman coming to life and asking for dinner. Awaiting review.
+The author approved keyhole, steam and switch in that order. YouTube confirmed scheduled releases two days apart. Record each baseline from its actual public release. The frozen rescue stays out of the rotation. Its replacement, **When Your Lunch Gets Hungry** (lunch, 12.875 s), cuts from the lunch lady pouring soup to Pho-boman coming to life and asking for dinner. The author passed on this version. The next review cut, **Can Soup Stop a Runaway Truck?** (truck, 13.875 s), shows Pho-boman pouring soup across the road and the team stopping the truck before it reaches the school bus.
