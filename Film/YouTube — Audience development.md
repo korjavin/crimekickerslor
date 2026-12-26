@@ -142,3 +142,18 @@ Proposed slate of 16, including the two revised review cuts. Read across each ro
 The published pair is [Tiebi v2](https://youtube.com/shorts/Rah25jmFHCk) and [Primm v3](https://youtube.com/shorts/WuneuSE_RaU). The daughter speaks over her approach and the cut back to her father. Primm ends on the steel imprint before the next character enters.
 
 Windman and Pho-boman have first review cuts from Part One. Windman walks into a lamppost after steam obscures the street. Pho-boman freezes at the ice cream cart and thaws beside the dog. Both cuts keep the original English soundtrack and end before the next scene.
+
+### Round two
+
+[Windman](https://youtube.com/shorts/wS7tTvAKx74) and [Pho-boman](https://youtube.com/shorts/-cLOKlq95Bg) are now public alongside Tiebi and Primm.
+
+The second review set uses only Part One. The cuts below replace the second row of the proposed slate. Keep the box sequence for after Part Two goes public. Move the keyhole and switch stories into this round to avoid repeating the steel door gag.
+
+| Hero | Edit | Length | Last beat |
+|---|---|---:|---|
+| Tiebi | keyhole | 9.75 s | The door opens for everyone |
+| Pho-boman | rescue | 8.5 s | Primm carries his frozen friend |
+| Windman | steam | 9.25 s | Primm guides him through the steam |
+| Primm | switch | 10.125 s | The robot army shuts down |
+
+The switch cut reveals a late action payoff. Keep it last if the author wants the other three to introduce the film first.
