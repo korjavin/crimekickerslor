@@ -121,3 +121,9 @@ Use [YouTube Promote](https://support.google.com/youtube/answer/12199105?hl=en) 
 Track spend divided by follow-on views and spend divided by attributed subscriptions. Leave zero-denominator costs blank and flag no result. Paid watch hours and subscribers do not count toward YouTube Partner Program eligibility. Follow-on views can include repeat viewing. They do not prove a distinct viewer watched the next episode. Check film minutes and returning viewers separately after a week without ads.
 
 If the account later supports it and volume warrants, use [Google Ads Demand Gen](https://support.google.com/google-ads/answer/12301500?hl=en) with a linked channel, follow-on views as the primary conversion and subscriptions secondary. Check for other linked channels before interpreting conversions. Start with Maximize Conversions for 14 days. Avoid splitting a small budget across countries, audiences and bidding experiments.
+
+## Rollout · 26 December 2026
+
+The English channel description and ITEM banner are live. The first channel section points to [Animated films in order](https://www.youtube.com/playlist?list=PLSsQ97T6rGI4). Only Part One is in it. Keep the existing avatar and older collections for continuity.
+
+The first two vertical promos are review copies. The author checks audience settings and publishes. Use Part One as the related video in Studio where available. Start with the father, then leave three days before the steel door. For a local rebuild run `python3 film/shorts.py` from the generator repository with the original master present. This writes separate outputs under `out/shorts`.
