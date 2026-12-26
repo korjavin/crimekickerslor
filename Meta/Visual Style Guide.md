@@ -165,6 +165,12 @@ institutional beige-grey-white, cold flat overhead fluorescent light.
   ("avoid anything that looks designed"). Ratified by author 2026-06-14; use this
   descriptor verbatim on every appearance.
 
+### Retrieval Units (GD-RTV series) — PROPOSED 2026-08-27
+
+GastroDefense's four humanoid hunter units. Chassis and per-unit descriptors live in
+[[Retrieval Units — Visual Spec]] — reuse those blocks verbatim wherever a unit appears.
+First authored for the game intro video; awaiting author ratification.
+
 ## Prompt-craft notes (reusable across episodes)
 
 Phrasings that have improved consistency, worth reusing:

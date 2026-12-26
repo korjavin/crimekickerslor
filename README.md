@@ -17,6 +17,7 @@ comics, and other media set in this universe. It is written as a plain-markdown
 | [`Characters/`](Characters/) | One note per hero. Canon facts first, source material second. |
 | [`Enemies/`](Enemies/) | Antagonists and hostile creatures. |
 | [`Stories/`](Stories/) | Case files / issues — the actual narratives. |
+| [`Film/`](Film/) | The feature film in progress. Start with [[Film — Working Document]]. |
 | [`Games/`](Games/) | The game projects that exist in/around the universe, and what each contributes to lore. |
 | [`Meta/`](Meta/) | Canon policy, source list, open questions, visual style guide. |
 | [`Assets/`](Assets/) | Reference images, model exports, and other binaries (when added). |
