@@ -33,7 +33,7 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 ## Working with the author
 
 - Generate, show, get a yes, go on. Show variants a / b / c, name your favourite, and ask one decision per question.
-- Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`.
+- Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`. A cut the author wants to change by hand: FilmCraft (`cut.py` leaves a `.fcproj`).
 - Whole videos go to YouTube, never as files in the chat. Clips on a page: about 10 MB at most.
 - Show a **moving clip with sound** early. The author cannot judge the engine by stills, and asked for a real clip as proof.
 - The author looks first at hands, then faces, then the walk. Check these yourself before showing.
@@ -41,7 +41,7 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 - When the author is away: decide, take the simpler version, log it, do not stop. End with an honest list of doubtful spots.
 - Commit and push after every accepted step, both repos, only your own files. **Both repos are public:** no keys, e-mails, home paths. Other changed files there belong to the author.
 - ElevenLabs may be used freely and should be. **Any other paid service: ask first.** Keys only from stash (skill `stash`), never printed.
-- Only the author makes a video public. You upload as unlisted.
+- Only the author makes a video public. You upload as unlisted, to the project's own channel @crimekickers (`youtube.py who` shows it; the personal key in stash is a different channel). The key could also delete and publish: never do that.
 
 ## The road, step by step
 
