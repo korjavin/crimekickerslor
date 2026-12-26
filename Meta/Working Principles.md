@@ -26,5 +26,4 @@ films themselves stay in English.
 ## Related
 
 - [[Canon & Sources]] — for content authority ranking.
-- [[Secretary]] · [[Editor]] · [[Spark]] — the agent roles that operate under
-  these principles.
+- `.claude/agents/` — the agent roles that operate under these principles.

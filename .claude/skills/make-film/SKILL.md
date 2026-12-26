@@ -51,7 +51,11 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at the branches and `git status` of both repos. Both films and this skill live on branch `film` in both repos; the main branches do not have them unless somebody merged them.
 - Tag the code of the last film before you touch shared files (`kit.py`, `motion.py`, heroes): a change there changes old scenes when they are rendered again.
 - **The tools know films by name.** Film two is the word `two`: `film.py` (`TWO`), `subtitles.py`, `board/shots_two.py`. Ids and scene files of film N start with N (`205a`, `s205_dark.py`),
-  so pictures, voices and clips of all films lie side by side. Add film three in the same way: `THREE` in `film.py`, `shots_three.py`, ids `3xx`, and the word `three` in every tool that knows `two` (`grep -n '"two"' *.py board/*.py`).
+  so pictures, voices and clips of all films lie side by side. The word `three` already works in every tool. For film three write:
+  `board/shots_three.py` and `board/audio_three.py` (copy the form of `_two`), scenes `scenes/s301_<name>.py` and up, helpers in `scenes/three_common.py`, and the list of scenes in `THREE` in `film.py`.
+  Film four needs one more entry in `FILMS` (`film.py`) and `FOLDER` (`board/make.py`).
+- The cards with the name are ready: `s17_card title3` (scene `300`) and `s17_card end3`. A card in the storyboard is a shot without references and text, and its clip must lie in `board/pics/` first:
+  `blender -b --python scenes/s17_card.py -- <dir> title3 half`, then `ffmpeg -framerate 24 -i <dir>/f_%04d.png -pix_fmt yuv420p board/pics/300a.mp4`.
 - **Tag the finished film** in the code repo (`film-one`, `film-two`).
 - Keep the work folder of the render where it survives (`crimekickersgen/out/`, git-ignored), not in a scratch folder.
 - Check the disk: a full-size scene takes gigabytes until its clip is made. Keep 20 GB free.
@@ -93,21 +97,21 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Film two skipped the half-size draft: 1080p costs only a quarter more. Stills in half size replace the draft. A half-size round is worth it only when the author wants to see a draft first.
 - One file per place in a scene. Best examples: `s205_dark.py`, `s208*.py`, `s210_hand.py`, `s212_organ.py`, with `two_common.py`.
 - Six agents built the scenes of film two in parallel, two to three neighbouring scenes each. They only write code and look at stills (`batch/still.sh`); one queue renders.
-- Render queue: `film/batch/run.sh <work>` in the background, **two of them**: two Blenders give about 1.4 frames a second together, three get slower (16 GB of memory).
+- One render queue with two workers: start `bash film/batch/run.sh <work>` **twice**, in the background: two Blenders give about 1.4 frames a second together, three get slower (16 GB of memory).
   A scene is ordered with `touch <work>/ready/205`. The queue makes a sheet of every 9th frame and packs the frames of finished scenes.
 - Look at every sheet yourself as soon as it is there. Bad range: `batch/redo.sh <work> <scene> <part> [first last]` renders only these frames.
 - Look at sheets in story order: clothes, light, time of day, who holds what. Faults between scenes are only seen here.
 
 ### 7. Join
-- `python3 film/film.py <work dir> <out dir> two` levels the sound and joins the film. It renders again what is older than its own script, so do not touch a script after its last render.
+- `python3 film/film.py <work>/work <work>/out three` (the queue keeps frames in `<work>/work` and clips in `<work>/out`; `three` names the film) levels the sound and joins the film. It renders again what is older than its own script, so do not touch a script after its last render.
 - After a change in the kit or a hero, order the scenes that must be made again.
 
 ### 8. Check, then subtitles
 - With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
-- `$B subtitles.py <out dir> <out.srt>` finds every line in the finished film. Read its list "not heard anywhere".
+- `$B subtitles.py <out dir> <out.srt> three` finds every line in the finished film. Read its list "not heard anywhere".
 - `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
   It finds the flap of cloth that covered a face for one frame, which a sheet of every 12th frame misses. A very short word ("No.") may be reported as not heard.
-- `$B sound_places.py <work dir> <out dir> [two]` compares the place of every sound with its plan. ffmpeg once mixed one clip 20 seconds off without an error; `join.py` again mends it. Run it after every join.
+- `$B sound_places.py <work>/work <work>/out three` compares the place of every sound with its plan. ffmpeg once mixed one clip 20 seconds off without an error; `join.py` again mends it. Run it after every join.
 - **Blind viewer of the finished film:** an agent that knows nothing gets the `.srt` and sheets with a still every 1.5 seconds, and retells the story. In film two it found steam that looked like boulders and the lever nobody saw. Check each of its picture complaints at full size: several were false.
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
@@ -120,7 +124,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 10. Close
 - Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
 - **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how) and `Сериал — Факты.md` (where every thing and person is now, new rules, new open questions).
-- Make the pages of words and pictures: `python3 film/lines.py <film.srt> "<vault>/Film/Series/Часть N — реплики.md" "Часть N: реплики" [two]`, and a sheet with ffmpeg (`-vf "fps=1/6,scale=320:-1,tile=7x10" -frames:v 1`).
+- Make the pages of words and pictures: `python3 film/lines.py <film.srt> "<vault>/Film/Series/Часть N — реплики.md" "Часть N: реплики" three`, and a sheet with ffmpeg (`-vf "fps=1/6,scale=320:-1,tile=7x10" -frames:v 1`; 70 pictures cover 7 minutes, a longer film needs more rows).
 - **Add what you learned to this skill.** Correct what is no longer true.
 
 ## Improve before the next film

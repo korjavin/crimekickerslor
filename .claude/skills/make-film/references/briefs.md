@@ -1,7 +1,7 @@
 # Briefs for agents
 
 Agents did heroes, places, effects and scenes in parallel; it was the biggest gain in speed. Review each result by eye, then commit it yourself.
-Good split: one hero, one place, or two to three neighbouring scenes for each agent (film two: six agents at once). Scene agents only write code and look at stills; one queue renders (`batch/run.sh`). Shared files are changed by one person only: you.
+Good split: one hero, one place, or two to three neighbouring scenes for each agent (film two: six agents at once). Scene agents only write code and look at stills; one queue renders (`bash batch/run.sh`). Shared files are changed by one person only: you.
 
 **An agent knows only what the brief says.** Mistakes in our briefs that cost time: a wrong process name to count Blenders, "one Blender" read as one for the whole Mac (the agent waited 15 minutes),
 a wrong sticker in the continuity notes. When the author decides something, tell the running agents.
