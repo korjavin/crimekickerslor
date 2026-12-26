@@ -127,3 +127,16 @@ If the account later supports it and volume warrants, use [Google Ads Demand Gen
 The English channel description and ITEM banner are live. The first channel section points to [Animated films in order](https://www.youtube.com/playlist?list=PLSsQ97T6rGI4). Only Part One is in it. Keep the existing avatar and older collections for continuity.
 
 The first two vertical promos are review copies. The author checks audience settings and publishes. Use Part One as the related video in Studio where available. Start with the father, then leave three days before the steel door. For a local rebuild run `python3 film/shorts.py` from the generator repository with the original master present. This writes separate outputs under `out/shorts`.
+
+## Four Shorts per hero
+
+Proposed slate of 16, including the two revised review cuts. Read across each row for a release round. Start with one per hero so everyone gets a first test. These are editorial angles on existing scenes, subject to footage review. Hold any Part Two material until the author publishes the film.
+
+| Round | Tiebi | Primm | Windman | Pho-boman |
+|---|---|---|---|---|
+| First encounter | A Robot Thinks My Dad Is a Package · revised | He Can Walk Through Walls. Except One. · revised | How Can He See? · air reveals the street | What Happens When a Bowl of Soup Freezes? · ice cream cart |
+| Limits | Why Did Dad Shrink? · fear | The Box Has One Weak Side · cardboard | What Can Hide From the Wind? · steam | Who Carries the Hottest Hero in Winter? · Primm |
+| Character | A Promise and a Crooked Beret · Family Day | Why Did He Come Back? · rescue | Who Ate the Last Dumpling? · breath | What's for Dinner? · café |
+| Teamwork | The Badge Still Works · return to the building | Two Heroes, One Body · reunion | The Hand He Kept Refusing · trust | How to Blind a Robot · steam |
+
+For the first pair, use the v2 files. The daughter speaks over her approach and the cut back to her father. Primm ends on the steel imprint before the next character enters.
