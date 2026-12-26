@@ -21,3 +21,14 @@ status: active
 Keep the first feeling of coming home. Let loss of control arrive only after the successful handoff. Leave the source of the spark and the ninth note open. The cup count is a closing joke. No new identity or motive is established.
 
 Check the release of each grip, the visible transfer of ITEM and the return trip along the pier. Test the merger with a viewer who has never read the story. Film two is tagged in the code repository.
+
+## Storyboard v1 · 2026-12-26
+
+| Date | Who | Decision |
+| --- | --- | --- |
+| 2026-12-26 | Author | Proceed to the voiced storyboard. Keep the opening as heard in the six-panel preview. |
+| 2026-12-26 | Decided alone | Give the rescued mug a red dragon, carry cyan through the merger, and show Tiebi wrapping the label around the finger in a separate close-up (307ca). Windman and Primm take turns saying “It’s us!” and “Both of us.” |
+
+The first cut runs 5,874 frames at 24 fps with 56 panels, 63 recorded lines and nine original instrumental cues. The end card precedes the delivery in the hall. Source files are in the code repository under `film/board/shots_three.py` and `film/board/audio_three.py`. Run `python3 board/make.py three` from `film/` for the board. The local viewing copy is `out/film3/review.mp4`.
+
+The full board is under review. Helium received only seven contact sheets and the numbered lines. Check in particular whether the fourth step and the transfer of the label read without explanation. In 3D keep the carton scale and the number of waiting robots consistent across cuts.
