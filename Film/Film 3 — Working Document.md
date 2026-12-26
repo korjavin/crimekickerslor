@@ -75,3 +75,29 @@ Watch for sliding feet during the turn in 305, fingers intersecting the lid in 3
 The temporary edit in `out/film3/early/film.mp4` uses pose tests between finished scenes. It is for timing and sound. Two early shots (301b and 301d) initially use neighbouring poses. The full render has its own animation for each shot. In the first mix, the march covered the count in 305 and a line in 306. I reduced the march gain from 0.48 to 0.10. The next local check matched all 87 voice files at the planned times and produced 89 subtitle cues. These are signal measurements. They do not establish how the performance sounds to a listener. Code revision `0f76711`.
 
 The final assembly waits for twelve clips, twenty packed parts and a total of 7,335 frames. The intended review files are `out/film3/render/out/film.mp4` and `film.srt`. Check the completed mix separately.
+
+## Full 3D review cut · 2026-12-26
+
+Open `out/film3/render/out/film.mp4` in the code repository with the adjacent `film.srt`. This replaces the hybrid preview for review. Both streams last 305.625 seconds. The film has 7,335 frames at 24 fps, 1920 × 1080. The closing scene begins at 4:50.625. No upload.
+
+### What the picture shows
+
+| Start | Picture check |
+| --- | --- |
+| 0:04 | The mug leaves the wall, Pho-boman follows it and the spark hits the nearest lid. |
+| 0:25 | Tiebi gets between the hand and Pho-boman. A close-up shows the palm lifting from ITEM on his back. The newly small Tiebi goes into the open box. |
+| 0:48 | Primm loses the box twice. The robots wait for the next carrier. The robot below the pier is easiest to recognise on its return. |
+| 1:24 | The hands meet, then both faces share one outline. Only the cyan carrier remains. |
+| 1:47 | A carrier hands the box to the pair. Four prints lead back across the snow. |
+| 2:10 | The visor changes colour. One hand tries to restrain the other as it puts Tiebi back. Check the lid and the grip in motion. |
+| 2:43 | The answering finger reaches inside. ITEM moves from the shirt to the finger. The robot opens the box and lifts Tiebi out. |
+| 2:59 | The sepia memory precedes the second pour. Two friends land beside the box. Primm raises his marked finger. |
+| 3:56 | The last carrier takes the mug and walks into the water. A later shot of all four on the pier confirms the escape. |
+| 4:21 | Primm moves closer. Both hands touch the same cup. The exceptions to their promise depend on the dialogue. |
+| 4:51 | The dragon leads to the image of Pho-boman and the cut to his real shirt. The sender remains unknown. |
+
+### Viewer and technical checks
+
+A fresh viewer saw a still every 1.5 seconds and the subtitles. They understood the merger, takeover, label switch, soup, cup and new target. They missed the initial transfer of ITEM and the thaw. I checked the palm releasing the sticker at 0:32 and Windman handing over the steaming thermos at 1:10 in the full cut. I kept both shots. The viewer understood “Under” only when the carrier resurfaced. I left that delayed recognition in place. Tiebi puts his shirt back on off camera while the robot inspects its finger. This is the one wardrobe gap to watch at 2:51–2:59.
+
+All 87 dialogue recordings matched near their planned times. There are 89 subtitle cues. Speech recognition flagged six lines containing character names at 0:14, 0:29, 1:37, 2:37, 3:06 and 3:42. The waveforms are present. Please listen for the names on playback. Some quiet effects did not match clearly against the mix. Integrated loudness is −18.1 LUFS and peak is −0.6 dBFS. No black frames or detected silence. I reviewed all 26 flagged changes against their neighbours and found no stray shot. I inspected sampled frames and measured audio. I could not judge continuous movement or listen to the performances.
