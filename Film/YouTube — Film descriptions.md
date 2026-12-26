@@ -54,7 +54,7 @@ Crime Kickers is an original animated superhero comedy. English audio and captio
 
 ## Two Friends Have to Become One Robot to Save Tiebi | Crime Kickers – Part Three
 
-Tiebi is trapped in a box on its way out to sea. The carriers will hand it over to a robot. A human gets three steps before they take it back.
+Tiebi is trapped in a box on its way out to sea. Every time a human takes the box, the machines snatch it back. But they let another robot walk away with it.
 
 Primm and Windman used to be one robot. Can they agree on which way to walk?
 
@@ -66,16 +66,16 @@ Watch the series in order → https://www.youtube.com/playlist?list=PLSsQ97T6rGI
 
 00:32 The sticker
 
-00:55 Three steps
+00:52 The handoff
 
-01:19 We need a robot
+01:10 We need a robot
 
-02:10 The wrong way
+02:01 The wrong way
 
-03:08 A familiar recipe
+02:59 A familiar recipe
 
-04:21 Sharing a cup
+04:12 Sharing a cup
 
-04:51 Across the sea
+04:42 Across the sea
 
 Crime Kickers is an original animated superhero comedy. English audio and captions.
