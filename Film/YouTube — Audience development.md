@@ -139,4 +139,6 @@ Proposed slate of 16, including the two revised review cuts. Read across each ro
 | Character | A Promise and a Crooked Beret · Family Day | Why Did He Come Back? · rescue | Who Ate the Last Dumpling? · breath | What's for Dinner? · café |
 | Teamwork | The Badge Still Works · return to the building | Two Heroes, One Body · reunion | The Hand He Kept Refusing · trust | How to Blind a Robot · steam |
 
-For the first pair, use the v2 files. The daughter speaks over her approach and the cut back to her father. Primm ends on the steel imprint before the next character enters.
+The published pair is [Tiebi v2](https://youtube.com/shorts/Rah25jmFHCk) and [Primm v3](https://youtube.com/shorts/WuneuSE_RaU). The daughter speaks over her approach and the cut back to her father. Primm ends on the steel imprint before the next character enters.
+
+Windman and Pho-boman have first review cuts from Part One. Windman walks into a lamppost after steam obscures the street. Pho-boman freezes at the ice cream cart and thaws beside the dog. Both cuts keep the original English soundtrack and end before the next scene.
