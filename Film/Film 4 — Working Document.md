@@ -90,3 +90,11 @@ The author rejected the find versus bring distinction. The audience could not fo
 Claude suggested freezing mid-sentence. Neon suggested the pot, four bowls and four carriers. Test a voluntary surrender that ends the search. One robot brings the empty crate. Four struggle to carry it back. Inside, the friends have started dinner. A fresh reader followed the interrupted line and the choice but read the tablecloth as concealment. Show teeth chattering and a failed attempt to close a window instead. This was a text test only.
 
 A large wooden freight crate on a barge is a proposal, not established transport. Show the empty crate and route early. Block entry before packing, without phasing through steel or putting the group underwater. No new production or canon change approved.
+
+### Dinner · 3D animatic · 2026-12-27
+
+Author chose a voiced animatic made of actual 3D stills. Source revision `b3ce3be`. The current local review copy is `out/film4/dinner/Dinner.mp4`, 960×540, 4,523 frames at 24 fps, 3:08.46, with selectable English captions. The old public-facing review link still points to the earlier cut with pedals.
+
+- The promise to eat together carries the story. The same voice take breaks at the first freeze and again in a separate line on the quay. The kitchen theme returns inside the freight crate. The search ends when the patrol collects Pho-boman. The destination remains open.
+- A fresh reader saw the rendered stills and English lines in order, without the premise. They understood the search, his choice, the extra weight and the dinner. They lost the bathroom detour, saw a blue double during the carry, read a night-to-day cut through the window and needed the narrator to identify the potatoes. Decided alone to remove the detour, change the selected carry frames, match the daylight and show both potatoes close up.
+- Rechecked the assembled file against all 78 selected shots and 38 voice segments. Picture and audio lengths match. This was a technical check. The fresh reader did not hear the mix or see the last changes. Full animation and upload remain outside this pass.
