@@ -62,3 +62,9 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 - The author approved production after the second storyboard cut, requested a pause for disk cleanup and then resumed with lower priority for interactive work.
 - Source revision `56ca883` stages scenes 401–413. Decided alone to render one part at a time with background scheduling, nice +15, three Blender threads and two encoding threads. Stream each frame into the encoder to limit temporary storage. The queue checks for 3 GB free before each new part.
 - Run `python3 batch/four.py --check` from `film/` to count finished frames. Run `python3 batch/four.py` to resume missing parts and assemble the picture with the storyboard mix and English captions. The first two clips passed the frame count check. Visual review and final sound checks remain open.
+
+### First 3D review copy · 2026-12-27
+
+Source revision `b156302` includes the revised family and refrigerator action. All 42 parts rendered, 7,780 frames at 1080p24. The 324.166 s picture and 324.181 s mix passed the duration check. All 93 dialogue starts matched. No black intervals of 0.25 s or longer detected. Reviewed sampled keyframes including the potato after the credits. A full viewing with sound remains open.
+
+The author requested local cleanup after upload. The project channel confirmed successful processing, unlisted visibility and English captions for [Part Four](https://youtu.be/WguziEyT2To). The API reports 5:25, so compare rounded duration with a one-second tolerance in future. Removed 864,589,567 bytes of local video and preview files including the master. Retained the mix, captions, timing, project and sources. Revisions require rendering the picture again.
