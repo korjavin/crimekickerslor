@@ -68,3 +68,11 @@ A fresh reader saw the three stories alone and chose the meal for the second pla
 Source revision `b156302` includes the revised family and refrigerator action. All 42 parts rendered, 7,780 frames at 1080p24. The 324.166 s picture and 324.181 s mix passed the duration check. All 93 dialogue starts matched. No black intervals of 0.25 s or longer detected. Reviewed sampled keyframes including the potato after the credits. A full viewing with sound remains open.
 
 The author requested local cleanup after upload. The project channel confirmed successful processing, unlisted visibility and English captions for [Part Four](https://youtu.be/WguziEyT2To). The API reports 5:25, so compare rounded duration with a one-second tolerance in future. Removed 864,589,567 bytes of local video and preview files including the master. Retained the mix, captions, timing, project and sources. Revisions require rendering the picture again.
+
+### Author review · 2026-12-27
+
+The author rejected the first cut. The search pattern and the spread of cold were hard to follow. Dialogue sounded clipped, music seemed absent, the scenes felt disconnected and the story lacked a surprise and a sustained joke. Check the stray arm at the peas, spring on the cuckoo, readable food, blanket silhouettes at 3:24, mitt construction and hands crossing carried objects.
+
+- Checked the local mix against all eight music files. All are present. Timing checks missed the listening problem. Review a continuous conversation and music transitions by ear before another full render.
+- Confirmed shot 408f runs from 3:20.67 to 3:24.67 and uses ellipsoids for blankets. The refrigerator shelves have repeated cartons. Inspect the extra arm in motion before assigning a cause.
+- Decided alone to propose a pressure pedal and voluntary exposure. A fresh reader understood why Pho-boman shows himself and flagged the distance from the quay to the kitchen. Stage the choice on the quay. This changes the approved pedal rule and remains under review. No new production started.
