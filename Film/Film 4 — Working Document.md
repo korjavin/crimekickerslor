@@ -82,3 +82,11 @@ The author rejected the first cut. The search pattern and the spread of cold wer
 The author requested rigorous outside criticism and a short result. Claude, AGY and Codex independently flagged the reversible pedal. The guard can simply step back on. Claude proposed a frozen wedge, AGY proposed completing the literal search, and Codex proposed trapping a boot. Prefer testing the completed search because it explains the whole force leaving.
 
 A fresh reader understood the voluntary appearance and laughed at the collar adjustment. They questioned how the patrol knew to use cold. Show the accidental peas freeze and a sharp partial scan before the signal spreads. Keep the sender and motive open. The photographic proof and removal of the pedal are proposals only. No production approval inferred.
+
+### Dinner in transit · 2026-12-27
+
+The author rejected the find versus bring distinction. The audience could not follow the cold, the appliances or the pedals in the actual film. Text comprehension did not predict screen comprehension. The first film has 30 subtitle cues of three words or fewer out of 90. The fourth has 71 out of 93. Restore a narrator who connects decisions and a recurring dinner theme.
+
+Claude suggested freezing mid-sentence. Neon suggested the pot, four bowls and four carriers. Test a voluntary surrender that ends the search. One robot brings the empty crate. Four struggle to carry it back. Inside, the friends have started dinner. A fresh reader followed the interrupted line and the choice but read the tablecloth as concealment. Show teeth chattering and a failed attempt to close a window instead. This was a text test only.
+
+A large wooden freight crate on a barge is a proposal, not established transport. Show the empty crate and route early. Block entry before packing, without phasing through steel or putting the group underwater. No new production or canon change approved.
