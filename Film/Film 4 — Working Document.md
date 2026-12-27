@@ -98,3 +98,9 @@ Author chose a voiced animatic made of actual 3D stills. Source revision `b3ce3b
 - The promise to eat together carries the story. The same voice take breaks at the first freeze and again in a separate line on the quay. The kitchen theme returns inside the freight crate. The search ends when the patrol collects Pho-boman. The destination remains open.
 - A fresh reader saw the rendered stills and English lines in order, without the premise. They understood the search, his choice, the extra weight and the dinner. They lost the bathroom detour, saw a blue double during the carry, read a night-to-day cut through the window and needed the narrator to identify the potatoes. Decided alone to remove the detour, change the selected carry frames, match the daylight and show both potatoes close up.
 - Rechecked the assembled file against all 78 selected shots and 38 voice segments. Picture and audio lengths match. This was a technical check. The fresh reader did not hear the mix or see the last changes. Full animation and upload remain outside this pass.
+
+### Beyond dinner · proposed ending
+
+The author wants a comic victory in this episode. Keep the dinner reveal and move it before loading. Claude proposed a walking box. The searchers would have to let it walk past. A fresh reader of a tablecloth trick expected the heroes to fall between the barge and the pier. Keep the pallet on the quay throughout.
+
+Decided alone to test four floor catches and four spoons. Opening setup must show how the catches work. Leave the gangway and rear access visible when the friends slip in. Establish the porters pulling backwards on deck with a hatch behind them. A second reader understood the escape but challenged the porters' direction of travel and the entry. Proposed final gag after that reading: the empty shell lands over the porters. No changes to the approved animatic yet.
