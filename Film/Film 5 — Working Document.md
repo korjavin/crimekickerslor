@@ -56,3 +56,19 @@ Two readers gave B 8 for interest and 9 for humour. Both caught the row's reflex
 AGY, Claude and Codex independently proposed runaway transport and a father whose size matters to his daughter. AGY and Claude also proposed a steam accident at the baths. Claude's school performance gave B its core. Hold the larger departures for the author. These include the boss returning as a crossing guard, joining dinner after a seesaw rescue or whistling on the pier, another merger in a flooded shaft and a robot learning to help on its own. The ninth note's effect and a robot's freedom to choose remain unresolved.
 
 Two readers of D independently gave 9 for interest and 8 for humour. Both understood the promise, the glove bow and the rattling swords. Neither reported a dull stretch. Both lost track of the girl at the encore. The revision keeps her in the audience's sight, with the wall between her and Primm. These scores describe reactions to prose. Physical timing and the last changes to the stage geography remain untested.
+
+## 28 December 2026 · The missing encore
+
+The author saw only the concert in the Russian review and felt the story broke off. That was the entire draft of D. The high scores above missed a basic question. Once the audience asks for an encore, what do the two actually perform? The next Russian review puts the revised concert and the three alternatives in one file.
+
+Neon wanted the encore played out. Helium wanted all thirty parents to matter and questioned why the girl had to be frightened twice. A separate editor suggested swapping the performers and having the audience copy Primm. Keep the wall available as a hiding place. Walking around it in full view must be his choice.
+
+Decided alone to try “Thirty” as a revision of D. The girl wants to see her father laugh while she performs. His phone follows her every move and hides his face. Primm realises that she could only hear the first laugh. On the encore he persuades the parents to use both hands. Tiebi outwits him, then chooses to put the phone away. The second branch from the old home video gets a laugh she can finally see.
+
+Two fresh AI readers understood the girl's wish, Primm's return, the phone gag and the second branch. Both lost track of the extra pair of hands at home. Simplified the reprise to the same two performers. Let the parents copy one another down the row and give Primm's expectation of an army a brief introduction. A third fresh AI reader saw the revision, understood the live reprise and the helmet joke, and felt the story ended. They still wondered how Primm crossed the wall and who Pho-boman was. Test the first crossing and introduce the friend earlier if this version goes forward. Plot choice remains open.
+
+### Scope of the concert proposal
+
+The author's two review comments refer to the audience copying the ear gesture and the finger standing in for a branch. Both line numbers match the displayed file. In a private revision the girl explicitly invites the audience to copy the performers and repeats the same face seen in the opening video. This addresses two local ambiguities only.
+
+The author then asked where the episode begins, how it follows the previous films, what forces the action and whether there are enemies. D was conceived as a standalone school concert. Its only direct plot connection is the invitation after the credits of Part Four. No enemy appears and the pursuit of Pho-boman does not advance. A, B and C are mutually exclusive alternatives, not additional acts. Decided alone to withdraw the recommendation of D as a whole episode. Retain the concert as possible material. No replacement plot has been selected or approved.
