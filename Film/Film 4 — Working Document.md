@@ -104,3 +104,10 @@ Author chose a voiced animatic made of actual 3D stills. Source revision `b3ce3b
 The author wants a comic victory in this episode. Keep the dinner reveal and move it before loading. Claude proposed a walking box. The searchers would have to let it walk past. A fresh reader of a tablecloth trick expected the heroes to fall between the barge and the pier. Keep the pallet on the quay throughout.
 
 Decided alone to test four floor catches and four spoons. Opening setup must show how the catches work. Leave the gangway and rear access visible when the friends slip in. Establish the porters pulling backwards on deck with a hatch behind them. A second reader understood the escape but challenged the porters' direction of travel and the entry. Proposed final gag after that reading: the empty shell lands over the porters. No changes to the approved animatic yet.
+
+### The escape · 2026-12-27
+
+The author requested a low-resolution review edit with the friends' shortcut. Local copy `out/film4/dinner/Dinner-escape.mp4`, 768×432, 234.5 s, selectable English captions. The earlier Dinner.mp4 is unchanged. Source revision `56029c8`. Use the extended edit and review scripts with `--escape`. No public release or full animation.
+
+- Reprise Primm’s shortcut with an actual door. Tiebi takes the pot. The coat vanishes into the side hatch before Pho-boman enters alone. Four red bolts bind the shell to the pallet. Butter frees the stiff bolts. The freight crane lifts the shell onto the four porters. The meal stays on the quay.
+- Verified all 123 picture samples and 49 voice segments against the assembled MP4. A fresh reader of only the final pages and corresponding English lines understood the entrance, extra dinner guests, butter, spoons, release and reversal. They missed the cause of the frost, which was introduced before the excerpt. Full-motion timing and audience listening remain to be tested.
