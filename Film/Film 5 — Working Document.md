@@ -1,0 +1,58 @@
+---
+tags: [film, development]
+status: draft
+---
+
+# Film 5 — Working Document
+
+## 27 December 2026 · Story proposals
+
+Pending the author's choice. The dinner escape in [[Film 4 — Working Document]] is provisional. All four stories can start on another winter day in Budapest. None settles who ordered the search or why.
+
+### A · One Coin Left
+
+Tiebi wants one good photo with his daughter. She lays out their previous attempts in the booth. Each shows her next to a stomach in a mustard shirt. “One coin left, Dad.”
+
+Three empty spaces light up. He sits her on his lap. She straightens his beret. He beams, grows and lifts her to the ceiling. Click. Two knees fill the first space. “Don't make me happy.”
+
+They sit poker-faced. He returns to normal size. Click. Both faces perfectly centred. “Perfect.” She draws a smile over his mouth on the misted glass. “Almost.”
+
+One space left. The light blinks faster. “What if I ruin it?” His breath catches. He shrinks beside her, first to her shoulder, then to her elbow. She sits him on her lap and straightens his beret. Click. The last photo catches her tiny dad just starting to laugh. Two enormous legs slide out from under the curtain.
+
+### B · My Forest
+
+At a school play, the king leans out of a painted castle. “My forest!” Tiebi's daughter plays a tree. She wiggles one twig. Her proud father grows in the front row against the stage. Everyone behind him climbs onto their seats. “Dad!” He settles down. Everyone sits. She wiggles the other twig. A collective sigh. Up they go.
+
+The king's ladder knocks a brace loose. Tiebi catches the falling scenery over the children. Fear makes him shrink. “Dad. Watch!” As the edge drops, his daughter opens paper flowers right under his nose. He beams and grows, lifting the castle clear. He stands it upright while the king replaces the brace. At curtain call Dad leaps to his feet. So does the entire row behind him.
+
+### C · Behind You
+
+Windman finds ten children by their breathing. A boy hiding behind him sneaks round to the front. “Still you.” A leak fills the courtyard with steam. The blue outlines vanish as the cloud reaches him. His fan briefly clears a path, but the leak fills it again. He follows the fence by touch to the gate. He calls for the children. They cling to their hiding places. “My turn to hide!” He bangs the bars. “I'm NOT at the gate!” The children follow the noise. “Worst hiding place ever.” He counts heads by touch. Nine. Silence. A tug at the back of his shirt. “Behind you.”
+
+### D · Solo
+
+At the school talent show, the host announces “My Morning. A solo.” Backstage, Tiebi's daughter grabs Primm's hand. Her knees are knocking. “I can't go out there alone.” He promises, “Together.”
+
+They face the crowd. Now his knees knock. The two swords on his back rattle in time. He backs away, turns blue and slips through the plywood scenery. Laughter. Her hand hangs empty. A black glove comes back through the wall and takes it.
+
+She pulls her stool up to the wall, sits and hides her arms behind her back. “Good morning!” Two impossibly long arms wave from either side of her. “First I wash my face.” The gloves rub her ears. “My FACE.” Both gloves cover her mouth. A muffled “Thank you.”
+
+She bows and presents the wall. Two gloves bow at the wrists. Primm heads for the exit behind the set. “Encore!” She stops two steps short of the wings, still in full view. Her knees knock. She reaches for the wall. Nothing.
+
+Footsteps. Primm walks around the edge of the scenery and takes her hand. His swords still rattle. She taps her foot in time. The audience joins in.
+
+### Development notes
+
+Neon and Helium both picked Primm from the first pitches. Both asked why he would go on stage. Neon wanted him to come out voluntarily. Helium suggested a bow to the wall. Keep both. A friend scared of the same thing needs him twice. Keep steel props away from the plywood and leave his usual swords on his back.
+
+Both peers found the original photo premise too predictable and the steam rescue short on laughs. Helium preferred the revised three-photo story to the falling castle. Use the blinking light in A, keep the castle moving in B and show the failed fan and failed call in C.
+
+Decided alone to recommend D for an episode and A as a short. The first two photos each change what a good photo means. B offers the strongest physical comedy and a rescue. C needs a clear demonstration of how steam interrupts Windman's perception before the emergency.
+
+Five fresh AI readers saw only story text in different pairings. The first three read versions of A. All three gave A 9/10 for interest and 8/10 for humour. They understood the knees, the order to stay unhappy and the reversal on the lap. Replaced an ambiguous countdown with three spaces, then replaced “That's not my dad” with a drawn smile. Show the whole father shrinking beside his daughter. A fourth reader of A gave it 8 and 9 after the revisions. Keep the pause after “Perfect” short and draw the smile on the glass covering the second photo.
+
+Two readers gave B 8 for interest and 9 for humour. Both caught the row's reflex. A falling roof left no clear escape. Switched to stage scenery, then moved Dad to the stage edge and removed a gag with the window. One reader gave C 8 and 6. The last child landed, the route to the gate needed clarification.
+
+AGY, Claude and Codex independently proposed runaway transport and a father whose size matters to his daughter. AGY and Claude also proposed a steam accident at the baths. Claude's school performance gave B its core. Hold the larger departures for the author. These include the boss returning as a crossing guard, joining dinner after a seesaw rescue or whistling on the pier, another merger in a flooded shaft and a robot learning to help on its own. The ninth note's effect and a robot's freedom to choose remain unresolved.
+
+Two readers of D independently gave 9 for interest and 8 for humour. Both understood the promise, the glove bow and the rattling swords. Neither reported a dull stretch. Both lost track of the girl at the encore. The revision keeps her in the audience's sight, with the wall between her and Primm. These scores describe reactions to prose. Physical timing and the last changes to the stage geography remain untested.
