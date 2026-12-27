@@ -111,3 +111,15 @@ The author requested a low-resolution review edit with the friends' shortcut. Lo
 
 - Reprise Primm’s shortcut with an actual door. Tiebi takes the pot. The coat vanishes into the side hatch before Pho-boman enters alone. Four red bolts bind the shell to the pallet. Butter frees the stiff bolts. The freight crane lifts the shell onto the four porters. The meal stays on the quay.
 - Verified all 123 picture samples and 49 voice segments against the assembled MP4. A fresh reader of only the final pages and corresponding English lines understood the entrance, extra dinner guests, butter, spoons, release and reversal. They missed the cause of the frost, which was introduced before the excerpt. Full-motion timing and audience listening remain to be tested.
+
+### The heavy box and the school curtain · 2026-12-27
+
+The author liked the new cut, asked for particular care with hands, butter and crate walls, and wanted a lead into the next story after the end card.
+
+- Chose the school show from Part Five option D, “Solo”, provisionally. The girl asks Primm to go on stage with her. He is quite prepared to take on thirty robots. She says “Parents.” He jumps behind her. The question for the next film is who will help whom onto the stage. Avoid giving away the act. This choice does not settle Part Five.
+- A fresh reader saw the first nine key poses with dialogue. They understood the parents joke but thought the pair were on stage already and could barely see Primm get scared. Moved them backstage and gave him a visible retreat before the peek. Keep this after the end card so the escape and the meal still close Part Four.
+- The empty crate and the loaded one share a grip. Measured 144 hand positions for delivery and 636 for the failed solo lift and the four-robot lift. The minimum clearance to the crate envelope was 108.9 mm. The magnets stayed against the undersides of the rails. Check the lid, hatch, hoist and adjacent scenes again during full animation.
+- Primm slides the dish along a clear strip of table. Across 144 poses, the closest hand vertex was 53 mm from the butter. The glove follows the rim within 1.6 mm during the push. In the spoon insert, lift before reaching across the dish. Check the wrist and sleeve bounds and use a side view to keep the air gap readable.
+- A second fresh reader saw the new poses and dialogue. They identified the jump behind the girl and expected her to lead Primm on stage. Both readings used images and a transcript with sound cues. Neither was a listening test.
+
+Review copy `out/film4/dinner/Dinner-pilot.mp4` runs 4:06.125 at 768×432. The tag starts at 3:52.29. The separate excerpts end in `-hands.mp4` and `-tag.mp4`. Source revision `e5928d1`. From the generator's film folder, use `bash batch/dinner_motion.sh delivery carry bolts pass tag` and `board/dinner_motion.py` with NumPy and the extended animatic present. The pilot has 12 distinct poses per second in moving shots on a 24 fps timeline. Other shots retain the board. Verified the edit against all 5,907 output frames and 54 voice segments. No new upload.
