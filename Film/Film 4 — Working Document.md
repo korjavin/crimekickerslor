@@ -176,3 +176,9 @@ The author saw a jump during unloading and a mismatch between narration, Tiebi's
 The YouTube link above still points to the version that prompted these notes.
 
 Local review excerpt `out/film4/dinner/qc-choice/Part-Four-Review.mp4` covers Choice frames 314–1037, 724 frames at 24 fps, 640 × 360. Both tracks last 30.167 seconds. The five recorded entrances measured on the decoded excerpt match the intended frame. Checked consecutive frames for the start and pause of “Tonight”, the reaction and the camera direction during unloading. Separately inspected eight stills around the butter request. The rest of the film has not been rebuilt. No listening test.
+
+### Corrected review upload · 28 December 2026
+
+[Crime Kickers — Part Four](https://youtu.be/AvidRO2Ri9o) is the current unlisted review copy on @crimekickers. The full 1920 × 1080 master has 6,051 frames at 24 fps (4:12.125). All frames matched the edit within encoding tolerance. The decoded master matched all 54 dialogue entrances. Inspected selected frames of the delivery, invitation, rescue, butter request and school tag. No listening test of YouTube playback.
+
+YouTube confirmed successful HD processing, duration 4:13 and a serving English caption track. After these checks, the author’s one-time exception to the no-deletion rule was applied only to O1fmBUa0hf0. The API returned only AvidRO2Ri9o when both IDs were queried again. Removed the intermediate render files and superseded assembly.
