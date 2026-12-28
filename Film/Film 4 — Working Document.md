@@ -142,3 +142,20 @@ All 24 groups finished. Assembly verified 5,907 frames at 24 fps, 1920 × 1080, 
 At 02:20.750 the joined master cuts from frame 3377 (Pho-boman's helmet still beside Tiebi at the table) to 3378 (already facing the patrol outside). Checked the decoded frames and the source. The standing pose in `s4meal.py` never leaves the table. The first pose of `goodbye` in `s4shortcut.py` is stationary. “Found him” starts at 02:21.042. The choice cannot fit in seven frames.
 
 Proposed insert, about four seconds. Keep the girl's window as the reason. Pho-boman looks back at her, turns away from Tiebi's offered hand and leaves the kitchen. Cut on movement to the street door. He steps into the patrol's path of his own accord and stops in the existing pose. Only then does the robot recognise him. Leave the pot with Tiebi. Match the return glance in the farewell. Reuse existing footage, extend the sound bed with footsteps and cold air, move downstream cues and captions together and verify the tag. Test the choice with a fresh viewer before a full-resolution insert. Assessment only. The reviewed master remains unchanged.
+
+### The choice · 28 December 2026
+
+The author approved showing Pho-boman leave to save the girl. Generator revision `04e5f83`. Preserve the 4:06 review master. From the generator's film directory use Blender's bundled Python with `batch/dinner_choice.py --render` for the two missing takes, then `batch/dinner_choice.py` for assembly with the existing Dinner sources. These commands produce a separate local cut. No dialogue was added.
+
+| Incoming frame, zero based | Time | Action |
+| --- | --- | --- |
+| 3378 | 02:20.750 | Pho-boman looks up from the table towards the window. |
+| 3400 | 02:21.667 | Return to the shivering child in her mother's arms. Tighter crop of 22 frames from the existing window take. |
+| 3422 | 02:22.583 | Pho-boman turns away from the table and walks out of frame. |
+| 3456 | 02:24.000 | He walks out of the doorway and stops in front of the patrol. The door closes behind him. |
+| 3522 | 02:26.750 | Original recognition shot, matching the approach. “Found him” starts at 02:27.042. |
+| 5719 | 03:58.292 | Original school invitation after the end card. |
+
+The insert adds six seconds of wind, footsteps and a pause. A fresh AI viewer saw ordered images and lines without the premise. They described voluntary surrender to protect the girl. They could not tell the destination from the shorter excerpt ending on Tiebi with the pot. The 38-second local review excerpt includes the start of the escort.
+
+Verified the local Choice master against all 6,051 source frames at 1920 × 1080 and 24 fps (4:12.125). Checked the final approach against the first recognition frame. All 63 embedded captions retain their text and expected timings. The master contains the exact new AAC mix. Compared with the older mix, re-encoding changed the waveform slightly, most noticeably in measurements of the first second (correlation 0.977, RMS difference 0.000725). Measured zero sample offset there and at four points after the insert including the tag. No listening test or new upload.

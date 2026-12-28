@@ -4,7 +4,27 @@ canon: draft
 status: active
 ---
 
-# Film 4 — Three Steps
+# Film 4 — Dinner
+
+[[Film 4 — Working Document]] · Review cut with the courtyard insert · 24 fps
+
+| Time | Action | What the viewer must understand |
+| --- | --- | --- |
+| 00:00 | The wrong delivery, the hunt and the crane | They want Pho-boman. Four bolts hold the crate to its floor. |
+| 00:28 | Dinner interrupted | His friends promised him a night off. Cold stops him mid-sentence. |
+| 00:59 | Escape and pursuit | Primm forgets the others need doors. A patrol discovers how to slow Pho-boman down. |
+| 01:31 | The chase and the potatoes | Pho-boman catches Tiebi, who returns the favour by warming him. |
+| 02:01 | A window across the yard | The friends are safe. The girl cannot shut out the cold while the search continues. |
+| 02:20.750 | The choice | Tiebi offers the table. Pho-boman looks back at the child, leaves his place and steps out into the patrol’s path. He stops before the scan. Tiebi keeps the pot. |
+| 02:26.750 | Recognition and farewell | The robot reports success. The search stops. The cold interrupts the farewell. |
+| 02:38 | Two routes to the quay | The escort takes the long way. The other three take the pot through the shortcut and get into the crate first. |
+| 02:54 | A heavy delivery | Four porters are needed. Inside, Pho-boman finishes his sentence and finds dinner waiting. |
+| 03:12 | Butter and four spoons | All four friends free the floor. The crane takes the shell away and leaves the meal on the quay. |
+| 03:58.292 | After the credits | Primm fears the audience at the school show. |
+
+## Archived cut · Three Steps
+
+The remaining pages describe the earlier pedal version. Use the table above for the current edit.
 
 [[Фильм 4 — Арка сюжета]] · [[Film 4 — Working Document]]
 
