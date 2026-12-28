@@ -163,3 +163,16 @@ Verified the local Choice master against all 6,051 source frames at 1920 × 1080
 ### Choice review upload · 28 December 2026
 
 Uploaded [Crime Kickers — Part Four](https://youtu.be/O1fmBUa0hf0) to @crimekickers for review. YouTube confirmed unlisted visibility, successful processing, English captions and a rounded duration of 4:13 (source 4:12.125). The six-second change starts at 2:20.750. The previous upload remains untouched. Per the author's cleanup request, removed 800,968,132 bytes of local video, render frames and previews, including the master. Retained the edit plans, audio, subtitles, source and verification reports. Rebuilding locally requires rerendering the Dinner takes before the Choice inserts.
+
+### Review corrections · 28 December 2026
+
+The author saw a jump during unloading and a mismatch between narration, Tiebi's face and his invitation. The upload could not be decoded locally for comparison. Using the retained Choice mix, `film/batch/dinner_sync.py` found all 54 dialogue entrances at the intended frames, including both halves of each interrupted line. An artificial one-frame slip was detected. This checks audio placement only.
+
+- 00:16.042. The previous camera reversed at frame 37 of the delivery, while the crate was descending. Stay on the handle side from pickup to rest. The revised 72-frame take passed all 144 hand contact checks.
+- 00:28.500. Key the mouth at rest before each line so a listening character does not inherit the first speech shape during narration.
+- 00:34.208. Time Tiebi's mouth to the recorded syllables and pauses. Show the group on “All four of us”, then Tiebi with his guest until “guest” is finished. Reserve the silent reaction for the end.
+- 03:12.583. Stay with Tiebi for the butter request before cutting to the plate. Keep the existing voices and timecodes.
+
+The YouTube link above still points to the version that prompted these notes.
+
+Local review excerpt `out/film4/dinner/qc-choice/Part-Four-Review.mp4` covers Choice frames 314–1037, 724 frames at 24 fps, 640 × 360. Both tracks last 30.167 seconds. The five recorded entrances measured on the decoded excerpt match the intended frame. Checked consecutive frames for the start and pause of “Tonight”, the reaction and the camera direction during unloading. Separately inspected eight stills around the butter request. The rest of the film has not been rebuilt. No listening test.
