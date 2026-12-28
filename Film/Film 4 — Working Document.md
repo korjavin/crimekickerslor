@@ -134,3 +134,11 @@ The author approved rendering the pilot cut for a morning viewing. Preserve its 
 - The assembly test caught a luma conversion on the raw video pipe. Explicit colour tags corrected it. The test passed with the same audio packets and 5,907 frames. A probe caught a missing frame in the crane recoil. Restored the original 18-frame timing.
 - In the first kitchen probe a finger crossed the refrigerator door by 29 mm. Reorient the hand, follow the pull with planted feet and stop constraining the palm when it leaves the door's sweep. Checked all 186 robot poses by the window and refrigerator. The closest vertex stayed 3.8 mm from the door and 1 mm from the handle.
 - Generator revision `35f00d0`. The two opening takes passed Full HD checks before the overnight queue continued. The assembly script writes `out/film4/dinner/Crime-Kickers-Part-Four.mp4` after verification and records the result in `full/verification.json`. Final viewing remains pending.
+
+### 28 December 2026 · Full HD review and the courtyard cut
+
+All 24 groups finished. Assembly verified 5,907 frames at 24 fps, 1920 × 1080, 246.125 seconds, the approved audio and English captions at 03:03. The author liked this cut and flagged one missing transition. The previous YouTube upload is a different edit.
+
+At 02:20.750 the joined master cuts from frame 3377 (Pho-boman's helmet still beside Tiebi at the table) to 3378 (already facing the patrol outside). Checked the decoded frames and the source. The standing pose in `s4meal.py` never leaves the table. The first pose of `goodbye` in `s4shortcut.py` is stationary. “Found him” starts at 02:21.042. The choice cannot fit in seven frames.
+
+Proposed insert, about four seconds. Keep the girl's window as the reason. Pho-boman looks back at her, turns away from Tiebi's offered hand and leaves the kitchen. Cut on movement to the street door. He steps into the patrol's path of his own accord and stops in the existing pose. Only then does the robot recognise him. Leave the pot with Tiebi. Match the return glance in the farewell. Reuse existing footage, extend the sound bed with footsteps and cold air, move downstream cues and captions together and verify the tag. Test the choice with a fresh viewer before a full-resolution insert. Assessment only. The reviewed master remains unchanged.

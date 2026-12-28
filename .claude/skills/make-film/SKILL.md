@@ -1,6 +1,6 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first three films.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first four films.
 TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
@@ -35,6 +35,7 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 - Generate, show, get a yes, go on. Show variants a / b / c, name your favourite, and ask one decision per question.
 - Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`. A cut the author wants to change by hand: FilmCraft (`cut.py` leaves a `.fcproj`).
 - Whole videos go to YouTube, never as files in the chat. Clips on a page: about 10 MB at most.
+- After each revdiff review collect the exit status and read all inline and file comments before continuing. A closed review without comments leaves approval open. When working with peers check the pane mailbox before reporting conclusions. Confirm delivery separately from sending.
 - Show a **moving clip with sound** early. The author cannot judge the engine by stills, and asked for a real clip as proof.
 - The author looks first at hands, then faces, then the walk. Check these yourself before showing.
 - Log every decision the same day in the film's working document, and write "Decided alone" when nobody was asked. A choice such as winter or summer belongs to the whole film: ask once, early.
@@ -53,7 +54,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - **The tools know films by name.** Film two is the word `two`: `film.py` (`TWO`), `subtitles.py`, `board/shots_two.py`. Ids and scene files of film N start with N (`205a`, `s205_dark.py`),
   so pictures, voices and clips of all films lie side by side. The word `three` already works in every tool. For film three write:
   `board/shots_three.py` and `board/audio_three.py` (copy the form of `_two`), scenes `scenes/s301_<name>.py` and up, helpers in `scenes/three_common.py`, and the list of scenes in `THREE` in `film.py`.
-  Film four needs one more entry in `FILMS` (`film.py`) and `FOLDER` (`board/make.py`).
+  Part Four has a `four` board folder but no `FILMS` entry. The reviewed Dinner cut uses `board/dinner.py`, `board/dinner_motion.py`, `batch/dinner_night.py` and `batch/dinner_finish.py`. Check the actual edit against the working document before choosing a render path. The earlier pedal cut has different timings.
 - The cards with the name are ready: `s17_card title3` (scene `300`) and `s17_card end3`. A card in the storyboard is a shot without references and text, and its clip must lie in `board/pics/` first:
   `blender -b --python scenes/s17_card.py -- <dir> title3 half`, then `ffmpeg -framerate 24 -i <dir>/f_%04d.png -pix_fmt yuv420p board/pics/300a.mp4`.
 - **Tag the finished film** in the code repo (`film-one`, `film-two`).
@@ -77,10 +78,16 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
 - Follow one prop through the cut. Point to who holds it before and after each shot. If a second attempt teaches the same rule, try cutting it. In part three Primm stays down, the robots pass the box and Windman scans the route. Losing the box again cost nine seconds and made it look as if there were two boxes.
+- For each change of place, group or goal, record a short continuity note in the scene list. Carry it into the brief for the next scene. Include the last visible positions, who knows what, prop holders, open doors, the action causing the change and the first visible result. If we cut away to a reaction, compare the returning character with their last appearance too.
+- Have a fresh viewer stop at the new location and explain who moved, why now, who saw them and what they left behind. Ask which visible action proves it. A correct guess from dialogue alone can hide a missing shot. Omit routine travel when the departure and arrival are clear. Keep the moment someone chooses to leave.
+- Part Four example at 02:20.750 in the 4:06 cut. Tiebi offers the table. Pho-boman is still there. Next he faces a patrol outside. The missing action is his voluntary surrender. Show him leave and approach the patrol before “Found him.” Check that the audience distinguishes surrender from an ambush.
 - **Blind viewer:** give the pictures and lines to an agent that does not know the plot and let it retell the story. In film two it found nine places to mend before any 3D.
 - Check small things in every picture: bowls of people who still wait for soup are empty; who can see the sticker; which name each person uses.
 
+- Test the entire cause and effect on a newcomer, then test the edited pictures separately. In Part Four written summaries made the cold and pedals sound clear while viewers missed them. Show a cause, a visible consequence and someone acting on it before scaling up to a city. Keep a second version of a gag only if it changes the outcome.
+
 ### 3. Voices ✋
+- Listen to several adjoining scenes as one conversation. Leave room for complete thoughts, reactions and recurring music. Let a dry narrator connect decisions. Reserve clipped speech for a deliberate payoff like the interrupted dinner farewell in Part Four.
 - `voice.py` gives the sound and the time of every letter, which moves the mouth. Lengths of lines set the lengths of shots, so voices come **before** scenes.
 - Let the author hear voices with real lines. `audition.py` makes new narrators from a description. The narrator of film one is the "tired detective" (id in `board/shots.py`, `N`); the author rejected "Ivan".
 - An odd name is written for the voice as it sounds ("Tybee") and in subtitles as it is spelled ("Tiebi"): `subtitles.py` turns it back.
@@ -109,6 +116,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Check **every frame** around contact and release in the final camera. Every ninth frame can miss a hand crossing a face. If the view is ambiguous, inspect from the side to distinguish overlap from penetration. Check the path of wrists, elbows, feet and moving lids. In part three the fingers clear the carton before the flaps close. On the way out Tiebi holds on until his boots touch snow.
 - For a close grip, check the posed mesh in the prop's coordinates. Include thumbs, fingertips and forearms. Measure contact with the handle separately from clearance to forbidden surfaces. In part four, the magnets touch the rail while the hands stay outside the crate. Primm pushes the rim of the dish. Only the spoon touches the butter. Run these checks on every source pose even when the preview skips frames. Keep the measurements beside the render and review the actual cut for misleading overlaps.
 - Check the last second of one scene together with the first second of the next. Match poses, screen direction and hand occupancy. If someone changes sides, show the crossing or establish the new angle. In 308–309 we had to show Primm getting up beside Windman and Pho-boman approaching.
+- Treat recurring background people as actors. Check their faces and silhouettes at viewing size, give them different reactions and keep their seats consistent. In 408f two smooth ovals meant as blankets hid the bodies. Test a moving sample before multiplying a crowd.
 - Inspect a short clip at normal speed and in slow motion when playback is available. If working from stills, use consecutive frames from the joined video and say what remains unverified. A blind retelling tests comprehension. It can miss a bad grip.
 
 ### 7. Join
@@ -122,6 +130,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
   It finds the flap of cloth that covered a face for one frame, which a sheet of every 12th frame misses. A very short word ("No.") may be reported as not heard.
 - `$B sound_places.py <work>/work <work>/out three` compares the place of every sound with its plan. ffmpeg once mixed one clip 20 seconds off without an error; `join.py` again mends it. Run it after every join.
+- Repeat the continuity check on the joined master after timing changes. From the generator root run `python3 film/check_cut.py movie.mp4 3378 review.jpg` for one cut in a constant-rate MP4. Use the zero-based first frame of the incoming shot from the final edit. The top row ends on the outgoing frame and the bottom starts on the incoming frame. Watch the surrounding action with sound as well. A jump detector cannot spot missing decisions. For an insert, recheck both new boundaries, subsequent cues, captions and the post-credit scene.
 - **Blind viewer of the finished film:** an agent that knows nothing gets the `.srt` and sheets with a still every 1.5 seconds, and retells the story. In film two it found steam that looked like boulders and the lever nobody saw. Check each of its picture complaints at full size: several were false.
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
