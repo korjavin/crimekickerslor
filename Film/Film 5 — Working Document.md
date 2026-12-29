@@ -167,3 +167,13 @@ The author spotted the cook intersecting the chest, gloves through the top hat, 
 Reused the first master’s video packets for unchanged shots and copied its audio stream intact. The audio hashes match. The reduced-resolution comparison found changes only in those six shots. All 6,092 frames, 35 dialogue captions and 29 sound cues passed the same checks. Inspected selected frames and close crops. Both review cuts remain available by link.
 
 YouTube confirmed processing succeeded for the second cut, unlisted, 4:14, with English subtitles.
+
+### 29 December 2026 · Hand poses
+
+The author noticed upturned wrists on the key and envelope. In 505b and 509a the actors had been given palm-up targets. An independent issue affected the cook. After moving her arm away from the apron, the rig moved the fingers but the matrices used for positioning props still described the earlier pose. The two grip points differed by 104 mm in the key test and 222 mm in the envelope test before correction.
+
+The cook now returns the corrected matrices for all finger bones. A Blender regression test checks two poses for her and one for Primm. All three grips pointed down, and the computed and evaluated thumb/index midpoints matched within 0.1 mm. This concerns the rig and does not guarantee mesh contact throughout an animation.
+
+Decided to hang the key vertically when carried and retain the horizontal shaft at the lock. Adjusted the magician’s stance and open lid angle for the handoff. The hat is still supported from underneath. The envelope turns with Primm’s grip as he lifts it clear of the hat.
+
+Third cut. Eleven shots rendered. The ten visible changes are 505a, 505h, 505i, 505b, 506b, 508a, 508e, 509a, 509f and 509e. The 96 decoded frames of 507e were identical to the second cut. The comparison against the assembled sequence passed for 6,092 frames, with matching audio hashes, 35 dialogue captions and 29 effects checked. Visual review used selected frames and close crops. YouTube confirmed processing succeeded, unlisted, 4:14, English captions available. Kept all three masters.
