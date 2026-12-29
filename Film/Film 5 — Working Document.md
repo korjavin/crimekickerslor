@@ -97,3 +97,7 @@ After story approval, test one short moving audience passage at viewing size bef
 ### 29 December 2026 · The illusionist
 
 The author chose to explore option B from the new villain shortlist, a professional illusionist who steals the school meal collection to applause. This replaces the impersonator for this trial. The school performance, Primm's stage fright and the individual parents remain central. The plot is open.
+
+### 29 December · What the audience must see
+
+The author wants the parents visibly contributing money and the total to register in the story. Ten thousand dollars was an example. The illusionist uses ordinary stagecraft. Show the audience exactly how he takes the real money. Give Pho-boman a part unrelated to dinner. The author requested a discussion with Neon before the next proposal.
