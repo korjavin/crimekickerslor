@@ -101,3 +101,11 @@ The author chose to explore option B from the new villain shortlist, a professio
 ### 29 December · What the audience must see
 
 The author wants the parents visibly contributing money and the total to register in the story. Ten thousand dollars was an example. The illusionist uses ordinary stagecraft. Show the audience exactly how he takes the real money. Give Pho-boman a part unrelated to dinner. The author requested a discussion with Neon before the next proposal.
+
+### 29 December · Approved direction and required opening
+
+The author liked the revised illusionist story and confirmed Part Four is published. Start Part Five with the actual school invitation from the published film, including the original dialogue and Primm's reaction. No preceding recap narration. Use the existing footage and leave Part Four untouched.
+
+Source in the sibling repo is `out/film4/dinner/Crime-Kickers-Part-Four-Choice.mp4`, from 03:58.292 (zero-based frame 5719 at 24 fps) to the end at 04:12.125. Checked against `Dinner-choice-en.srt`, cues 59–63. The girl asks Primm to go on stage with her. “Thirty.” “Robots?” “Parents.” The exchange does not mention charity. Decided alone to propose a direct cut from his reaction to the school fundraiser sign and the first parent contributing money.
+
+Keep the visible count to one million forints, Tiebi's final contribution, the girl's sun on the red envelope, the glove act behind the wall and Pho-boman operating the spotlight. Show the false bottom from Primm's side. Parents pass the hat along. Primm asks for the light, retrieves the envelope and the girl reveals the other stolen belongings. They perform the encore in full view. The magician's intended getaway and Windman's contribution still need work.
