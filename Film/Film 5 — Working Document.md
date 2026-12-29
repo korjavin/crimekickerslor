@@ -93,3 +93,7 @@ Decided alone to propose a thief copying the knight on the girl's poster. The mi
 **Audience quality for a future approved version.** The old 408f blanket shapes hid both bodies. The old hall repeated eight seated designs. The adult extras have very limited expressions. A higher resolution will preserve these defects. Give recurring parents individual faces, builds, hair, posture and gestures. Keep their seats and sight lines consistent. Prioritise the woman who took the picture, Tiebi and the people who help stop the cart. Stagger recognition, doubt and action around the room. Include viewers with empty hands.
 
 After story approval, test one short moving audience passage at viewing size before committing to the full hall. Read the change from delight to suspicion in a face without dialogue. Check the same parent from the stage and in close view, hands actually holding the phone, sight lines, seated legs, sleeves, seat backs and the transition to standing. No Part Five models or renders have been started.
+
+### 29 December 2026 · The illusionist
+
+The author chose to explore option B from the new villain shortlist, a professional illusionist who steals the school meal collection to applause. This replaces the impersonator for this trial. The school performance, Primm's stage fright and the individual parents remain central. The plot is open.
