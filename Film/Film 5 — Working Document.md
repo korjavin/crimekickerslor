@@ -135,3 +135,11 @@ Board for author review at code commit 1a50e3c. 54 shots, 5,084 frames at 24 fps
 The first sound board is not approved. The author found the glove routine too slight even though the blind readers followed it. Find a more spectacular use of Primm's ability, possibly apparent levitation directed by the girl. Show the thief in street clothes joking with his accomplice in the waiting car before he changes into stage clothes. Remove the mid-show negotiation with the taxi. Explain why the audience allows him to leave, and give the chest and key an observable payoff or rethink the device. A hat switch was a suggestion. The audience must be present throughout the performance. Only the tag is empty.
 
 Decided alone to propose a moon act using black gloves against a dark flat, and a challenge to lock the magician outside while the cook opens the chest. These ideas await the author. The first board remains available for comparison.
+
+### Moon revision · production authorised
+
+The author approved the moon routine, the pair of thieves before the show and the invitation to lock the magician out. They requested independent production through subtitles and an unlisted channel upload while away. Public release stays with the author.
+
+Decided alone to give the car orange mirror dice and the driver an orange cap. The audience never reaches ten. The cook unlocks the empty chest and puts the recovered envelope inside. The girl almost sneezes again at the encore. Her partner hugs the moon before they bow. Keep the three anonymous claps. The new board has 64 shots including the original invitation and end card. The cut runs 6,092 frames, with five returning lines and thirty new lines. Use George for the magician, Charlie for the driver. Six original instrumental cues, with silence around the slow claps.
+
+The four-second motion test showed the moon lift and sneeze. Bring Primm farther through the wall for the catch. Use the streaming workflow to keep intermediate frame storage small. The English captions include the sneeze and three claps.
