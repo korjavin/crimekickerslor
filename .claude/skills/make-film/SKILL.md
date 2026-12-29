@@ -83,6 +83,11 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Canon questions go to the author. Film-only facts are logged as film-only.
 
 ### 2. Storyboard with sound ✋
+- The author wants the first sound board to feel like a story told aloud. Give the
+  narrator complete thoughts that carry across picture changes. Use an original
+  background score under the action, duck it for speech, and let it drop out for
+  a crucial sound or exchange. Listen to several cuts together with the picture
+  hidden. A child should be able to follow the thread between the short replies.
 - Test the hardest joke in context with a fresh viewer before locking voices. Use the questions under Part Five below.
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.

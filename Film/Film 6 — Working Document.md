@@ -9,3 +9,9 @@ Decided alone for the trial to keep the accident reminder short, give the girl o
 A fresh AI viewer saw the ordered storyboard pictures and dialogue, with the three sound cues indicated. They retold the move from fear to the reminder about Windman’s origin, then to the decision to return at the three knocks. They laughed at the moon balanced on a boot and Dad sleeping through the eleven-minute moonrise. They wondered about Dad growing and the queue. Decided alone to explain his power before the lift, place the joke about the beam on the lift, and mention word spreading before the queue reveal. This was a comprehension check on pictures and lines, not a screening with children.
 
 The first knock recording had only two strong attacks. Repeated the first impact at the spacing of the original three claps. The board uses temporary speech and effects without an added score. Check the position of Windman and the mittens between shots and the geometry of the fallen flat before animation.
+
+## 2026-12-29 · Narrated sound trial
+
+The author found the isolated lines hard to follow when attention wandered and asked for more narration and background music. Keep the original board. Run board/six_story.py from film after the 320-second board exists. The new story project keeps the picture timings, the established narrator and the character takes. Nineteen new readings and two retained cues give the narrator about 130 seconds. Let full thoughts run over cuts. The box memory runs into the reach for the mitten. Leave room to hear the reply about being a robot, the three knocks and Windman's first applause.
+
+Three original instrumental cues from Sound cover the discovery and mittens, the stage act and accident, then the rescue and morning. The editable trial is story.fcproj. This is a listening pass for the author. Timing and final voices remain open.
