@@ -63,6 +63,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
+- Read the Part Five lessons below before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
 - Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the introduction, the facts and the last part as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
 - Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
@@ -75,6 +76,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Canon questions go to the author. Film-only facts are logged as film-only.
 
 ### 2. Storyboard with sound ✋
+- Test the hardest joke in context with a fresh viewer before locking voices. Use the questions under Part Five below.
 - `film/board/shots.py`: one picture per beat with id (`03a`), references, description, lines, shortest length. `python3 film/board/make.py` makes pictures (ElevenLabs), voices and a film to watch.
 - This is the cheapest place to find holes. Do the cut test (point 2 above) here on every pair of shots.
 - Follow one prop through the cut. Point to who holds it before and after each shot. If a second attempt teaches the same rule, try cutting it. In part three Primm stays down, the robots pass the box and Windman scans the route. Losing the box again cost nine seconds and made it look as if there were two boxes.
@@ -95,10 +97,12 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Narrator: dry, short, one or two sentences. He explains what a picture cannot, and never repeats what we see.
 
 ### 4. Heroes and places ✋
+- Compare a full-size audience crop with a finished earlier shot. Start from the detailed adults in `film/scenes/five_audience.py` where appropriate.
 - What exists: heroes `tiebi, windman, primm, phoboman, rtv02, daughter, boss, lunchlady, children` in `heroes/`; places in `sets/`; `things.py`, `fx.py`, music and sounds in `sound/`. List them before making anything new.
 - New hero: reference pictures (front, side, back) → ✋ → model in code → sheet from all sides beside the reference → walk clip → ✋. Agents can do heroes and places in parallel.
 
 ### 5. One pilot scene ✋
+- Pick a moving contact or a difficult silhouette for the pilot. Test the final camera and neighbouring cuts. Run the grip checks below before multiplying a rig across shots.
 - Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard; in film two scene 8 (`s208_boss.py`).
 
 ### 6. All scenes, full size at once
@@ -125,6 +129,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - For a partial render, follow `film/batch/README.md`. Check the decoded audio length and cue positions across the first restored frame. Keep the video filter separate from the audio mix in `mix.py`. A change between RGB and RGBA once restarted the sound while the reported track lengths still matched.
 
 ### 8. Check, then subtitles
+- Review joke timing in the encoded master with captions on and off. Check the Part Five revision procedure below when the author approves everything except one beat.
 - With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
 - `$B subtitles.py <out dir> <out.srt> three` finds every line in the finished film. Read its list "not heard anywhere".
 - `$B check.py <film.mp4> <sheets dir> <out.srt>`: lengths, black frames, silence, loudness, lines not heard, and **jumps**, frames that differ from both neighbours. Look at every row of its sheets.
@@ -163,8 +168,32 @@ Done for film two: fingers close joint by joint until they touch, one shadow cur
 
 ### Lessons from Part Five
 
+#### Story and blind review
+
+- Start from the accepted master. Reuse the actual lead-in with its sound when continuing the same moment. Keep the last observation separate from guesses about its cause. Resolve this episode’s promise before leaving one concrete sight or sound for the next. Its explanation can stay open.
+- Draw the chain of evidence. Who owns the object, how much is at stake, who sees the trick, why do witnesses cooperate, and what happens to each planted prop? In Encore the parents contribute a million forints, the sun marks the envelope, the audience sees the false bottom, and the cook finally uses the key. Show the physical method of a fake power. Give the supporting cast fresh business instead of repeating a dinner gag.
+- Separate clarity, surprise and emotional payoff. Give a fresh session the cut without the pitch. Ask for a retelling first, then ask who acted, what they expected, what changed, where they laughed or lost interest and what remained unanswered. Record actual answers. High prose scores missed the absent encore. Repeat on the timed board and final footage with new viewers.
+- Let a character drive the spectacle. The girl cues the moon, Primm risks being seen, then chooses to be seen. For a reprise repeat the cue, change who reacts and show the consequence. “Bless me” becomes “Bless you” when the sneeze changes owner. Face the speaker toward camera and keep both performers geographically clear. Replace vague warnings like “Don’t you dare” if the viewer cannot predict the danger.
+- Test supernatural changes with someone who has never read the rules. After “A million!” growth alone looked arbitrary. Tie emotion to a measurable consequence. “How proud was Dad?” starts on the reaction. “About three feet.” lands as the beret lifts the bunting. Split the captions at the reveal so the eye cannot read ahead.
+
+#### Performance and continuity
+
+- Keep a seat map with faces, wardrobe, props and changes such as a missing watch. Preserve hair, eyelids, mouths, collars and cuffs in medium shots. Stagger reactions along rows. Check reverse angles for disappearing spectators. In Encore only the tag called for an empty hall.
+- Score the movement early. Try a brisk cue on the first gesture, short arcs or star trails following the action, a drop in music for the sneeze and space for the reply. Protect the quiet tag. Compare the intended mood with actual playback when available. Waveform alignment cannot assess comic energy.
+
+#### Rig and camera
+
 - For a handover, sample each posed hand with `s07_people.tips`. Interpolate the prop between the two actual grips during contact, then animate free fall from the last grip. Check the first hold, exchange, second hold and release in the rendered shot.
 - On a tight disk, stream frames into one encoder per shot and run a single Blender worker. Keep the disk reserve intact. Check the joined file against decoded shot frames and compare speech onsets in the encoded audio with the recordings (see `batch/encore_audit.py` and `batch/encore_sync.py`).
 - For a brim or another thin surface, inspect full-resolution crops while the prop rotates. Check all finger pads against the surface. For a container, check the whole silhouette of the actor beside it and the bounds of the contents before release. Delay sideways motion until the object clears the opening.
 - For thin objects such as a key or envelope use `five_magic.pinch` for a downward grip. Use a separate palm-up support pose under a brim or tray. When collision avoidance moves an arm, propagate its correction through the returned finger matrices too. From `film` run `blender -b --python-exit-code 1 --python batch/encore_hands.py` to compare prop anchors with the evaluated bones. This validates the skeleton only. Inspect the prop at the exchange and during rotation in the actual camera.
 - For an extended arm, check the silhouette all the way from shoulder to prop. A straight-on forearm can obscure the far shoulder. Check both sides of each cut for a change of hand. Keep the transfer visible. For a stage gag, leave a beat between the physical reaction and its spoken answer. Use 24 kHz or higher for sound alignment when the effects include high bells.
+
+- Diagnose a reversed wrist before changing the shared rig. In 505b and 509a the pose targets were inverted. Separately, apron clearance left stale prop anchors 104 and 222 mm away. Adapt the three Encore regression poses to new actors and compare the thumb/index midpoint to evaluated bones after every correction (within 0.1 mm in Encore). Keep the key hanging during transport and turn it for insertion.
+- Trace each shoulder, elbow and wrist through the entire reach. Separate the arms in projection by changing stance or camera. Check the swept lid against the forearm and torso throughout opening and closing. For a tilted container follow its local opening and test the outermost watch or wallet, including frames immediately before it drops.
+
+#### Revisions and reuse
+
+- In the generator inspect `film/batch/encore.py`, `encore_finish.py`, `encore_score.py`, `encore_hands.py`, `encore_audit.py` and `encore_sync.py`. Adapt shot IDs, paths, timing, cast and expected counts in the new episode. Keep the accepted episode intact. Check shared dependencies when selecting shots to rebuild.
+- Preserve the reviewed master and matching SRT. For a local narration fix copy the approved picture stream, allow for AAC packet boundaries and encoder priming, and verify decoded frame hashes, audio samples outside the edit, duration and all unaffected subtitle texts and times. Check the joins for audible clicks when playback is available. If timing changes rebuild the dependent cues instead.
+- Record which version the author accepted, its link and visibility, and what was checked by listening, sampling frames or signal analysis. The Part Five production history is in `Film/Film 5 — Working Document.md`.
