@@ -117,3 +117,9 @@ Three independent fresh AI readers read the Russian prose without a prompt about
 Separate questions came up about the driver's count, when the watches were stolen and why the thief trusts the audience with the hat. Resolve these before production.
 
 The author wants a lead into the following episode every time, even before its plot is known. Decided alone to propose a last round of applause in the empty hall. The source and meaning remain open pending author review.
+
+### 29 December · Encore! enters storyboard
+
+The author approved the story including the three slow claps after the credits. [[Фильм 5 — Арка сюжета]] and [[Film 5 — Scene List]] track the approved action. The source of the applause is deliberately unknown.
+
+Decided alone for the board to show the watch stolen at the entrance, have the first parent demonstrate a grip on the brim, and use one count to ten. The driver's cue is a prediction that they will be gone by three. George is a trial voice for the magician. Use the actual Choice invitation for 332 frames. The first review is for story and timing, with temporary art and no new score.
