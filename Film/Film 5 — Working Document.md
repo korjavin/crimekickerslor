@@ -109,3 +109,11 @@ The author liked the revised illusionist story and confirmed Part Four is publis
 Source in the sibling repo is `out/film4/dinner/Crime-Kickers-Part-Four-Choice.mp4`, from 03:58.292 (zero-based frame 5719 at 24 fps) to the end at 04:12.125. Checked against `Dinner-choice-en.srt`, cues 59–63. The girl asks Primm to go on stage with her. “Thirty.” “Robots?” “Parents.” The exchange does not mention charity. Decided alone to propose a direct cut from his reaction to the school fundraiser sign and the first parent contributing money.
 
 Keep the visible count to one million forints, Tiebi's final contribution, the girl's sun on the red envelope, the glove act behind the wall and Pho-boman operating the spotlight. Show the false bottom from Primm's side. Parents pass the hat along. Primm asks for the light, retrieves the envelope and the girl reveals the other stolen belongings. They perform the encore in full view. The magician's intended getaway and Windman's contribution still need work.
+
+### 29 December · Blind reading and the next episode
+
+Three independent fresh AI readers read the Russian prose without a prompt about ears. One was asked specifically to retell both performances. All three understood the return to the ears. Two singled out the muffled thanks. All three liked the father applauding until his wife shows him his watch. This tests the written idea only. Check whether viewers can see whose hands they are and anticipate the encore at normal speed when footage exists.
+
+Separate questions came up about the driver's count, when the watches were stolen and why the thief trusts the audience with the hat. Resolve these before production.
+
+The author wants a lead into the following episode every time, even before its plot is known. Decided alone to propose a last round of applause in the empty hall. The source and meaning remain open pending author review.
