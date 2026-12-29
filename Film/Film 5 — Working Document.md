@@ -155,3 +155,15 @@ A fresh viewer given stills and captions identified the moon routine, the trick 
 The final decode matched every source frame in order at reduced resolution. No black frames. The audio and video both run 253.83 seconds. Waveform checks located 35 lines and 29 effects. Speech recognition missed “Thirty” but the original recording matches at frame 167. The other two misses are sound captions. Review used sampled pictures and signal checks without a real-time listening pass.
 
 YouTube confirmed processing succeeded on @crimekickers, unlisted, 4:14, English captions serving. The review URL stays in the private conversation. Public release belongs to the author.
+
+### 29 December 2026 · Second review cut
+
+The author spotted the cook intersecting the chest, gloves through the top hat, and stolen objects protruding through its sides. Changed six shots.
+
+- 505g, 506a and 507e (2:13, 2:16 and 2:46). The magician supports the brim from outside. During the tilt the four fingertips determine the support plane.
+- 509a and 509b (3:14 and 3:18). Moved the grip to the edge, brought the chain to the girl’s hand and stacked the watch and wallets inside the crown. Each clears the opening before tumbling. The camera follows them down and holds on all three.
+- 509e (3:32). The cook stands farther left. Primm leans in, and the camera moves earlier to show both hands passing the envelope above the chest.
+
+Reused the first master’s video packets for unchanged shots and copied its audio stream intact. The audio hashes match. The reduced-resolution comparison found changes only in those six shots. All 6,092 frames, 35 dialogue captions and 29 sound cues passed the same checks. Inspected selected frames and close crops. Both review cuts remain available by link.
+
+YouTube confirmed processing succeeded for the second cut, unlisted, 4:14, with English subtitles.

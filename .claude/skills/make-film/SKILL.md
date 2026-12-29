@@ -165,3 +165,4 @@ Done for film two: fingers close joint by joint until they touch, one shadow cur
 
 - For a handover, sample each posed hand with `s07_people.tips`. Interpolate the prop between the two actual grips during contact, then animate free fall from the last grip. Check the first hold, exchange, second hold and release in the rendered shot.
 - On a tight disk, stream frames into one encoder per shot and run a single Blender worker. Keep the disk reserve intact. Check the joined file against decoded shot frames and compare speech onsets in the encoded audio with the recordings (see `batch/encore_audit.py` and `batch/encore_sync.py`).
+- For a brim or another thin surface, inspect full-resolution crops while the prop rotates. Check all finger pads against the surface. For a container, check the whole silhouette of the actor beside it and the bounds of the contents before release. Delay sideways motion until the object clears the opening.
