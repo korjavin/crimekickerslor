@@ -1,6 +1,6 @@
 ---
 tags: [film, development]
-status: draft
+status: unlisted
 ---
 
 # Film 5 — Working Document
@@ -143,3 +143,15 @@ The author approved the moon routine, the pair of thieves before the show and th
 Decided alone to give the car orange mirror dice and the driver an orange cap. The audience never reaches ten. The cook unlocks the empty chest and puts the recovered envelope inside. The girl almost sneezes again at the encore. Her partner hugs the moon before they bow. Keep the three anonymous claps. The new board has 64 shots including the original invitation and end card. The cut runs 6,092 frames, with five returning lines and thirty new lines. Use George for the magician, Charlie for the driver. Six original instrumental cues, with silence around the slow claps.
 
 The four-second motion test showed the moon lift and sneeze. Bring Primm farther through the wall for the catch. Use the streaming workflow to keep intermediate frame storage small. The English captions include the sneeze and three claps.
+
+### 29 December 2026 · Finished cut
+
+Crime Kickers — Part Five. 64 shots, 6,092 frames at 24 fps, 1920 × 1080, 4:13.83. The first 332 frames carry over the invitation from Part Four. The five returning lines and thirty new lines have English captions, as do the sneeze and the three claps. See [[Сериал — Часть 5]], [[Часть 5 — реплики]] and [[Часть 5 — кадры.jpg]].
+
+Decided alone to show Primm emerging through the flat for the catch and to adjust the envelope to meet the cook’s visible glove until release. A single Blender worker and smaller temporary review copies kept the disk reserve intact.
+
+A fresh viewer given stills and captions identified the moon routine, the trick with the hat, the recovery and the claps. The door was less clear in widely spaced stills. Closer sampling shows the fan driving the door and the magician recoiling on the other side. The apparently detached gloves in the wings pass through the flat.
+
+The final decode matched every source frame in order at reduced resolution. No black frames. The audio and video both run 253.83 seconds. Waveform checks located 35 lines and 29 effects. Speech recognition missed “Thirty” but the original recording matches at frame 167. The other two misses are sound captions. Review used sampled pictures and signal checks without a real-time listening pass.
+
+YouTube confirmed processing succeeded on @crimekickers, unlisted, 4:14, English captions serving. The review URL stays in the private conversation. Public release belongs to the author.

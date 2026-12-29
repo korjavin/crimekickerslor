@@ -160,3 +160,8 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 7. Nobody but the author hears the film before it is shown. We measure loudness and find words, not whether the sound is right.
 
 Done for film two: fingers close joint by joint until they touch, one shadow cure for all (`kit.clean_light`), the robot's thumb moves, missing frames only.
+
+### Lessons from Part Five
+
+- For a handover, sample each posed hand with `s07_people.tips`. Interpolate the prop between the two actual grips during contact, then animate free fall from the last grip. Check the first hold, exchange, second hold and release in the rendered shot.
+- On a tight disk, stream frames into one encoder per shot and run a single Blender worker. Keep the disk reserve intact. Check the joined file against decoded shot frames and compare speech onsets in the encoded audio with the recordings (see `batch/encore_audit.py` and `batch/encore_sync.py`).
