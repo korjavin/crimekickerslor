@@ -191,3 +191,11 @@ One blind viewer attributed both sneezes to Primm. Turned the girl toward the ca
 The fourth cut changes 22 shots. 6,092 frames, 1920 × 1080 at 24 fps, 4:13.83. No missing or black frames. All 35 dialogue clips and 35 effects aligned in the decoded file. Audio measured −20.7 LUFS with a peak of −0.3 dBFS. The 24 flagged picture changes were checked in frame strips. Review used sampled frames and signal analysis without a continuous listening pass. Archived the earlier caption track with the third master.
 
 YouTube confirmed processing succeeded, 4:14, unlisted, English captions available. All earlier cuts retained.
+
+### 29 December 2026 · Fifth review cut
+
+The author found the silent growth confusing and approved the rest. The narrator now asks “How proud was Dad?” over Tiebi’s reaction and answers “About three feet.” as the beret lifts the bunting. The spoken line starts at 27.083 seconds. A separate caption reveals the answer at 28.151 seconds. The 48 percent growth of a 1.8 metre character is about 2.8 feet.
+
+Copied the fourth video stream intact. The audio splice replaces AAC frames 1269 through 1397 inclusive, counting the priming packet as zero. Decoded stereo audio matches outside 27.051–29.824 seconds. The 38 previous caption texts and times match, with two entries added. Alignment checks located 36 spoken lines and 35 effects. Recognition picked up all spoken lines. No change to duration or picture.
+
+YouTube confirmed processing succeeded, 4:14, unlisted, English captions available. Fourth cut retained.

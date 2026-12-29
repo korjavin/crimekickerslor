@@ -15,7 +15,7 @@ Use the published Part Four invitation through the sword rattle. Cut from Primm 
 
 ## 501 · The last note
 
-School lobby. Parents contribute cash. At 980,000 Ft Tiebi parts with his last 20,000. Bell, growth, bunting. The cook counts the money into a red envelope. The girl marks it with a crooked sun.
+School lobby. Parents contribute cash. At 980,000 Ft Tiebi parts with his last 20,000. The girl rings the bell. “How proud was Dad?” His beret lifts the bunting. “About three feet.” The cook counts the money into a red envelope. The girl marks it with a crooked sun.
 
 **We must understand:** The million belongs to the school lunch fund. Track this envelope.
 
