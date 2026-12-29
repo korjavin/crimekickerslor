@@ -177,3 +177,17 @@ The cook now returns the corrected matrices for all finger bones. A Blender regr
 Decided to hang the key vertically when carried and retain the horizontal shaft at the lock. Adjusted the magician’s stance and open lid angle for the handoff. The hat is still supported from underneath. The envelope turns with Primm’s grip as he lifts it clear of the hat.
 
 Third cut. Eleven shots rendered. The ten visible changes are 505a, 505h, 505i, 505b, 506b, 508a, 508e, 509a, 509f and 509e. The 96 decoded frames of 507e were identical to the second cut. The comparison against the assembled sequence passed for 6,092 frames, with matching audio hashes, 35 dialogue captions and 29 effects checked. Visual review used selected frames and close crops. YouTube confirmed processing succeeded, unlisted, 4:14, English captions available. Kept all three masters.
+
+### 29 December 2026 · Fourth review cut
+
+The author flagged a sleeve intersecting the chest at 1:38, misleading arm silhouettes at 1:46 and 3:13, the obscure warning at the encore, the subdued school performance and the level of detail on the parents.
+
+Moved the chest forward and changed the opening angle and framing. Turned the magician toward the audience to separate his shoulders. Primm faces the camera more directly at the reveal. He passes the envelope from his left to his right glove in view. The adults now have layered collars, cuffs, additional eye and hair detail, and more expressive mouths. The same seat identities, outfit colours and props carry through the audience shots.
+
+Decided to reverse the first sneeze. The girl raises her hand to her nose again, but this time Primm sneezes and the moon jumps. She says “Bless you!” in reply to the earlier “Bless me.” Added an English sound caption and delayed her new line until the moon lands. Original brighter instrumental cues start with the action following the spotlight narration and the encore call. The band drops out briefly for the sneeze. The girl’s gestures now lead bouncing arcs and a short trail of coloured stars. The post-credit mystery stays quiet.
+
+One blind viewer attributed both sneezes to Primm. Turned the girl toward the camera during the first sneeze and both replies. The captions identify each sneeze. A second viewer saw only the two extracts and captions, understood who sneezed each time and who said both lines, and was unsure who helped backstage on the first attempt.
+
+The fourth cut changes 22 shots. 6,092 frames, 1920 × 1080 at 24 fps, 4:13.83. No missing or black frames. All 35 dialogue clips and 35 effects aligned in the decoded file. Audio measured −20.7 LUFS with a peak of −0.3 dBFS. The 24 flagged picture changes were checked in frame strips. Review used sampled frames and signal analysis without a continuous listening pass. Archived the earlier caption track with the third master.
+
+YouTube confirmed processing succeeded, 4:14, unlisted, English captions available. All earlier cuts retained.

@@ -71,7 +71,7 @@ Girl follows him. The thief takes a bow with Primm. She pulls the loose chain. T
 
 ## 510 · Encore
 
-Both performers stand in the light. The girl repeats her gesture. Primm stretches up with the moon. Her nose twitches. He hugs the disk, warns her, then bows beside her. End card.
+Both performers stand in the light. The girl repeats her gesture. Primm stretches up with the moon. She rubs her nose. Primm watches her, then sneezes himself. The moon jumps and he catches it. She answers her own earlier “Bless me” with “Bless you!” for Primm. They bow together. End card.
 
 **We must understand:** He chooses to stay visible.
 
