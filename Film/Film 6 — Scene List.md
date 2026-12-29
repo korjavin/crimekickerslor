@@ -3,7 +3,7 @@
 | Beat | Action and continuity | We must understand |
 | --- | --- | --- |
 | 600 | End of Encore, from the light going out to the two friends at the door. Primm carries the moon. | Windman detected no breathing. |
-| 601 | Wind leads from the door to the stage skirt. Primm lifts it. Two chairs break before Windman points to the floor. | The mechanical spectator can clap without breathing. |
+| 601 | Wind leads from the door to the curtain. As it parts, three chairs already lie broken at the robot’s feet behind it. Hold all three in view on “three chairs”. Windman points down. Primm lowers the moon. | The robot hid here during the show. The damage predates the discovery. Keep the audience seats intact. |
 | 602 | Primm brings back the moon. Each bow starts a new round. The robot takes pink mittens from lost property. | It learned how to get an encore by watching the parents. |
 | 603 | The girl comes back for her mittens with Dad and Pho-boman. Primm sets down the moon. Windman blocks the aisle. A memory of the box explains why. | Windman fears for his friends. |
 | 604 | Pho-boman steps past him and frees the mitten. Primm lends a sheathed sword to fix the snag. The girl passes both mittens to Windman. He steps aside but stays at the door. | One robot became two friends. Pho-boman asks Windman to give this one a chance. |
