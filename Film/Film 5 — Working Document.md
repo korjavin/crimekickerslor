@@ -123,3 +123,9 @@ The author wants a lead into the following episode every time, even before its p
 The author approved the story including the three slow claps after the credits. [[Фильм 5 — Арка сюжета]] and [[Film 5 — Scene List]] track the approved action. The source of the applause is deliberately unknown.
 
 Decided alone for the board to show the watch stolen at the entrance, have the first parent demonstrate a grip on the brim, and use one count to ten. The driver's cue is a prediction that they will be gone by three. George is a trial voice for the magician. Use the actual Choice invitation for 332 frames. The first review is for story and timing, with temporary art and no new score.
+
+### First sound board · 29 December
+
+The first blind AI reader saw the 52 panels and dialogue. They understood the money, the false bottom and the glove act with dialogue. They missed the hat returning and Windman's intervention and spotted a watch and the old total reappearing. Decided alone to insert the final handoff with “Start counting!” and the door slamming in the magician's face. Replaced the envelope, watch and lining inserts. For the board only, cut to Tiebi trying to stifle a laugh over the girl's thanks. Restore the glove action when staging the performance. Keep the hat off the magician's head while the crowd passes it, track audience occupancy and match the cook's position in production. The anonymous applause take had five claps. The edit retains three.
+
+Board for author review at code commit 1a50e3c. 54 shots, 5,084 frames at 24 fps. Three local review parts, 75.833, 64 and 72 seconds. Each has matching audio and video durations. Use `python3 board/five.py` then `python3 board/review_five.py` from the code repo's film folder. The Choice master is local. No Part Five models or full renders yet.
