@@ -202,3 +202,9 @@ The author found the silent growth confusing and approved the rest. The narrator
 Copied the fourth video stream intact. The audio splice replaces AAC frames 1269 through 1397 inclusive, counting the priming packet as zero. Decoded stereo audio matches outside 27.051–29.824 seconds. The 38 previous caption texts and times match, with two entries added. Alignment checks located 36 spoken lines and 35 effects. Recognition picked up all spoken lines. No change to duration or picture.
 
 YouTube confirmed processing succeeded, 4:14, unlisted, English captions available. Fourth cut retained.
+
+## 30 December 2026 — Children's screening
+
+The author confirmed that the magician is a new criminal. He and the boss from part two are different people. Children recognized the reused face and missed the plan to escape with the money.
+
+The author liked the warm-up handkerchief trick and a clearer explanation of the escape. Proposed for review: give the magician a distinct face even in street clothes, let children spot the second handkerchief, and have him tell the driver “By the time they count to ten, we’ll be gone!” Show the waiting car as the hat moves down the aisle. Keep the door within Windman’s reach when the magician runs for it.
