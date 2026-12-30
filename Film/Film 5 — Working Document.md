@@ -208,3 +208,13 @@ YouTube confirmed processing succeeded, 4:14, unlisted, English captions availab
 The author confirmed that the magician is a new criminal. He and the boss from part two are different people. Children recognized the reused face and missed the plan to escape with the money.
 
 The author liked the warm-up handkerchief trick and a clearer explanation of the escape. Proposed for review: give the magician a distinct face even in street clothes, let children spot the second handkerchief, and have him tell the driver “By the time they count to ten, we’ll be gone!” Show the waiting car as the hat moves down the aisle. Keep the door within Windman’s reach when the magician runs for it.
+
+## 30 December 2026 — Sixth cut
+
+The author chose the father’s breast pocket and requested a new upload. The magician now has copper hair, a pointed beard, violet tails and a red bow tie. The original boss is unchanged. The driver learns the plan at 0:34. Both handkerchiefs appear at 1:41. At 2:52 the open passenger door and the narrator connect the hat with the escape. At 3:16 the magician gives the count, bows and runs.
+
+Rendered 32 shots. Recovered the other shots and the opening audio from the fifth master. The first render worker expected the older 96-frame length for 506d. The clip has all 110 frames required by the new narration. All 6,633 decoded frames matched the assembled shots. The 45 spoken lines and 43 effects aligned with the final mix. Checked stills and flagged frame transitions visually. Sound checks used signal analysis.
+
+A fresh AI viewer given frame sheets and subtitles understood the school fund, false bottom, parents passing the hat and waiting car. They thought Windman stopped the car and attributed the stage fright to the girl. The film shows him blowing the door shut. The thieves’ later fate remains open.
+
+YouTube confirmed processing succeeded, unlisted, English captions available. The file lasts 276.38 seconds and YouTube reports 4:37. Earlier versions retained.

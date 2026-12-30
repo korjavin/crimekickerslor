@@ -19,7 +19,7 @@ School lobby. Parents contribute cash. At 980,000 Ft Tiebi parts with his last 2
 
 **We must understand:** The million belongs to the school lunch fund. Track this envelope.
 
-The driver and his partner laugh at the poster in a green sedan. A costume case reveals the trick. The silver-haired passenger changes and leaves the driver waiting under the orange dice.
+The driver and his partner laugh at the poster in a green sedan. A costume case reveals the trick. The red-haired passenger tells the driver that the parents will bring him the money and the thieves will be gone before the count reaches ten. He changes into violet tails and leaves the driver waiting under the orange dice.
 
 ## 502 · Welcome
 
@@ -39,6 +39,12 @@ She beckons the moon up. A backstage view reveals his arm through the wood. Her 
 
 **We must understand:** Her gestures direct the moon. A hidden friend makes that possible.
 
+## 504p–504s · Check your pocket
+
+The magician slips a second red handkerchief into the father’s breast pocket while the mother holds the first. He makes her handkerchief disappear into his top hat. “Sir, check your pocket.” The father pulls out the duplicate. Laughter and applause. “Now, let’s try something a little bigger.”
+
+The audience in the hall believes the silk travelled. Children watching the film have seen how the magician fooled them.
+
 ## 505 · The trick
 
 Cook shows the empty blue chest, locks it herself, gives him the envelope and wheels the chest to the rear doors, keeping the key. He asks to be locked outside before they count to ten. Windman sits across the aisle. From behind the flat Primm sees the glove shut a false bottom over the sun. The front sees only silk and an empty hat.
@@ -47,7 +53,7 @@ Cook shows the empty blue chest, locks it herself, gives him the envelope and wh
 
 ## 506 · By the brim
 
-Father takes the hat by the brim. Parents copy his grip toward the rear. Primm warns the girl. Applause swallows her warning. Two parents escort the magician at his request. Windman hears the waiting driver through the open door and slips outside.
+Father takes the hat by the brim. Parents copy his grip toward the rear. Primm warns the girl. Applause swallows her warning. Two parents escort the magician at his request. Windman hears the waiting driver through the open door and slips outside. The passenger door stands open. The narrator reminds us that the money is still in the hat and the getaway car is waiting.
 
 **We must understand:** Shutting him outside would start the count. The thief plans to leave before the chest opens.
 
@@ -59,7 +65,7 @@ She takes his hand at the edge of the flat. He walks around it and signals to th
 
 ## 508 · Watch the hat
 
-Beam travels to the rear as the hat changes hands. Windman blows the outward-opening door shut from outside. Primm walks up the aisle. His blue glove enters the felt base, then turns solid inside to pull the lining through the open rim. The sun reappears.
+Beam travels to the rear as the hat changes hands. “Count to ten!” The magician bows, turns and runs for the exit with the hat. Windman blows the outward-opening door shut from outside. Primm walks up the aisle. His blue glove enters the felt base, then turns solid inside to pull the lining through the open rim. The sun reappears.
 
 **We must understand:** The door buys time. Primm exposes a mechanical trick.
 
