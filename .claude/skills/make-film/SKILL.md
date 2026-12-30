@@ -126,6 +126,12 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at every sheet yourself as soon as it is there. Bad range: `batch/redo.sh <work> <scene> <part> [first last]` renders only these frames.
 - Look at sheets in story order: clothes, light, time of day, who holds what. Faults between scenes are only seen here.
 
+#### Required draft review
+
+Before showing any board, animated draft or revision, run the three sibling skills review-film-props, review-film-arms and review-film-continuity without waiting for author feedback. For boards inspect poses and map the cuts. For Blender call draft_review.review before encoding and run the cut check on the joined edit. Resolve or explicitly document each finding with its frames and evidence. Missing coverage remains open. Repeat after edits. Keep the report with the draft.
+
+Every flashback uses the original earlier episode picture wherever the action already appeared. Log source frames, preserve staging, apply a consistent grey grade even to very short repeats and return to the same geography. Do not recreate an available shot. Ask for missing footage if necessary.
+
 #### Contacts and cuts before review
 
 - For a handoff, find the last frame held by A alone, the shared grip and the first frame held by B alone. Drive the prop from the posed hands. Compare both proposed positions and angles at the switch. In `s310_tea.py` Primm holds the handle, Windman supports the base and the positions agree within 1 mm before Primm releases.

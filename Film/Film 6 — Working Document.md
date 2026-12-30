@@ -35,3 +35,11 @@ Three fresh AI viewers read sampled pictures and timed lines, not a screening wi
 The author approved production of the return cut. Its 81 shots run for 11,280 frames at 24 fps. The first 43 seconds include the Part Five ending and the chair pilot. Keep return/review.mp4 as the audio source for the master, including the corrected narrator line at 02:25. The four obsolete draft exports were removed with the author's approval.
 
 From film, run batch/six_run.py with background scheduling and nice 19. It serializes Blender jobs and resumes from completed 1080p shots. After rendering, batch/six_finish.py checks the shot lengths, joins picture and sound and decodes the result before saving the master. Use --captions alone to regenerate the English subtitle file. A full screening is still pending.
+
+## 2026-12-30 · Second 3D cut in progress
+
+The author identified a change of conversation partners at 02:20, recreated memories, collisions at 03:50, 04:30, 04:42 and 05:01, disappearing cast during the moon lesson and collapse, a seated rescuer, a spectator on stage and broken crowd rigs. The first file stays intact. The replacement keeps the same sound and timing. The opening box recall now takes two seconds. The robot queue approaches the moon poster with individual rigs.
+
+The archive picture comes from the existing Part Two master and the first uploaded Part Three cut. The second Part Three edit log lists no changes to the chosen pier and box shots. Frame offsets refer to the first cut. Keep that video-only source as out/film6/v2/pier1.mp4 locally. Run batch/six_memories.py from film, then batch/six_run.py --finish under background scheduling at nice 19. The queue checks the original pose scripts for retained shots, excluding the Part Five opening, chair pilot and memory media. Review those in the joined cut. The local findings report is a list of candidates. A clean decode does not clear a draft for screening.
+
+Check the two sides of each cut, the forearm and clothing contacts and the chair and scenery contacts with the three reviewer skills before showing the revision. The first draft has not been approved.
