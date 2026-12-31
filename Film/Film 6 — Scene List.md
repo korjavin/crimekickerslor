@@ -1,4 +1,21 @@
-# One More Time · Two tries
+# One More Time · The Scout
+
+Current board trial, 31 December. The scout story replaces the sun ending. Keep the two promises and the audience chair from the preceding trial. The original source cuts remain intact.
+
+| Beat | Action and continuity | We must understand |
+| --- | --- | --- |
+| 600a, cup–find | Original Part Five tag. Cut to the Part Three cup scan in grey. Follow the red dragon from the mug to the shirt. | The robots received the wrong thing. They want the person. |
+| watch–halt | Earlier at the concert the scout watches the crowd, finds the dragon and carries Pho-boman to the doors. Keep his feet off the floor and his helmet free. | The scout intends to abduct him. |
+| encore–alone | Reuse the actual Part Five encore. Show the release before the hands come together. Pho-boman exits. Colour returns as the scout waits behind the curtain. | Clapping takes two hands. The captive can walk away. |
+| boots–wish | Hold the opening positions and switch spectator and performer with the chair. | A spy became a fan. |
+| returns–offer | Pho-boman looks back in. He identifies his captor. Windman opens the fan. Primm steps between them. The girl returns with the moon. | The intended victim is the first to give the scout a chance. |
+| two–ovation | Keep both promises and repair beats below. Pho-boman watches from the front near the aisle. Preserve his seat across the cutaways. | Windman and Primm broke the moon. Everyone gets a second try. |
+| congrats–againheld | Pho-boman approaches the scout to congratulate him. Keep the repaired moon with the girl. Show the incoming spark, the order, the same dragon and the second lift. | The order still stands. The robot can take him away. |
+| stage–twoagain | Instead the scout sets him in the spotlight, accepts the repaired moon from the girl and gives it to Pho-boman. He sits beside Primm and raises two fingers. | He returns the kindness and disobeys. |
+| soup–leave | Steam hides the moon above the helmet. Clear it before the girl leaves with the full round moon and its star. | The guest gets his own joke. The school gets its moon back. |
+| credits–last | End card. One indicator out. Two messengers walk to the office. Alternate the messengers and the back of a chair, holding the same axis. End on the back of the chair and black. | One unit is lost to command. The unseen listener wants to see why. |
+
+## Previous board · Two tries
 
 Story accepted 31 December 2026. A separate sound board follows the two promises. Keep the earlier 3D cuts for comparison. No permanent team membership or Part Seven premise is established.
 

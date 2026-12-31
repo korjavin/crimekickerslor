@@ -55,3 +55,13 @@ From the generator film directory run board/two_tries.py separately with --art, 
 A fresh AI viewer read the first board as stills and timed words. They explained both promises, why the robot left and why Windman asked for another chance. They singled out Primm carrying his chair, the star, two moons and the giant sun. They flagged inconsistent torn pieces, duplicate shots on the encore and a missing star on the way out. Replaced the exit, reaction, encore and final moon pictures. This does not establish that children will understand the revised cut.
 
 For animation keep the chair and exits on a shared stage map. Show Primm putting his half down and the girl picking it up. Preserve both sides of the tear and the star from forehead to repaired seam. Match the size and position of the hole, the lid and the grip through the bow. Board pictures are approximate. Mesh checks still require animated geometry. Wait for the author’s board decision.
+
+## Scout sound storyboard · 31 December 2026
+
+The current review copy is out/film6/scout/The-Scout.mp4 with One-More-Time-Scout-en.srt and the editable scout-final.fcproj. It runs 5:42.125 at 24 fps. Keep the earlier Two Tries project for comparison.
+
+The scout has already captured Pho-boman when the moon makes him let go to clap. At 4:30 the same order comes again. This time he lifts Pho-boman onto the stage. Keep the visual rhyme between both lifts. Stay past the credits for the alarm at 5:16 and the report. The seated listener remains anonymous in darkness, seen from behind. The low voice is temporary. Leave the final line clear of music.
+
+The generator uses board/scout.py, the local Two Tries media and archived footage from Parts Three and Five. Run board/scout_mix.py with the existing media, then board/scout_check.py. Save manual FilmCraft edits separately before rebuilding. The optional --remix uses the matching scout-cut picture master.
+
+A fresh reader followed the assignment, the change of allegiance and the question left by the office scene from panels and timed captions. Revised the cup explanation, chair, handoff, star and audience staging after review. Still illustrations vary in detail. Confirm the board with the author before animation and check body, prop and stage continuity again on moving geometry.
