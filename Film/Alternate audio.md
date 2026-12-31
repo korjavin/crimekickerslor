@@ -1,0 +1,13 @@
+---
+tags: [film, localization]
+---
+
+# Alternate audio for Parts One to Five
+
+On 31 December 2026 the author requested Russian audio and subtitles for the same five episodes as the German dub. The author handles Studio uploads. Keep the existing English picture, sound, visibility and release dates intact.
+
+The generator holds the scripts and instructions in `film/dub`. Local delivery files are in `out/ru/delivery` and `out/de/delivery`. Match the video ID in both filenames to the existing episode. Upload the M4A as alternate audio and the SRT as timed manual subtitles in the same language.
+
+Decided alone. Reuse the English cast through ElevenLabs multilingual voices and mix with the original music and effects. Keep the robot's three commands consistent. Split the two interrupted lines in Part Four and reuse its closing invitation at the start of Part Five. Hold the height caption until the narrator gives the answer.
+
+The Russian files passed duration, decoded dialogue alignment and subtitle timing checks. A full listening review is still open. The author had the German opening sample checked by a German speaker.
