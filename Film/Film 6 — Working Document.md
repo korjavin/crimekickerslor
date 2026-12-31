@@ -43,3 +43,15 @@ The author identified a change of conversation partners at 02:20, recreated memo
 The archive picture comes from the existing Part Two master and the first uploaded Part Three cut. The second Part Three edit log lists no changes to the chosen pier and box shots. Frame offsets refer to the first cut. Keep that video-only source as out/film6/v2/pier1.mp4 locally. Run batch/six_memories.py from film, then batch/six_run.py --finish under background scheduling at nice 19. The queue checks the original pose scripts for retained shots, excluding the Part Five opening, chair pilot and memory media. Review those in the joined cut. The local findings report is a list of candidates. A clean decode does not clear a draft for screening.
 
 Check the two sides of each cut, the forearm and clothing contacts and the chair and scenery contacts with the three reviewer skills before showing the revision. The first draft has not been approved.
+
+## 2026-12-31 · Two tries
+
+The family screening of the 7:50 version exposed two problems. Children could not follow the story, and long gaps between lines and actions drained the tension. The author chose the robot’s first performance and approved the revised story. Preserve the earlier files. No decision on Part Seven.
+
+The original opening lasts 18 seconds. The new sound board runs 5,154 frames at 24 fps. The edit has 50 new pictures, 20 narrator cues, 31 other speech cues and seven cues from the series score. Two fingers become one, then a fist. The chair identifies the robot’s audience. The tear stops the music. Three claps turn the robot around. Windman offers two tries for the sun.
+
+From the generator film directory run board/two_tries.py separately with --art, --voices and --fx. Then run board/tries_mix.py under background scheduling. The local project in out/film6/tries is two-tries.fcproj. The small viewing copy is One-More-Time-storyboard.mp4 with Two-tries-en.srt. The art and opening media are local. Preserve the picture cache to avoid generating new interpretations. Use --verify on the mix script to check the review file without exporting again.
+
+A fresh AI viewer read the first board as stills and timed words. They explained both promises, why the robot left and why Windman asked for another chance. They singled out Primm carrying his chair, the star, two moons and the giant sun. They flagged inconsistent torn pieces, duplicate shots on the encore and a missing star on the way out. Replaced the exit, reaction, encore and final moon pictures. This does not establish that children will understand the revised cut.
+
+For animation keep the chair and exits on a shared stage map. Show Primm putting his half down and the girl picking it up. Preserve both sides of the tear and the star from forehead to repaired seam. Match the size and position of the hole, the lid and the grip through the bow. Board pictures are approximate. Mesh checks still require animated geometry. Wait for the author’s board decision.
