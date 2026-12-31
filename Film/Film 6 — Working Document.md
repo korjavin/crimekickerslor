@@ -65,3 +65,15 @@ The scout has already captured Pho-boman when the moon makes him let go to clap.
 The generator uses board/scout.py, the local Two Tries media and archived footage from Parts Three and Five. Run board/scout_mix.py with the existing media, then board/scout_check.py. Save manual FilmCraft edits separately before rebuilding. The optional --remix uses the matching scout-cut picture master.
 
 A fresh reader followed the assignment, the change of allegiance and the question left by the office scene from panels and timed captions. Revised the cup explanation, chair, handoff, star and audience staging after review. Still illustrations vary in detail. Confirm the board with the author before animation and check body, prop and stage continuity again on moving geometry.
+
+## Animated review cut · 31 December 2026
+
+Author approved the scout board for full animation with the Part Five opening retained. The local review master and English captions share the stem out/film6/scout-film/Crime-Kickers-Part-Six-The-Scout. No publication. Total length 8,211 frames at 24 fps, 1920 × 1080. The anonymous office voice and the last line remain as heard in the approved board.
+
+The first 432 frames come from the Part Five v6 master at 6201–6632. Preserve the three claps and Windman’s “Nobody in there is breathing.” The grey inserts use Part Three frames 7059–7171, 7172–7214 and 7215–7262 and Part Five v6 frames 5841–5936. The new abduction scene is part of the same recall. Colour returns at 1330. Sources and treatments are recorded in the individual shot directories.
+
+A first independent viewer followed the order and refusal, both promises and the joke. They lost track of the moon twice. Added the pickup from the stand and a handoff of the visibly separated halves. Keep the gap until Windman and Primm bring them together. The robot’s steam gag uses Pho-boman’s helmet to launch the disk.
+
+From the generator film directory use batch/scout_run.py render with optional shot keys. Use redo for changed shots. Keep at most two workers under background scheduling. The board timing, captions, approved mix and local archives are required. Run batch/scout_finish.py join audio with Blender’s bundled Python, batch/scout_audit.py edges and check.py with the finished movie, a separate check folder and captions. The local triage.json records per-shot flags and peak frames. Review them against the sheets, witness cameras and boundaries. Recheck after changes. Keep the approved board media and all active project dependencies.
+
+The assembled cut is for the author’s review. Object bounds overestimate contact with the round disk. A forearm inside its own sweater sleeve also triggers the torso test. The tests do not establish full mesh clearance, child comprehension or perfect lip sync.
