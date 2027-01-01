@@ -12,3 +12,13 @@
 ## 2027-01-01 · Story approved
 
 The author submitted “Pretty good, go forward with it” on the revised tram treatment. Proceed to [[Film 7 — Scene List]]. For future rounds use `agtermctl review open FILE --wait` and collect the result before ending the turn. If interrupted, resume with `agtermctl review result ID --wait`. Cancellation leaves approval open.
+
+## 2027-01-01 · First sound board
+
+- The author saw a still frame only when the invitation was embedded in a rendered review. Use native reviews for written feedback. For motion, use the local agterm HTML player with a separate MP4, transport controls, chapter buttons and timestamped notes. The author played the 26-second trial and submitted “that's ok”. This covers the trial only.
+- From the generator's film directory run `python3 board/seven.py art`, `python3 board/seven.py speech`, `python3 board/seven_sound.py`, then `python3 board/seven_mix.py`. Add `preview` to the last command for the invitation alone. Stills, speech, the four original music cues and effects stay under out/film7/board. The Part Six master supplies the actual lead-in and grey replay.
+- From out/film7/board run `agtermctl session overlay open --html "$PWD/seven.html" --cwd "$PWD" --js --target "$AGTERM_SESSION_ID" --block`. Keep the job alive, read the returned value on submit and distinguish dismissal from approval.
+- The first fresh viewer understood the pigeon joke but saw the scout lower his arm before permission. Decided alone: hold the lamp pose through Windman's line and reframe the pigeon. Background geography and weather still vary between drawings.
+- Full first pass, 194.71 seconds. A new viewer retold the tram rescue, replacement and second bowl from sampled pictures and dialogue. They missed the original order, the father's identity, the arrival of Tiebi and Primm, and which way Pho-boman crossed the threshold until the next cut. They thought the factory already had copies.
+- Decided alone for the second pass: clarify the earlier order and the father in narration, show friends at the shelter and both sides of the doorway, and end on one amber chip and bare blanks. Local second pass seven-v2.mp4 has 60 beats, 4931 frames at 24 fps. The matching HTML is seven-v2.html. Searcher, the aircraft, the tram and all generated background characters remain provisional. Keep the owner concealed. No production animation or release yet.
+- A third viewer checked only the revised passages and correctly retold the order, parentage, rescue and planned production run. Open for staging: make the scout and Pho-boman unmistakable in the replay. Keep the two seated friends in place when cutting in to Windman sensing the dust.
