@@ -70,7 +70,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
-- Read the Part Five lessons below before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
+- Read the lessons from Parts Five and Six before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
 - Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the introduction, the facts and the last part as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
 - Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
@@ -174,6 +174,7 @@ Every flashback uses the original earlier episode picture wherever the action al
 - Match notes to the action in the version the author saw. After shortening a scene, update the board, dialogue cues and scene list, regenerate subtitles from the new master and give the author the **new** review times. Check that YouTube reports processing succeeded and captions available.
 
 ### 10. Close
+- When the author moves to a fresh session, link a next-episode brief from the series introduction. Record the last visible action and exact final words, resolved questions, open choices and the accepted source cut. Separate on-screen facts from the author’s future intentions. Keep unrevealed designs, names and unlisted links in a git-ignored local note beside the master. Point the next session to the note without copying its contents into the public brief or a blind viewer’s context.
 - Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
 - **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how) and `Сериал — Факты.md` (where every thing and person is now, new rules, new open questions).
 - Make the pages of words and pictures: `python3 film/lines.py <film.srt> "<vault>/Film/Series/Часть N — реплики.md" "Часть N: реплики" three`, and a sheet with ffmpeg (`-vf "fps=1/6,scale=320:-1,tile=7x10" -frames:v 1`; 70 pictures cover 7 minutes, a longer film needs more rows).
