@@ -1,0 +1,18 @@
+# Part Seven · На двоих
+
+Approved story in [[Фильм 7 — Арка сюжета]]. English scene outline for the sound board.
+
+| Scene | Action and continuity | We must understand |
+| --- | --- | --- |
+| 701 · Show me | Reuse the end of the Part Six master in colour with its sound. On the office monitor replay the lift into the spotlight in grey. Stop on the two fingers. The owner asks to see it again. | The scout understood the order and chose to give Pho-boman a turn. |
+| 702 · Family business | Keep the chair back toward us. Frame the former director in the family photograph. The narrator identifies the son in Budapest and his father who owns the entire company. The father sends Searcher. | Closing the branch left the US headquarters intact. |
+| 703 · Arrival | Searcher boards a cargo plane intact. Trace the crossing to Budapest. Wheels touch down, ramp opens, Searcher steps onto snowy concrete. Black dust spills out and rides into town on tyres. Resolve one speck into eight legs. | Searcher releases the swarm in Budapest. |
+| 704 · Dinner | After the school show, four friends leave. Pho-boman doubles back to the lone scout. “Do you eat dinner?” “Negative.” A long thought. “We’ll teach you.” | Pho-boman wants the scout at the table tonight. |
+| 705 · Occupied | Told to blend in, the scout freezes like a streetlamp. A pigeon lands on his lid. The pedestrian leaves. “You can move now.” “Occupied.” Warm steam from the helmet sends the pigeon fluttering off. | The scout will wait for even a tiny passenger. The helmet is hot. |
+| 706 · Upwind | Windman traces snow in one direction and dust in the other. A spider crosses Tiebi’s boot, skirts Pho-boman and pries at the scout’s lid. Windman blows it off. Pedestrians pass Searcher untouched. | Windman knows who the swarm wants and how it gets in. |
+| 707 · All aboard | Windman calls the defence and holds the swarm back. Primm blocks gaps in the shelter. Tiebi guides the scout aboard. Windman and Primm board as Pho-boman covers the retreat. Steam wipes out Windman’s blue outlines. Frost creeps along the noodles as the plume dwindles. | The defence works. Windman loses track of the last friend in the steam. |
+| 708 · Half a wave | Establish the scout inside, Pho-boman just outside the same doorway. The last steam clears. His feet will not move. His farewell wave stops halfway. The door warning sounds. Hold on the scout before he steps out. | He can ride away safely. He sees who will be left behind. |
+| 709 · The lift | Echo the lift from the monitor. This time the scout puts Pho-boman inside the warm tram. Both hands clear the threshold. Doors close between them. The swarm climbs as the tram starts to roll. | He gave his safe place to his friend. |
+| 710 · Three taps | Keep the tram slow and the scout visible through the glass. Thawing fingers tap three times. The amber strip dies. Follow the old chip out and keep it visible as a plain replacement goes in. The narrator identifies what was taken. Amber returns. Three more taps. The scout walks away with Searcher. | The body works. The friend who would have turned around is gone. |
+| 711 · Dinner for two | One bowl. Pho-boman draws up a second chair. “One more, please.” The Lunch Lady fills a second bowl. Hold both untouched through the cut to credits. | Pho-boman kept the invitation. |
+| 712 · After credits | Follow the original chip into Searcher’s compartment and back across the Atlantic. The owner stops the disposal arm. “Defective chip, sir.” “I know.” The arm seats it in a clear capsule. Lights reveal rows of blank chips. “Make more.” | The company kept the very chip it called defective. |

@@ -8,3 +8,7 @@
 - Use agterm's built-in document review for comments. Await story approval before production.
 
 [[Фильм 7 — Арка сюжета]]
+
+## 2027-01-01 · Story approved
+
+The author submitted “Pretty good, go forward with it” on the revised tram treatment. Proceed to [[Film 7 — Scene List]]. For future rounds use `agtermctl review open FILE --wait` and collect the result before ending the turn. If interrupted, resume with `agtermctl review result ID --wait`. Cancellation leaves approval open.
