@@ -1,6 +1,6 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first four films.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first six films.
 TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
@@ -162,7 +162,8 @@ Every flashback uses the original earlier episode picture wherever the action al
 ### 9. YouTube ✋
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
 - Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
-- Name: `Crime Kickers — Part Two`, the same pattern for every part. Drafts stay on YouTube.
+- Verify @crimekickers and check existing uploads before sending a master. If a transfer times out, reconcile it with channel uploads before retrying. Keep earlier videos intact. Use the channel’s current English hook plus “Crime Kickers – Part N” title style unless the author supplies a title.
+- Check the intended audience explicitly. For a child-directed film append --made-for-kids to the upload command. The legacy default declares false. Verify the resulting audience, visibility, processing and English caption status. Distinguish an unlisted review link from a public release. Keep private watch URLs out of public repositories.
 - After notes: change the scene, look at stills, render, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
 - Match notes to the action in the version the author saw. After shortening a scene, update the board, dialogue cues and scene list, regenerate subtitles from the new master and give the author the **new** review times. Check that YouTube reports processing succeeded and captions available.
 
@@ -215,3 +216,22 @@ Done for film two: fingers close joint by joint until they touch, one shadow cur
 - In the generator inspect `film/batch/encore.py`, `encore_finish.py`, `encore_score.py`, `encore_hands.py`, `encore_audit.py` and `encore_sync.py`. Adapt shot IDs, paths, timing, cast and expected counts in the new episode. Keep the accepted episode intact. Check shared dependencies when selecting shots to rebuild.
 - Preserve the reviewed master and matching SRT. For a local narration fix copy the approved picture stream, allow for AAC packet boundaries and encoder priming, and verify decoded frame hashes, audio samples outside the edit, duration and all unaffected subtitle texts and times. Check the joins for audible clicks when playback is available. If timing changes rebuild the dependent cues instead.
 - Record which version the author accepted, its link and visibility, and what was checked by listening, sampling frames or signal analysis. The Part Five production history is in `Film/Film 5 — Working Document.md`.
+
+### Lessons from Part Six
+
+#### Test the story with children in mind
+
+- Silence from children is ambiguous. Ask for a retelling without leading questions. Can the viewer say what the antagonist came to do, who disagreed, what both sides promised, who caused the damage and why the final choice changed? If a viewer misses a cause, fix the action or narration before polishing the image.
+- Give both sides defensible stakes. Let their disagreement cause a visible consequence. Earn the reversal through a kindness, then repeat the original threat with a different choice. The scout lifts the same person twice. The destination of the second lift proves he disobeyed.
+- Keep a meaningful pause for a decision, gag or sound cue. Listen across adjoining scenes for dead air, clipped phrases and disconnected speech. Carry music, room sound and narration through action where appropriate. Decide what moves, changes or sounds during each hold. A narrator can explain a neglected premise to children. A missing physical handoff needs a picture.
+- Close the episode’s own question before opening the next one. When the author wants a hidden character, verify the canon first. Keep unapproved names and features out of the picture, credits, captions, description and public notes. Check that the foreground silhouette leaves the messengers visible. Audition the final exchange with the score and without it.
+- Run a fresh retelling on the sound board and again on the joined animation, including credits and tag. Use the actual SRT and 1.5-second samples. After material fixes repeat with a fresh viewer. Record what still needs human playback or child feedback.
+
+#### Reuse, production and evidence
+
+- Match the prior release by approved version, including sound. Locate the exact frames by action and speech. A longer edit moves the tag. Record zero-based inclusive source ranges and the first frame back in colour. Grey-grade the entire recalled event including newly animated bridges. Keep the present-day continuation in colour.
+- Freeze a keyed shot timeline after voice approval. Assert every picture start, count, spoken take, caption and mix duration against it. Reuse an approved WAV when picture timings match. Check numbered frames after decoding. A successful export alone cannot detect misplaced dialogue.
+- On a shared Mac respect the requested scheduling priority. Stream frames directly to the encoder. Check disk space before each shot, lock per shot and keep the last usable render until the replacement passes. Avoid waiting for a transient state such as every sheet existing while another worker replaces them. After a failed job check both its log and the actual output count.
+- Use the three review skills before export. Preserve coverage, local ranges and global peak frames. Review the final cuts, including internal camera changes. Triage contact flags by actor, object, intention and visibility. Report unresolved checks. Test revised poses against the whole movement, then repeat checks on the final encode.
+- Keep original masters and dependent media. Before an authorised cleanup check project files, timelines, scripts and archive references. A superseded master can still be a source. Remove only confirmed disposable exports or reproducible tests within the authorised scope. Report bytes removed separately from current free space.
+- Reference implementations live in film/scout_timing.py, film/scenes/scout_*.py and film/batch/scout_*.py. Adapt the episode-specific timing, paths, roles and geometry. See Film/Film 6 — Working Document.md for the accepted cut.
