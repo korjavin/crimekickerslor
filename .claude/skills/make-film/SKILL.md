@@ -1,7 +1,7 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, subtitles, upload, and lessons from the first six films.
-TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, English captions, German and Russian dubbing and subtitles, YouTube release, and lessons from the first six films.
+TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film, final export, release preparation or episode localization (дубляж, озвучка, субтитры, перевод серии).
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
 
@@ -16,7 +16,7 @@ and after the premiere: good as a whole, small flaws in **fingers** and **shadow
 - **Film one is final** (the author, 25 December 2026): public at https://youtu.be/Bwq8cD5vGCU. Do not render or upload it again; use it as the example.
 - **Film two** is at https://youtu.be/YG8TkYK6H24, accepted by the author on 26 December 2026, who publishes it on a schedule. Do not render or upload it again. When it is public, set `status: released` in `Сериал — Часть 2.md`. Its film, subtitles and scene clips are in `crimekickersgen/out/film2/` on the author's Mac only (not in git).
 - **Details:** read [references/craft.md](references/craft.md) before you write a scene, a hero or an effect. Read [references/briefs.md](references/briefs.md) before you give work to agents.
-- Talk to the author in Russian, short, result first. The film itself is in English.
+- Talk to the author in Russian, short, result first. English is the original film language. Every final or corrected episode also gets German and Russian audio and subtitles.
 
 ## What matters most
 
@@ -147,6 +147,7 @@ Every flashback uses the original earlier episode picture wherever the action al
 - For a partial render, follow `film/batch/README.md`. Check the decoded audio length and cue positions across the first restored frame. Keep the video filter separate from the audio mix in `mix.py`. A change between RGB and RGBA once restarted the sound while the reported track lengths still matched.
 
 ### 8. Check, then subtitles
+- Keep the final English master and SRT, exact frame rate and frame count, ordered speaker and take IDs with word or letter timings, isolated voices, score, effects, mix settings and any reused source ranges. The release agent needs these for both dubs. Preserve the audio assets through cleanup.
 - Review joke timing in the encoded master with captions on and off. Check the Part Five revision procedure below when the author approves everything except one beat.
 - With Blender's own Python (it has numpy): `B=$(ls /Applications/Blender.app/Contents/Resources/*/python/bin/python3* | head -1)`
 - `$B subtitles.py <out dir> <out.srt> three` finds every line in the finished film. Read its list "not heard anywhere".
@@ -160,13 +161,16 @@ Every flashback uses the original earlier episode picture wherever the action al
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
 ### 9. Final export and YouTube ✋
+- The agent finishing or uploading an episode owns **both dubs and both translated subtitle files**. Start as soon as the English edit and matching captions are final. Include them on every new or corrected cut, even for local delivery without an upload. For an existing master start here and verify its cut. No new plot or picture render is needed for localization alone.
+- Follow the generator's [YouTube release skill](../../../../crimekickersgen/.claude/skills/youtube-release/SKILL.md) and its [dubbing procedure](../../../../crimekickersgen/.claude/skills/youtube-release/references/dubbing.md). Register new episode timing, adapt dialogue for children, record with the original cast, mix over the approved score and effects, and time captions to the new voices. Recheck both languages after every change, including the opening and the scene after the credits.
+- Before handoff, verify the current cut's DE and RU M4A and UTF-8 SRT pairs directly in `../crimekickersgen/languages/`. Report all four filenames and any unverified listening checks in Russian. Keep English audio and captions intact. The author adds these pairs to the same video in Studio. Leave the files there until the author confirms upload and requests cleanup.
 - The agent generating each final or corrected cut must create and verify three localized JPEGs directly in `../crimekickersgen/Covers/` before handing off the film, even without an upload. Use the episode number in `06-EN.jpg`, `06-DE.jpg`, `06-RU.jpg`. Report the folder path and filenames. No archives or subfolders.
-- Own the full YouTube package for every new or corrected film. Read and execute `../crimekickersgen/.claude/skills/youtube-release/SKILL.md` before handoff. Prepare EN/DE/RU titles, descriptions, chapters, tags and three covers from the final cut. For an authorized upload, apply and verify the metadata and English thumbnail on the exact new ID after processing. Deliver DE/RU files for Studio. For local generation only, prepare assets offline. Only the author publishes.
+- Prepare EN/DE/RU titles, descriptions, chapters, tags and three covers from the final cut. For an authorized upload, apply and verify the metadata and English thumbnail on the exact new ID after processing. Deliver DE/RU files for Studio. For local generation only, prepare the full package without contacting YouTube. Only the author publishes.
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
-- Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
+- For an authorized new upload, send the matching English SRT with `python3 film/youtube.py subtitles <id> <film.srt> en`. Repeating this command replaces the English track. Check existing captions first and preserve author-managed tracks. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
 - Verify @crimekickers and check existing uploads before sending a master. If a transfer times out, reconcile it with channel uploads before retrying. Keep earlier videos intact. Use the channel’s current English hook plus “Crime Kickers – Part N” title style unless the author supplies a title.
 - Check the intended audience explicitly. For a child-directed film append --made-for-kids to the upload command. The legacy default declares false. Verify the resulting audience, visibility, processing and English caption status. Distinguish an unlisted review link from a public release. Keep private watch URLs out of public repositories.
-- After notes: change the scene, look at stills, render, join, check, upload again as a new video. Keep the previous film file until the new one is accepted.
+- For an authorized picture revision, review stills, render, join, check and refresh the full release package. Upload the revised master as a new review video only when authorized. Preserve the prior master. For dub or caption changes alone keep the original video and ID.
 - Match notes to the action in the version the author saw. After shortening a scene, update the board, dialogue cues and scene list, regenerate subtitles from the new master and give the author the **new** review times. Check that YouTube reports processing succeeded and captions available.
 
 ### 10. Close
