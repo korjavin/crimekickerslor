@@ -46,3 +46,11 @@ The author requested Mac notifications whenever a decision is needed. Use agterm
 ## 2027-01-02 · Full-size production
 
 Started the 1920 × 1080 edit at 24 fps. The frame counts come from the approved seven-card.list. The 192-frame threshold and 336-frame cafe are contiguous takes with the same total length as their board sections. Rendering code lives in film/scenes/seven_*.py. Local output stays in out/film7/render. From film, batch/seven_run.py accepts existing, base, invite, stop or individual take names. Limit simultaneous Blender processes to two. Use batch/seven_check.py for progress and geometry findings, then batch/seven_run.py join only after all shots and reports have been inspected. The first dinner pose flagged an elbow hit, so move the gesture to the camera side and recheck. The trial is retained under out/film7/revisions.
+
+## 2027-01-02 · Full edit for author review
+
+All 53 shots assembled into out/film7/render/Part-Seven.mp4 (4673 frames at 24 fps, 194.708 s). The steam shot was rendered again after fixing the vector addition. Four street shots use revised arm poses. The local player also offers Part-Seven-ru.mp4 and Part-Seven-de.mp4. Language assets live under languages/Crime-Kickers-07-local-card-{de,ru}.{m4a,srt} in the generator workspace.
+
+Full decode passed. No black frames. English speech recognition missed only effect labels. The three mixes measure −20.6, −20.6 and −20.2 LUFS (EN, RU, DE). These were automated checks and sampled visual review. No full listening pass. The viewer reading English captions understood the rescue, second bowl and plan to replicate the chip. They questioned what counted as disobedience in the opening and who gave the last order.
+
+The full edit is awaiting the author's review in agterm. No upload.
