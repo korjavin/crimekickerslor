@@ -42,3 +42,7 @@ Decided alone: test the eight seconds spanning inside and closed from the tram i
 The author approved the eight-second pilot through the player. The command returned a submitted result. Assemble the approved insert with `python3 board/seven_mix.py edit` in film. This writes seven-edit.mp4 alongside the board without overwriting the reviewed cut.
 
 The author requested Mac notifications whenever a decision is needed. Use agterm desktop notifications immediately after opening the review and keep waiting for the actual reply.
+
+## 2027-01-02 · Full-size production
+
+Started the 1920 × 1080 edit at 24 fps. The frame counts come from the approved seven-card.list. The 192-frame threshold and 336-frame cafe are contiguous takes with the same total length as their board sections. Rendering code lives in film/scenes/seven_*.py. Local output stays in out/film7/render. From film, batch/seven_run.py accepts existing, base, invite, stop or individual take names. Limit simultaneous Blender processes to two. Use batch/seven_check.py for progress and geometry findings, then batch/seven_run.py join only after all shots and reports have been inspected. The first dinner pose flagged an elbow hit, so move the gesture to the camera side and recheck. The trial is retained under out/film7/revisions.
