@@ -32,3 +32,9 @@ Run Blender from the generator root with `blender -b --python film/scenes/s17_ca
 ## 2027-01-01 · Searcher
 
 The author approved the charcoal six-legged machine with a white vertical scanner and red upper hatch. Local reference out/film7/searcher.png. The rigid IK model and 144-frame walk test are in heroes/searcher.py and scenes/seven_searcher.py in the generator. Walks 1.8 m, stops and opens its hatch. Decided alone: a 0.6 m stride with alternating groups of three supporting legs. Check the model and gait separately from the design. Local review out/film7/walk/model.html and walk-test.mp4. At least three planted feet on every frame with no measured stance drift. The actor detector handles humanoids only, so hinge and shell clearances remain visual checks.
+
+## 2027-01-01 · Pilot
+
+The Searcher model and gait were approved in agterm. The earlier turn ended while the command was pending. Its completed result was recovered on the next turn. No second approval is needed.
+
+Decided alone: test the eight seconds spanning inside and closed from the tram interior. Both characters remain visible as the doors separate them. The initial check found the helmet port intersecting the sliding door at frame 110 by 13.4 mm. Shifted the door plane 60 mm towards the platform so the feet stay planted. The second pass covers the robot barrel, shirt and both door assemblies across all 192 frames. No hits reported. Mesh contact between robot fingers and the sleeve remains a visual check.
