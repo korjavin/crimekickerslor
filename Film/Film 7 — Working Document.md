@@ -22,3 +22,9 @@ The author submitted “Pretty good, go forward with it” on the revised tram t
 - Full first pass, 194.71 seconds. A new viewer retold the tram rescue, replacement and second bowl from sampled pictures and dialogue. They missed the original order, the father's identity, the arrival of Tiebi and Primm, and which way Pho-boman crossed the threshold until the next cut. They thought the factory already had copies.
 - Decided alone for the second pass: clarify the earlier order and the father in narration, show friends at the shelter and both sides of the doorway, and end on one amber chip and bare blanks. Local second pass seven-v2.mp4 has 60 beats, 4931 frames at 24 fps. The matching HTML is seven-v2.html. Searcher, the aircraft, the tram and all generated background characters remain provisional. Keep the owner concealed. No production animation or release yet.
 - A third viewer checked only the revised passages and correctly retold the order, parentage, rescue and planned production run. Open for staging: make the scout and Pho-boman unmistakable in the replay. Keep the two seated friends in place when cutting in to Windman sensing the dust.
+
+## 2027-01-01 · Approved cut and series card
+
+The author approved the first full board for editing with one change. Restore the earlier animated end card and document it in make-film. Leave Part Six intact. Use the reviewed 194.708 s edit, not the experimental second pass. Keep the blind-viewer staging notes for production.
+
+Run Blender from the generator root with `blender -b --python film/scenes/s17_card.py -- out/film7/end7 end7` before building the board. The local corrected copy is out/film7/board/seven-card.mp4. Only the 72 coded frames 4073–4144 changed. Audio matches. See board/Review.md for cut checks and open geometry coverage. The short comparison and Searcher turnaround are in out/film7/design.html.

@@ -83,6 +83,8 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Canon questions go to the author. Film-only facts are logged as film-only.
 
 ### 2. Storyboard with sound ✋
+- **Series end card (author, 1 January 2027).** Use the animated Blender card from `film/scenes/s17_card.py` in the very first sound board and carry that same shot into the finished edit before the tag. Add a dedicated `endN` entry following Part Five's `510z` and Part Seven's `end7`. Keep the rotating purple rays, halftone dots, ink outlines, staggered bounce, gold CRIME KICKERS and cream END OF PART [NUMBER IN WORDS]. Match the 72 frames at 24 fps unless the author asks for different timing. Check the first, settled and last frames against Part Five. Never substitute a plain static title, a board label or the Part Six card. Leave existing films untouched.
+- Written feedback goes through `agtermctl review open FILE --wait`. For video, use the local HTML player in `film/board/seven_review.html` with a sibling MP4 and `agtermctl session overlay open --html "$PWD/page.html" --cwd "$PWD" --js --target "$AGTERM_SESSION_ID" --block`. Rendered document reviews may show only a still. Check the advancing playback counter and collect the submitted notes before ending the turn. Dismissal leaves approval open.
 - The author wants the first sound board to feel like a story told aloud. Give the
   narrator complete thoughts that carry across picture changes. Use an original
   background score under the action, duck it for speech, and let it drop out for
