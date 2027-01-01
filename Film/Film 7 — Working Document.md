@@ -28,3 +28,7 @@ The author submitted “Pretty good, go forward with it” on the revised tram t
 The author approved the first full board for editing with one change. Restore the earlier animated end card and document it in make-film. Leave Part Six intact. Use the reviewed 194.708 s edit, not the experimental second pass. Keep the blind-viewer staging notes for production.
 
 Run Blender from the generator root with `blender -b --python film/scenes/s17_card.py -- out/film7/end7 end7` before building the board. The local corrected copy is out/film7/board/seven-card.mp4. Only the 72 coded frames 4073–4144 changed. Audio matches. See board/Review.md for cut checks and open geometry coverage. The short comparison and Searcher turnaround are in out/film7/design.html.
+
+## 2027-01-01 · Searcher
+
+The author approved the charcoal six-legged machine with a white vertical scanner and red upper hatch. Local reference out/film7/searcher.png. The rigid IK model and 144-frame walk test are in heroes/searcher.py and scenes/seven_searcher.py in the generator. Walks 1.8 m, stops and opens its hatch. Decided alone: a 0.6 m stride with alternating groups of three supporting legs. Check the model and gait separately from the design. Local review out/film7/walk/model.html and walk-test.mp4. At least three planted feet on every frame with no measured stance drift. The actor detector handles humanoids only, so hinge and shell clearances remain visual checks.
