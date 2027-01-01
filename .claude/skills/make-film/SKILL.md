@@ -160,6 +160,7 @@ Every flashback uses the original earlier episode picture wherever the action al
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
 ### 9. YouTube ✋
+- Own the full YouTube package for every new or corrected film. Read and execute `../crimekickersgen/.claude/skills/youtube-release/SKILL.md` before handoff. Prepare EN/DE/RU titles, descriptions, chapters, tags and three covers from the final cut. For an authorized upload, apply and verify the metadata and English thumbnail on the exact new ID after processing. Deliver DE/RU files for Studio. For local generation only, prepare assets offline. Only the author publishes.
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
 - Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
 - Verify @crimekickers and check existing uploads before sending a master. If a transfer times out, reconcile it with channel uploads before retrying. Keep earlier videos intact. Use the channel’s current English hook plus “Crime Kickers – Part N” title style unless the author supplies a title.
