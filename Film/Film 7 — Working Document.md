@@ -38,3 +38,7 @@ The author approved the charcoal six-legged machine with a white vertical scanne
 The Searcher model and gait were approved in agterm. The earlier turn ended while the command was pending. Its completed result was recovered on the next turn. No second approval is needed.
 
 Decided alone: test the eight seconds spanning inside and closed from the tram interior. Both characters remain visible as the doors separate them. The initial check found the helmet port intersecting the sliding door at frame 110 by 13.4 mm. Shifted the door plane 60 mm towards the platform so the feet stay planted. The second pass covers the robot barrel, shirt and both door assemblies across all 192 frames. No hits reported. Mesh contact between robot fingers and the sleeve remains a visual check.
+
+The author approved the eight-second pilot through the player. The command returned a submitted result. Assemble the approved insert with `python3 board/seven_mix.py edit` in film. This writes seven-edit.mp4 alongside the board without overwriting the reviewed cut.
+
+The author requested Mac notifications whenever a decision is needed. Use agterm desktop notifications immediately after opening the review and keep waiting for the actual reply.

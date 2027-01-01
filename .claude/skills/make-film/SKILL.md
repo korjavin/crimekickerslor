@@ -39,6 +39,8 @@ giving any hints. Revise if the answer depends on help from an adult or the wiki
 
 ## Working with the author
 
+- **Mac notifications (author, 1 January 2027).** Whenever work needs the author's decision, open and verify the review or player first. Immediately post a macOS desktop notification from the same agterm session in a separate command while the review waits. Use `bash .claude/skills/make-film/notify-review.sh "Crime Kickers · Серия 7" "Открыта проба походки. Жду решения по модели."`, adapting the episode and decision to the current task. Run outside the sandbox for macOS access. The script falls back to native macOS notifications with sound when agterm reports a badge only. Check the reply. If it fails, tell the author in chat. Command acceptance does not confirm the banner was seen. Continue collecting the original review result. Skip notifications for routine progress.
+
 - Generate, show, get a yes, go on. Show variants a / b / c, name your favourite, and ask one decision per question.
 - Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`. A cut the author wants to change by hand: FilmCraft (`cut.py` leaves a `.fcproj`).
 - Whole videos go to YouTube, never as files in the chat. Clips on a page: about 10 MB at most.
