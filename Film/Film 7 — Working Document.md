@@ -54,3 +54,9 @@ All 53 shots assembled into out/film7/render/Part-Seven.mp4 (4673 frames at 24 f
 Full decode passed. No black frames. English speech recognition missed only effect labels. The three mixes measure −20.6, −20.6 and −20.2 LUFS (EN, RU, DE). These were automated checks and sampled visual review. No full listening pass. The viewer reading English captions understood the rescue, second bowl and plan to replicate the chip. They questioned what counted as disobedience in the opening and who gave the last order.
 
 The full edit is awaiting the author's review in agterm. No upload.
+
+## 2027-01-02 · Second cut
+
+The player returned nine notes. Re-rendered 20 shots with unchanged timing. Father now looks up from the Budapest family photo. Windman stays left while Pho-boman enters right. The spider walks on the rim. Primm lowers a shelter shutter. The ice holds both boots together through the lift. Twelve articulated spiders replace the dark specks at the boots. Spiders scatter as the camera moves in to reveal the red scanner pursuing Pho-boman. Searcher is absent from that shot. A recessed furnace with moving molten metal and hazard stripes makes the threat to the chip visible.
+
+Full decode, captions, audio duration and cut sheets checked again. The geometry audit flags possible contact around Primm's grip on the shutter in addition to the earlier warnings. The three previews have 4673 frames each. The localized covers are in Covers/07-EN.jpg, 07-DE.jpg and 07-RU.jpg. Use film/batch/seven_preview.py after joining for review copies and the player. Author review opened in agterm.
