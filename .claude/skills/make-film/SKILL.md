@@ -159,7 +159,8 @@ Every flashback uses the original earlier episode picture wherever the action al
 - **Blind viewer of the finished film:** an agent that knows nothing gets the `.srt` and sheets with a still every 1.5 seconds, and retells the story. In film two it found steam that looked like boulders and the lever nobody saw. Check each of its picture complaints at full size: several were false.
 - Then go through the scene list and answer each "We must understand" from the picture alone. Say plainly what you did not check: you cannot hear, and you see stills, not motion.
 
-### 9. YouTube ✋
+### 9. Final export and YouTube ✋
+- The agent generating each final or corrected cut must create and verify three localized JPEGs directly in `../crimekickersgen/Covers/` before handing off the film, even without an upload. Use the episode number in `06-EN.jpg`, `06-DE.jpg`, `06-RU.jpg`. Report the folder path and filenames. No archives or subfolders.
 - Own the full YouTube package for every new or corrected film. Read and execute `../crimekickersgen/.claude/skills/youtube-release/SKILL.md` before handoff. Prepare EN/DE/RU titles, descriptions, chapters, tags and three covers from the final cut. For an authorized upload, apply and verify the metadata and English thumbnail on the exact new ID after processing. Deliver DE/RU files for Studio. For local generation only, prepare assets offline. Only the author publishes.
 - `python3 film/youtube.py upload <film.mp4> "<title>"` → unlisted link for the author. `status <id>` shows when it is ready.
 - Subtitles: `python3 film/youtube.py subtitles <id> <film.srt> en`; the same command again replaces them. If the key stops working: `youtube.py allow` gives a link for the author, who may be on any computer.
