@@ -20,3 +20,6 @@ desktop.ini
 .claude/*
 !.claude/agents/
 !.claude/skills/
+
+# Local YouTube thumbnails for Studio
+/Covers/
