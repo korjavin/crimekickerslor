@@ -158,7 +158,7 @@ ROBOT: Hello? Can you hear me? I've lost the picture again.
 
 The clerk covers his mouth as the feed returns.
 
-ROTI: Did you really think the rug were funny?
+ROTI: Did you really think the rug was funny?
 
 CLERK: They told me to laugh.
 
