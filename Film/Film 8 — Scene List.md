@@ -68,7 +68,11 @@ Laughter next door. Roti follows and returns with the chair. He wipes a ring of 
 
 ## 803 · Interest
 
-On the call, identify the owner by his family portrait. A clerk uses a matching ray to pack a cabinet, then covers Roti's signature on the tool with the company logo.
+Identify the owner by his family portrait. Establish the edge of a rug on Roti’s lab ceiling behind him. A clerk struggles with a crate. At the owner's gesture he aims a wall-mounted gravity lamp at it and turns the arrow from down to up. The crate pulls him up by its handle. The owner eases the dial back down. Keep the effect inside the pool of light.
+
+ROTI: I put a middle setting on that thing for a reason.
+
+Arrow sideways. The clerk pushes the weightless crate onto a trolley with one finger. Arrow down. In plain view of Roti on the call, the owner hides the inventor's signature on the dial under a company sticker.
 
 OWNER: Roti, I need you.
 
@@ -82,7 +86,7 @@ The original sits under glass beside blanks.
 
 OWNER: I need another one like this. We haven't made a single one.
 
-ROTI: You still owe me for the ray. And the wind.
+ROTI: You still owe me for gravity. And the wind.
 
 OWNER: Watch.
 
@@ -118,7 +122,11 @@ ROBOT: What are we playing?
 
 Roti slides it back. He gets up after moving red. White has already moved. He sits back down, smiling.
 
-ROTI: I shrank a grand piano once. Now it's a baby grand.
+ROTI: Know why there's a rug on my ceiling?
+
+ROBOT: Why?
+
+ROTI: I missed the middle setting my first time, too.
 
 Carry laughter across the Atlantic to the clerk's headset. Match his joystick release to the robot's arm dropping on the monitor. He lifts a sandwich.
 
@@ -148,7 +156,7 @@ ROBOT: Hello? Can you hear me? I've lost the picture again.
 
 The clerk covers his mouth as the feed returns.
 
-ROTI: The piano joke?
+ROTI: Did you really think the rug were funny?
 
 CLERK: They told me to laugh.
 
@@ -158,13 +166,19 @@ Roti turns the radio off at its own switch. Hold on the two chairs.
 
 ## 806 · Return to sender
 
-The clerk takes off the headset. Roti takes his ray from the drawer and tests a new controller. The arm lifts. Next morning a courier takes the resealed crate. Follow it into the US office.
+The clerk takes off the headset. Roti fits a receiver to the robot and turns a knob on his own controller. Its wrist turns in sync. He studies the gravity dial on the paused call. Next morning a courier takes the resealed crate. Follow it into the US office.
 
 OWNER: How do you like your friend?
 
 ROTI: Very much. I made a small improvement.
 
-The lid opens. A ray is fixed to the arm. Roti tilts his joystick on the call. Shrink the side table and portrait. Let the owner stand before shrinking his chair, cabinet and desk. He picks up the family portrait with two fingers.
+The robot walks straight at the owner, politely steps around him and aims the gravity lamp at the chair and desk. Roti turns his knob. The robot matches it. Arrow sideways. Pencils and the occupied chair float.
+
+OWNER: Roti. That's the middle setting. We get it.
+
+ROTI: Now try the upstairs seating.
+
+Arrow up. The chair rises to the ceiling. Pencils rain upward. The owner catches the family photo. Keep the robot outside the beam at the dial.
 
 OWNER: Get that thing out of here!
 
@@ -174,15 +188,15 @@ OWNER: You did!
 
 ROTI: Funny. It says GastroDefense.
 
-Aim at the wall logo.
+The robot slowly peels the company sticker off the dial.
 
 OWNER: Wait! I don't have the scout. All I have is his old chip.
 
-Pan the owner's camera to the capsule. Roti lowers the stick.
+Ease the chair back through neutral. A last pencil drops onto the owner's head. The robot finishes peeling. Reveal Roti's name. Pan the owner's camera to the capsule. Roti puts down his controller.
 
 ROTI: Show me again. When he stepped out.
 
-**We must understand:** Roti has turned the trick back on its maker. His weapon physically arrived in the crate.
+**We must understand:** Roti has turned the trick back on its maker. The robot operates the owner’s own equipment and uncovers Roti’s credit.
 
 ## 807 · The other fellow
 
@@ -190,18 +204,36 @@ This time let the replay run to Pho-boman tapping the glass three times. Freeze 
 
 ROTI: What did you give him?
 
-Roti pockets the white checker. He opens the adjoining door. His gang is finishing the cake.
+Roti pockets the white checker. He opens the adjoining door. His gang is playing cards.
 
 ROTI: Pack up. We're going to Budapest.
 
-**We must understand:** Roti now wants to meet the person the scout chose. None of the four knows he is coming.
-
-## 808 · After the end card
-
-Return to the same doorway. The thief lifts his tiny partner from his breast pocket.
+The thief lifts his tiny partner from his breast pocket.
 
 THIEF: All of us?
 
-Cut to black.
+Cut to black. Play the series end card.
 
-**We must understand:** Roti had time to fix the safe, the robot and his revenge. His own man is still pocket-sized.
+**We must understand:** Roti wants to meet the person the scout chose. None of the four knows he is coming.
+
+## 808 · After the end card
+
+The clerk removes Roti's receiver and puts it beside the headset. The amber strip goes dark.
+
+CLERK: Back to storage?
+
+The owner opens the adjoining lab.
+
+OWNER: Wheel him in here.
+
+At the bench the clerk picks up a blank.
+
+CLERK: This one?
+
+The owner guides his hand away and lifts the glass cover.
+
+OWNER: The one we took out of the scout.
+
+Hold the original above the open socket of Roti's checkers partner. Cut before contact.
+
+**We must understand:** The owner is about to try the original chip in the returned body. No copy, memory or successful activation is established.

@@ -13,3 +13,9 @@ Decided alone for review: use checkers, a cheating guest, a radio forecast, the 
 ## 2027-01-02 · Script 2 for review
 
 The author suggested a night robbery without the umbrella and questioned whether the spare checker would read. Supersede the cheating guest. Decided alone for review: the thieves miss a promised game, then take the other chair for the cake. The empty chair leads into the first move by white. Opening timings are estimates pending the sound board.
+
+## 2027-01-02 · Script 3 for review
+
+The author asked for more than size changes, suggested gravity control and requested a post-credit lead into the next robot story. Keep the pocket gag before the end card.
+
+Decided alone for review: give the gravity lamp a limited pool of light and a weightless middle setting. Let the robot strip the company label off Roti's work. The owner selects the original scout chip for the returned unit. Cut before insertion. The next episode, the chip's memory and Primm's powers remain open.
