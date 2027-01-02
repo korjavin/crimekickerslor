@@ -92,6 +92,8 @@ OWNER: Watch.
 
 Show colour tram CCTV from a fixed high camera. Keep the door frame in view from the first step to the closing doors. Rewind to that same angle.
 
+NARRATOR: The scout was safe on the tram. But Pho-boman was freezing outside. The scout went back for him. He lifted his friend aboard, and the doors shut between them.
+
 ROTI: Back up. Who told him to go back?
 
 OWNER: His orders were to catch the fellow he saved.
@@ -162,7 +164,7 @@ Return to the frozen robot. Roti releases the button. The operator's voice comes
 
 ROBOT: Hello? I've lost the picture. Can you still hear me?
 
-The clerk covers his mouth as the feed returns.
+Show the same monitor again. The interference clears and the clerk can see Roti looking back at him.
 
 ROTI: Did you really think the rug was funny?
 
@@ -174,7 +176,7 @@ Roti turns the radio off at its own switch. Hold on the two chairs.
 
 ## 806 · Return to sender
 
-The clerk takes off the headset. Roti fits a receiver to the robot and turns a knob on his own controller. Its wrist turns in sync. He studies the gravity dial on the paused call. Next morning a courier takes the resealed crate. Follow it into the US office.
+The clerk takes off the headset. Roti fits a receiver to the robot and turns a knob on his own controller. Its wrist turns in sync. He studies the gravity dial on the paused call. Next morning the resealed crate rolls away on its trolley. Follow it into the US office.
 
 OWNER: How do you like your friend?
 
@@ -210,15 +212,15 @@ ROTI: Show me again. When he stepped out.
 
 Start on the swarm climbing the scout. Switch to a colour spider camera looking through the glass. Pho-boman taps three times. Let the sensor settle on his face.
 
-NARRATOR: One of the little spiders on the scout had a camera of its own.
+NARRATOR: A spider caught Pho-boman on camera.
 
-ROTI: What did you give him?
+ROTI: Why you, Pho-boman?
 
 Roti holds the black knight a moment, then pockets it. He opens the adjoining door. His gang is playing cards.
 
 ROTI: Pack up. We're going to Budapest.
 
-The thief lifts his tiny partner from his breast pocket.
+The thief points to his breast pocket. His tiny partner pops up and waves.
 
 THIEF: All of us?
 

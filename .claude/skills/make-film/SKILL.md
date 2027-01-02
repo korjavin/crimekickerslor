@@ -27,6 +27,13 @@ one robot. Keep the joke itself for the audience to discover. At story and board
 review, ask a fresh viewer what made the character change their mind before
 giving any hints. Revise if the answer depends on help from an adult or the wiki.
 
+For an invisible cause such as a radio link, show what worked before, the
+character's action and what stopped working. If a child misses the connection,
+try one short narration beat over the consequence. Name who controlled what
+and how the action changed it. Leave room for the character's own discovery.
+Test the revised passage without a hint by asking “What happened here?” and
+“How do you know?” Record what the child says, separately from adult guesses.
+
 1. **Will a viewer understand it?** This is the author's main worry, above beauty. Both big corrections after the finished film were story holes, not picture faults.
 2. **Every cut must be earned.** For each cut ask: who left, how, and why? How did they get into this position? If the answer is only in our heads, a shot is missing.
    Film one failed here twice: a robot took a hero and suddenly his friend was walking away; two heroes merged and suddenly lay on the floor.

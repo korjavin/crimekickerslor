@@ -48,3 +48,21 @@ The author asked for one hour of autonomous decisions with a list to review afte
 - Decided alone: use a violet coat, curled black hair, blue lenses and a goatee for Roti. The slim thief has a smooth round face, freckles, sunglasses and a purple cap. The large thief has an orange cap. The little man remains tiny after the safe is restored. Dark solid tops in 3D replace provisional stripes.
 - Decided alone: the robot's existing magnet moves the metal knight. Amber rings show the pull. Roti starts to stand and settles back. The two chess contact sounds follow the moves. The radio switch is a gold button on a dark box to the left of the set. The radio itself has a separate dial.
 - Scratch files are local to the generator in out/film8. Keep cut1, the initial chess pilot and the opening test intact. The approved opening and first full board are separate reviews. The second board and 3D shots are not yet approved by the author.
+
+## 2027-01-02 · First full animation review
+
+The English cut and the two local language tracks share 7,527 frames at 24 fps. Each has 82 spoken cues. The full episode and all new production decisions remain subject to author review.
+
+A fresh reader used stills every 1.5 seconds and the English captions. The reader recognized the thieves' mistake, the missed date, the operator, the jammed signal, the frozen hand and the gag with the ordinary radio knob. The opening test was imperfect because the reader accidentally saw captions up to 0:52. The reader was unsure whether Roti heard the confession, wondered why anyone needed a vacant seat and looked for an object exchanged at the window. This is adult feedback. A child has yet to retell the revised passage.
+
+Decisions for review
+
+- Show the operator's screen a third time. It shows Roti again at the end of the operator's question. Keep the confession separate from the narrator. Let the empty chair and the knob carry the silence.
+- Reword the tram narration around the doors closing between the friends. At the spider replay Roti asks “Why you, Pho-boman?” Keep the reason for the scout's choice open. These two revised lines are in all three languages. The Russian plot document still preserves the earlier line for comparison.
+- Keep the shuttered crate on a rolling trolley. The courier stays off screen. The owner rolls away from the table before the chair rises. The inventor's name is on the gravity dial under the company sticker. The tiny partner waves from the pocket.
+- End on the chip poised over the socket. The cut does not establish the robot's behaviour after installation. Keep the source of the scout's decision open for the next story.
+- The timing experiment and the new check for invisible causes live in make-film. Ask a child for a free retelling before offering a choice of explanations. No release, upload or canon update follows from a review render.
+
+Second reading. A fresh viewer saw just the first 30 seconds before seeing the full edit. The viewer took the big thief for the initial lead and saw that Roti was waiting to play chess. After the whole story the viewer identified Roti as the lead and correctly explained the false laugh, the debt and the trip. The taps were still ambiguous, so the final narration names Pho-boman on the spider camera and the sound caption identifies him as the one tapping. His intent and the next step in Budapest remain open. No retest with children has taken place.
+
+Technical review. The hand over the workbench and the rising chair were revised after the first collision pass. Neither corrected pass flagged contact with its table. The local review includes source reports, cut pairs, peak frames, jump sheets and the silent intervals. Remaining geometry alerts and coverage gaps are described there. The language files use the local cut token. No approval of a public release or of new canon is implied.
