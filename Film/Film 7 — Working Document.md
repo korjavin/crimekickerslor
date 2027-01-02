@@ -72,3 +72,7 @@ The shutter left an open path around it. Replaced that insert with a close view 
 ## 2027-01-02 · Fifth cut
 
 The author asked for a distinctive power in the rescue. Since steel blocks Primm's ability to phase, he uses a sword. Windman's gust catches the five spiders as they come off the armour. The blade reaches the spiders on frames 28–30 of the insert. Rechecked the full decode, audio identity across all languages and three covers.
+
+## 2027-01-02 · Author approval
+
+The author explicitly approved cut five after the empty player submission. English master and local RU/DE previews are in out/film7/render. A fresh viewer using captions and samples understood the rescue, renewed pursuit, empty place and chip replication. They noted the slight lead on “He got off” and could not identify the final speaker from the pictures alone. No further changes. No upload.
