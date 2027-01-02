@@ -68,3 +68,7 @@ The author requested the Budapest freeze, an explicit dedication of the second b
 ## 2027-01-02 · Fourth cut
 
 The shutter left an open path around it. Replaced that insert with a close view of Primm brushing five spiders off the scout's chest as they approach the seam below his head. Checked the hand pass on frames 29–39 and compared the three audio streams against cut three. All are unchanged. The full edit decoded successfully.
+
+## 2027-01-02 · Fifth cut
+
+The author asked for a distinctive power in the rescue. Since steel blocks Primm's ability to phase, he uses a sword. Windman's gust catches the five spiders as they come off the armour. The blade reaches the spiders on frames 28–30 of the insert. Rechecked the full decode, audio identity across all languages and three covers.
