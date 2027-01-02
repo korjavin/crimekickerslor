@@ -21,37 +21,38 @@ Related docs: [[Reddit — Subreddit Kit]] · [[YouTube — Audience development
 
 ---
 
-## 2. Campaign Draft (Strictly `PAUSED` Until Author Launches)
+## 2. Active Campaign (Shared CBO Budget — `EUR 5.00/day` Total)
 
-- **Campaign:** `Crime Kickers Launch Test — Parents vs Indie Anim (PAUSED)`
-  - ID: `2670249495932776132`
+- **Campaign:** `Crime Kickers Launch Test — Shared EUR 5/day`
+  - ID: `2670274110873216086`
   - Objective: `CLICKS` (`BIDLESS` / `CPC`)
-  - Status: `PAUSED` (`EUR 0` spent)
-  - Note: Reddit Ads API v3 requires `spend_cap >= EUR 100` (`100_000_000` micro-EUR), so spend is controlled via daily budget (`EUR 5/day` per group) and manual stop.
+  - Budget: **CBO shared `EUR 5.00/day`** across both ad groups (`is_campaign_budget_optimization: true`, Reddit's minimum daily spend)
+  - Status (2 Jan 2027): **`ACTIVE`** (`effective_status: PENDING_APPROVAL` — begins serving once Reddit approves the ads)
+  - Note: Account currency is `EUR` (Reddit enforces a minimum daily spend of `5_000_000` micro-units). The earlier non-CBO `EUR 10/day` draft (`2670249495932776132`) was **archived** on 2 Jan 2027 to prevent double spend.
 
 ### Group A — Parents & Family Comedy (18+)
-- **Ad Group ID:** `2670249507675807396` (`PAUSED`, `EUR 5/day`)
+- **Ad Group ID:** `2670274298032451456` (`ACTIVE`, shares campaign `EUR 5.00/day` budget)
 - **Geos:** `US`, `GB`, `CA`, `AU`
 - **Communities:** `r/Parenting`, `r/daddit`, `r/Mommit`, `r/cartoons`
 - **Interests:** `parenthood_v3`, `family_v3`, `animation_v3`, `comedy_v3`
 - **Ads:**
-  - `2670263333308117954` — **Parents — Start Here (Subreddit)**
+  - `2670274302772499389` — **Parents — Start Here (Subreddit)**
     - Structured post: `t3_1yza8dq` (image `post-01-start-here.jpg`)
     - Destination: `https://www.reddit.com/r/CrimeKickers/comments/1yz9p0x/welcome_to_rcrimekickers_a_robot_thinks_hes_a/`
-  - `2670263337890820833` — **Parents — Part One (YouTube UTM)**
+  - `2670274307985276725` — **Parents — Part One (YouTube UTM)**
     - Structured post: `t3_1yza8so` (image `post-03-part-1.jpg`)
     - Destination: `https://youtu.be/Bwq8cD5vGCU?utm_source=reddit&utm_medium=paid&utm_campaign=ck_launch&utm_content=parents_yt`
 
 ### Group B — Indie Animation, Comics & Blender (18+)
-- **Ad Group ID:** `2670249516531781440` (`PAUSED`, `EUR 5/day`)
+- **Ad Group ID:** `2670274316055228113` (`ACTIVE`, shares campaign `EUR 5.00/day` budget)
 - **Geos:** `US`, `GB`, `CA`, `AU`
 - **Communities:** `r/animation`, `r/IndieAnimation`, `r/comics`, `r/blender`, `r/cartoons`
 - **Interests:** `animation_v3`, `comics_v3`, `superhero_v3`, `filmmaking_v3`, `digital_art_v3`
 - **Ads:**
-  - `2670263343378647962` — **Indie Anim — BTS Concept to 3D**
+  - `2670274321722746926` — **Indie Anim — BTS Concept to 3D**
     - Structured post: `t3_1yza8ua` (image `post-05-bts-concept-to-screen.jpg`)
     - Destination: `https://youtu.be/Bwq8cD5vGCU?utm_source=reddit&utm_medium=paid&utm_campaign=ck_launch&utm_content=indie_bts`
-  - `2670263348813161689` — **Indie Anim — Wind Vision Hook**
+  - `2670274326438001814` — **Indie Anim — Wind Vision Hook**
     - Structured post: `t3_1yza8vr` (image `post-06-wind-vision.jpg`)
     - Destination: `https://youtu.be/Bwq8cD5vGCU?utm_source=reddit&utm_medium=paid&utm_campaign=ck_launch&utm_content=indie_wind`
 
@@ -98,7 +99,7 @@ Required `kv` key **names** (values stay only in `kv`; temporary password key wa
 
 ## 6. Next Steps (Handoff Checklist for a Fresh Session)
 
-1. Preview all 4 ads at `https://ads.reddit.com/account/a2_kacc8mnfdqix` and flip campaign `2670249495932776132` + both ad groups from `PAUSED` to `ACTIVE` (`EUR 5/day` per group = `EUR 10/day` total).
+1. Monitor campaign `2670274110873216086` at `https://ads.reddit.com/account/a2_kacc8mnfdqix` until Reddit flips `PENDING_APPROVAL` → `ACTIVE` (already configured `ACTIVE` with shared CBO `EUR 5.00/day`).
 2. Let the test run **3–5 days**, then pull performance via Ads API (`POST /api/v3/ad_accounts/a2_kacc8mnfdqix/reports`) and compare against YouTube Studio external traffic (`reddit.com` / UTM `ck_launch`) and `r/CrimeKickers` subscriber growth.
 3. Optional organic follow-ups: check rules of `r/blender` / `r/IndieAnimation` before posting one BTS piece; upload `out/reddit/banner-desktop.png` in Mod Tools for the newer desktop design.
 4. When Part Three+ goes public on YouTube, add its cover and discussion post to `r/CrimeKickers` and update the pinned Start Here post and sidebar links.
