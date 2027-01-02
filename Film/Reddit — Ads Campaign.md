@@ -14,7 +14,8 @@ Related docs: [[Reddit — Subreddit Kit]] · [[YouTube — Audience development
 - **Active Business (funded):** `Crime Kickers` (`62e37205-153e-4213-b9e1-c8aa0c08936d`)
 - **Active Ad Account:** `Crime Kickers 1/2/2027` (`a2_kacc8mnfdqix`, `EUR`, `SELF_SERVE`, `VALID`)
 - **Funding status (2 Jan 2027):** card approved (`is_servable: true`, credit limit `EUR 100`, funding ID `2451325`)
-- **Ads Manager billing URL:** `https://ads.reddit.com/account/a2_kacc8mnfdqix/billing`
+- **Ads Manager URL:** `https://ads.reddit.com/account/a2_kacc8mnfdqix` *(billing: `https://ads.reddit.com/account/a2_kacc8mnfdqix/billing`; Ads list is an internal tab inside the account view, not a standalone `/ads` URL)*
+- **AI disclosure:** marked in Ads Manager **Asset Library** on 2 Jan 2027 (*Created or edited with AI: Yes*; *AI-generated realistic people: No*). Note: v3 posts created before disclosure do not expose `self_discloser` via API; for future campaigns created via API, use v4 `self_discloser`.
 
 > **Cleanup note:** A second auto-created unfunded ad account (`a2_kacec29suhgi`, business `6f983a16-792d-417d-a39d-4313a6bbbc83`) owns `u/CrimeKickersShow` natively and shared it via Partner Sharing into `a2_kacc8mnfdqix`. Its duplicate draft campaign, ad groups, and ads were **archived** on 2 Jan 2027 (Reddit requires archiving for 3 hours before hard deletion).
 
@@ -91,3 +92,14 @@ Required `kv` key **names** (values stay only in `kv`; temporary password key wa
 4. **Structured post job schema (v3):** `POST /api/v3/profiles/{profile_id}/structured_posts/jobs` expects `creative.image.media = {"type": "URL", "url": "<public image>"}` and polls `GET /api/v3/structured_posts/jobs/{job_id}`.
 5. **Deleting campaigns:** Reddit requires `PATCH /api/v3/{ads|ad_groups|campaigns}/{id}` with `{"configured_status": "ARCHIVED"}` first; hard `DELETED` is only allowed 3 hours after archiving.
 6. **Public links only:** Never put unlisted/draft YouTube links (Parts 3–7) in subreddit posts or ads until the author publishes them.
+7. **AI disclosure (v4 only):** Use `self_discloser` when creating new structured posts or creative assets via **Ads API v4**; v3 structured posts do not support retroactive `self_discloser` updates.
+
+---
+
+## 6. Next Steps (Handoff Checklist for a Fresh Session)
+
+1. Preview all 4 ads at `https://ads.reddit.com/account/a2_kacc8mnfdqix` and flip campaign `2670249495932776132` + both ad groups from `PAUSED` to `ACTIVE` (`EUR 5/day` per group = `EUR 10/day` total).
+2. Let the test run **3–5 days**, then pull performance via Ads API (`POST /api/v3/ad_accounts/a2_kacc8mnfdqix/reports`) and compare against YouTube Studio external traffic (`reddit.com` / UTM `ck_launch`) and `r/CrimeKickers` subscriber growth.
+3. Optional organic follow-ups: check rules of `r/blender` / `r/IndieAnimation` before posting one BTS piece; upload `out/reddit/banner-desktop.png` in Mod Tools for the newer desktop design.
+4. When Part Three+ goes public on YouTube, add its cover and discussion post to `r/CrimeKickers` and update the pinned Start Here post and sidebar links.
+5. Delete the archived duplicate draft in `a2_kacec29suhgi` once >3 hours have passed since archiving (optional cleanup).
