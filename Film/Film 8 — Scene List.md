@@ -184,7 +184,7 @@ OWNER: How do you like your friend?
 
 ROTI: Robot! Hold him in that chair!
 
-The robot grips the armrests. The owner tries to get up. A metal hand rises above him.
+The robot grips both sides of the chair back. The owner tries to get up. A metal hand rises above him.
 
 NARRATOR: This time, Roti had the remote.
 
