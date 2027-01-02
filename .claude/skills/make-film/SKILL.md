@@ -1,6 +1,6 @@
 ---
 name: make-film
-description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, English captions, German and Russian dubbing and subtitles, YouTube release, and lessons from the first six films.
+description: "How to make a Crime Kickers animated film from a script to YouTube with our own Python + Blender kit (sibling repo crimekickersgen/film): plot, storyboard, heroes, scenes, voices, render, checks, English captions, German and Russian dubbing and subtitles, YouTube release, and lessons from the first seven films.
 TRIGGER when: the author wants a new film, episode, trailer or scene, or a change to an existing film ('следующий фильм', 'следующая серия', 'третья серия', 'сюжет серии', 'новый сценарий', 'снимаем', 'переделай сцену', 'make the next film'); also for a new hero, place, effect or voice for a film, final export, release preparation or episode localization (дубляж, озвучка, субтитры, перевод серии).
 DO NOT TRIGGER for: comic pages, still panel prompts, or lore editing with no film in view."
 ---
@@ -42,16 +42,18 @@ giving any hints. Revise if the answer depends on help from an adult or the wiki
 - **Mac notifications (author, 1 January 2027).** Whenever work needs the author's decision, open and verify the review or player first. Immediately post a macOS desktop notification from the same agterm session in a separate command while the review waits. Use `bash .claude/skills/make-film/notify-review.sh "Crime Kickers · Серия 7" "Открыта проба походки. Жду решения по модели."`, adapting the episode and decision to the current task. Run outside the sandbox for macOS access. The script falls back to native macOS notifications with sound when agterm reports a badge only. Check the reply. If it fails, tell the author in chat. Command acceptance does not confirm the banner was seen. Continue collecting the original review result. Skip notifications for routine progress.
 
 - Generate, show, get a yes, go on. Show variants a / b / c, name your favourite, and ask one decision per question.
-- Pages with pictures, clips and buttons: `python3 film/show.py [--no-follow] spec.json`, in the background (format: skill `agterm-ask`; tags in its docstring). Text to comment on: skill `revdiff`. A cut the author wants to change by hand: FilmCraft (`cut.py` leaves a `.fcproj`).
-- Whole videos go to YouTube, never as files in the chat. Clips on a page: about 10 MB at most.
-- After each revdiff review collect the exit status and read all inline and file comments before continuing. A closed review without comments leaves approval open. When working with peers check the pane mailbox before reporting conclusions. Confirm delivery separately from sending.
+- Use agterm for the author's review from the first treatment through the full cut. Keep long drafts out of chat. Send text to `agtermctl review open FILE --wait`. Use a playable local HTML overlay for clips and complete films. Use revdiff only if requested. Reserve YouTube for an explicitly authorized upload. The old size guidance for embedded clips does not apply to a separate local MP4.
+- **Keep the reply.** From the vault, run `bash .claude/skills/make-film/review.sh video "$work/review5.html" "$work/reply-cut5"` or `bash .claude/skills/make-film/review.sh text "$draft" "$work/reply-story1"`. Use absolute input paths, an existing private work folder outside tracked files and a fresh receipt directory for each request. The wrapper runs the same blocking commands and saves stdout as `reply` before writing the exit code to `status`. Send the Mac notification separately as soon as the review is ready.
+- Keep the waiting command active. Record its terminal handle, receipt path and cut version in private session notes. On timeout resume the same wait. After interruption check the saved status and reply, then collect any outstanding terminal output. A missing status means the result is unknown. Check the original process before reopening. Read all inline notes and the complete returned value. Check the peer mailbox too when collaborating.
+- Text reviews print the review ID on stderr, captured in `diagnostics`. Recover that exact review with `agtermctl review result ID --wait --json` if the original command was lost. agterm retains only the latest 32 answers. HTML overlays use the blocking process and its saved JSON instead. For either command, exit 0 means submitted, 2 cancelled or dismissed, 1 error.
+- A zero exit or a submitted form confirms transport only. If `outcome` is `submitted` and `value` is blank, ask once whether this exact version is approved, needs reopening or has notes. A dismissal is unresolved. A clear answer in chat also counts. Act on it immediately. Never infer approval from the player reaching the end.
 - Show a **moving clip with sound** early. The author cannot judge the engine by stills, and asked for a real clip as proof.
 - The author looks first at hands, then faces, then the walk. Check these yourself before showing.
 - Log every decision the same day in the film's working document, and write "Decided alone" when nobody was asked. A choice such as winter or summer belongs to the whole film: ask once, early.
-- When the author is away: decide, take the simpler version, log it, do not stop. End with an honest list of doubtful spots.
+- While awaiting a decision, continue independent work. Choose and log routine implementation details. Keep canon and pending approval decisions with the author. End with an honest list of doubtful spots.
 - Commit and push after every accepted step, both repos, only your own files. **Both repos are public:** no keys, e-mails, home paths. Other changed files there belong to the author.
 - ElevenLabs may be used freely and should be. **Any other paid service: ask first.** Keys only from stash (skill `stash`), never printed.
-- Only the author makes a video public. You upload as unlisted, to the project's own channel @crimekickers (`youtube.py who` shows it; the personal key in stash is a different channel). The key could also delete and publish: never do that.
+- Only the author makes a video public. When authorized, upload as unlisted, to the project's own channel @crimekickers (`youtube.py who` shows it; the personal key in stash is a different channel). The key could also delete and publish: never do that.
 
 ## The road, step by step
 
@@ -72,7 +74,7 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
-- Read the lessons from Parts Five and Six before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
+- Read the lessons from Parts Five through Seven before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
 - Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the introduction, the facts and the last part as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
 - Write the arc in plain Russian for the author (example: `Film/Фильм — Арка сюжета.md`), then a scene list in English (`Film/Film — Scene List.md`).
@@ -86,7 +88,8 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 
 ### 2. Storyboard with sound ✋
 - **Series end card (author, 1 January 2027).** Use the animated Blender card from `film/scenes/s17_card.py` in the very first sound board and carry that same shot into the finished edit before the tag. Add a dedicated `endN` entry following Part Five's `510z` and Part Seven's `end7`. Keep the rotating purple rays, halftone dots, ink outlines, staggered bounce, gold CRIME KICKERS and cream END OF PART [NUMBER IN WORDS]. Match the 72 frames at 24 fps unless the author asks for different timing. Check the first, settled and last frames against Part Five. Never substitute a plain static title, a board label or the Part Six card. Leave existing films untouched.
-- Written feedback goes through `agtermctl review open FILE --wait`. For video, use the local HTML player in `film/board/seven_review.html` with a sibling MP4 and `agtermctl session overlay open --html "$PWD/page.html" --cwd "$PWD" --js --target "$AGTERM_SESSION_ID" --block`. Rendered document reviews may show only a still. Check the advancing playback counter and collect the submitted notes before ending the turn. Dismissal leaves approval open. A command returning a live session ID or a wait timing out means the review is still pending. Keep the turn active and resume the same wait until it returns an exit status. After any interruption, collect finished session output before reporting approval status or reopening the page. A closed overlay alone says nothing about the answer.
+- Use the review procedure above. Adapt `film/board/seven_review.html` and `film/batch/seven_preview.py` for the current episode. Keep the HTML and H.264/AAC MP4 siblings. Use a visible play-with-sound button, controls, a playback counter, pause-and-insert-time and a comments form. Include a distinct approval action or clear approval wording. For revisions label the cut, add jumps to the corrected beats with a little lead-in, and preserve time and play state on language changes.
+- Verify with `agtermctl session overlay page --text --target "$AGTERM_SESSION_ID"`. Check the expected cut, duration, controls and error state. A poster or a counter at zero proves no motion. Check advancing time during playback without interrupting the author. A document viewer may show a still. The wrapper uses `agtermctl session overlay open --html "$PWD/page.html" --cwd "$PWD" --js --target "$AGTERM_SESSION_ID" --block` from the page's directory.
 - The author wants the first sound board to feel like a story told aloud. Give the
   narrator complete thoughts that carry across picture changes. Use an original
   background score under the action, duck it for speech, and let it drop out for
@@ -120,6 +123,8 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 ### 5. One pilot scene ✋
 - Pick a moving contact or a difficult silhouette for the pilot. Test the final camera and neighbouring cuts. Run the grip checks below before multiplying a rig across shots.
 - Build one hard scene fully, with acting and sound, and get a yes before the others. In film one it was scene 12 (`scenes/s12.py`), and it became the standard; in film two scene 8 (`s208_boss.py`).
+
+- When the pilot is approved, start full production in the same task unless the author paused it. Carry the approved frames and sound forward. Report completed shots, completed frames, failures and the next check from real queue output.
 
 ### 6. All scenes, full size at once
 - Film two skipped the half-size draft: 1080p costs only a quarter more. Stills in half size replace the draft. A half-size round is worth it only when the author wants to see a draft first.
@@ -179,7 +184,7 @@ Every flashback uses the original earlier episode picture wherever the action al
 
 ### 10. Close
 - When the author moves to a fresh session, link a next-episode brief from the series introduction. Record the last visible action and exact final words, resolved questions, open choices and the accepted source cut. Separate on-screen facts from the author’s future intentions. Keep unrevealed designs, names and unlisted links in a git-ignored local note beside the master. Point the next session to the note without copying its contents into the public brief or a blind viewer’s context.
-- Log the result, commit, push. Delete frames of old drafts; ask before deleting anything you did not make.
+- Log the result, commit, push. Preserve approved and dependent materials. Follow the cleanup guidance below.
 - **Add the film to the series:** write `Film/Series/Сериал — Часть N.md` from the finished film, not from the plan, and update the introduction (its last section says how) and `Сериал — Факты.md` (where every thing and person is now, new rules, new open questions).
 - Make the pages of words and pictures: `python3 film/lines.py <film.srt> "<vault>/Film/Series/Часть N — реплики.md" "Часть N: реплики" three`, and a sheet with ffmpeg (`-vf "fps=1/6,scale=320:-1,tile=7x10" -frames:v 1`; 70 pictures cover 7 minutes, a longer film needs more rows).
 - **Add what you learned to this skill.** Correct what is no longer true.
@@ -246,3 +251,21 @@ Done for film two: fingers close joint by joint until they touch, one shadow cur
 - Use the three review skills before export. Preserve coverage, local ranges and global peak frames. Review the final cuts, including internal camera changes. Triage contact flags by actor, object, intention and visibility. Report unresolved checks. Test revised poses against the whole movement, then repeat checks on the final encode.
 - Keep original masters and dependent media. Before an authorised cleanup check project files, timelines, scripts and archive references. A superseded master can still be a source. Remove only confirmed disposable exports or reproducible tests within the authorised scope. Report bytes removed separately from current free space.
 - Reference implementations live in film/scout_timing.py, film/scenes/scout_*.py and film/batch/scout_*.py. Adapt the episode-specific timing, paths, roles and geometry. See Film/Film 6 — Working Document.md for the accepted cut.
+
+
+### Lessons from Part Seven
+
+#### Make the action explain the decision
+
+- Show where a threat comes from before it acts. Searcher travels from America to Budapest before releasing the swarm. Show the family photo and the matching face in the same composition. Identify an offscreen decision-maker by a visible cue if a viewer with subtitles cannot tell who spoke.
+- Trace a route around every defensive move. A shutter surrounded by open space offers no protection. Put the threat at the actual opening and let the hero use a signature skill within canon. Steel prevents Primm from phasing. His blade clears the seam and Windman's gust carries the spiders away. Synchronize individual releases to the blade crossing, then show where the threats go.
+- Keep people on their established sides of a landmark. Show an entrance before the next close shot. In close-up, replace distant particles with a few articulated creatures, orient feet to the surface and animate their exit. For a familiar effect find the approved scene first. Part Four's `s4freeze.py` uses `fx.Frost` with 24 icicles and peak 0.82. Carry the frost across the lift and thaw it in warmth. A new ice block would need a source.
+- Establish safety, show the voluntary return, then repeat an earlier gesture with a changed result. Show the consequence on the character. The visor identifies the former friend as a target. The empty chair and second bowl give the loss time to register. Make the last order specific enough to explain the next threat without revealing a future outcome.
+
+#### Retakes and checks
+
+- Keep an immutable copy of the exact reviewed cut, captions, timing and changed takes before replacing files. Map each comment to its shot and adjacent actions. Preserve the approved version when testing alternatives. Move superseded shot folders aside before a resumable queue runs, including cached PNGs, MP4s and sheets. Track dependencies such as a visor photo sampled from another shot. Rebuild the source first.
+- Check each scene's actual CLI. Part Seven's tram and cafe accept an output directory followed by optional frames. Passing a shot key and count there selects the wrong work. See `film/batch/seven_run.py`. Check the full worker exit status, scene logs, exact counts and successful decode before joining or declaring completion.
+- Mixed recap and Blender colour tags can reset FFmpeg filter frame numbers. For compatible constant-size sources, use `-reinit_filter 0` before `-i` when sampling by frame number. Verify the last partial sheet exists, set tile rows from the actual number of cuts and use `format=yuvj420p` for MJPEG sheets. Compare a known timestamp with the selected frame. See `film/batch/seven_check.py`.
+- For picture-only revisions compare audio stream hashes in each language. For changed dialogue regenerate the affected voices, mouth animation, mix and matching subtitles in all languages. Preserve the other takes, recheck every cut time and verify the actual assembled master. Treat effect labels separately from missing speech in ASR reports. Record whether listening was complete.
+- After approval, save the accepted version, actual timed lines, a sheet including the tag and the characters' knowledge at the end. Keep private review links and future plans out of public Git. See `Film/Film 7 — Working Document.md`.
