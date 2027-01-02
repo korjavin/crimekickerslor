@@ -286,3 +286,10 @@ Done for film two: fingers close joint by joint until they touch, one shadow cur
 - Mixed recap and Blender colour tags can reset FFmpeg filter frame numbers. For compatible constant-size sources, use `-reinit_filter 0` before `-i` when sampling by frame number. Verify the last partial sheet exists, set tile rows from the actual number of cuts and use `format=yuvj420p` for MJPEG sheets. Compare a known timestamp with the selected frame. See `film/batch/seven_check.py`.
 - For picture-only revisions compare audio stream hashes in each language. For changed dialogue regenerate the affected voices, mouth animation, mix and matching subtitles in all languages. Preserve the other takes, recheck every cut time and verify the actual assembled master. Treat effect labels separately from missing speech in ASR reports. Record whether listening was complete.
 - After approval, save the accepted version, actual timed lines, a sheet including the tag and the characters' knowledge at the end. Keep private review links and future plans out of public Git. See `Film/Film 7 — Working Document.md`.
+
+### Lessons from Part Eight
+
+- Check recurring company marks against earlier films. GastroDefense uses `film/things/logo.png` from `s01_advert.py`. Preserve its proportions and lettering on signs and stickers.
+- Establish intent with an action a child can recognize. Two masks and a broken lock establish the robbery. The watchmaker shouts for help as he rushes to the safe. Give supporting characters the same facial and costume detail as the leads.
+- For a mechanism that reverses, show both actions in the same framing. Show the finger pressing, then lifting, and let the audience see the response each time. A restored video feed should move. Add a short causal narration where tests show a gap. Ask a fresh viewer to retell what happened in both directions.
+- Give emotional lines an acting direction for Eleven v3. Keep the tag outside captions and lip alignment. Check the actual recorded words, pauses, pace and reaction shots in each language.

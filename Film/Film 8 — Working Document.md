@@ -66,3 +66,13 @@ Decisions for review
 Second reading. A fresh viewer saw just the first 30 seconds before seeing the full edit. The viewer took the big thief for the initial lead and saw that Roti was waiting to play chess. After the whole story the viewer identified Roti as the lead and correctly explained the false laugh, the debt and the trip. The taps were still ambiguous, so the final narration names Pho-boman on the spider camera and the sound caption identifies him as the one tapping. His intent and the next step in Budapest remain open. No retest with children has taken place.
 
 Technical review. The hand over the workbench and the rising chair were revised after the first collision pass. Neither corrected pass flagged contact with its table. The local review includes source reports, cut pairs, peak frames, jump sheets and the silent intervals. Remaining geometry alerts and coverage gaps are described there. The language files use the local cut token. No approval of a public release or of new canon is implied.
+
+## 2027-01-02 · Audience revision
+
+The new cut starts with a 72-frame break-in. Two masked Sun Blockers knock off the latch. The watchmaker calls for help and tries to protect the safe. The three supporting faces and costumes have been revised.
+
+The owner demonstrates the shrink ray and hides ROTI beneath the original GastroDefense mark from Part One. The late birthday watch supplies the joke. Roti’s remote makes the returned robot hold the owner in his chair until he confesses. Gravity and wind remain unpaid inventions.
+
+The button stays down during the outage. A close view shows the release. The radio, robot and moving monitor image return before the clerk acknowledges contact. The narrator explains both changes. See [[Film 8 — Scene List]] and [[Фильм 8 — Арка сюжета]].
+
+The working cut is 7,599 frames at 24 fps. Each language has 84 spoken cues. Performance tags stay outside the subtitles. New audience testing is pending.

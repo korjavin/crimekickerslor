@@ -4,9 +4,7 @@ English dialogue draft for [[Фильм 8 — Арка сюжета]]. Four recu
 
 ## 801 · The watch
 
-First-minute timing targets include the opening frame. Start directly on the job.
-
-0:00–0:08 · Budapest at night. A big thief hugs a safe in a dark watch shop. His partner aims the ray.
+A crowbar breaks the latch. Two masked intruders rush into a watch shop. The bigger one hugs a safe. His partner aims the shrink ray.
 
 THIEF: Hands off!
 
@@ -16,11 +14,13 @@ BIG MAN: How am I supposed to find it now?
 
 THIEF: Take your sunglasses off.
 
-0:08–0:20 · Roti watches the feed beside a disassembled twin-arrow device matching the gun. Two plates, two chairs, chess set ready.
+Roti watches them from his workshop. They are late for his birthday.
 
 ROTI: You promised you'd be back by eight. I've set the board up.
 
-0:20–0:30 · Lights on. The watchmaker steps out of the back room in a dressing gown. His slipper pins the tiny safe. Keep the big man behind him in the line of fire.
+Lights on. The watchmaker rushes to protect the safe.
+
+WATCHMAKER: Help! Robbery!
 
 THIEF: Boss, what about him?
 
@@ -28,7 +28,7 @@ Roti checks the time.
 
 ROTI: Shrink him too.
 
-0:30–0:45 · The watchmaker bends down. The beam hits the big man behind him.
+The watchmaker ducks. The beam hits the big man behind him.
 
 BIG MAN (tiny): I can see the safe now!
 
@@ -68,11 +68,11 @@ Laughter next door. Roti follows and returns with the chair. He wipes a ring of 
 
 ## 803 · Interest
 
-Identify the owner by his family portrait. Establish the edge of a rug on Roti’s lab ceiling behind him. A clerk struggles with a crate. At the owner's gesture he aims a wall-mounted gravity lamp at it and turns the arrow from down to up. The crate pulls him up by its handle. The owner eases the dial back down. Keep the effect inside the pool of light.
+In the American office the clerk strains to move a heavy safe. The owner shows him a shrink ray.
 
-ROTI: I put a middle setting on that thing for a reason.
+ROTI: Hey! That’s my shrink ray!
 
-Arrow sideways. The clerk pushes the weightless crate onto a trolley with one finger. Arrow down. In plain view of Roti on the call, the owner hides the inventor's signature on the dial under a company sticker.
+Flash. The clerk pockets the safe. The owner covers ROTI with the original GastroDefense logo.
 
 OWNER: Roti, I need you.
 
@@ -124,11 +124,11 @@ ROBOT: Can I play Black?
 
 Roti slides it back. He resets the chessboard and plays 1.e4. He stands out of habit. Click. The robot has already answered 1...Nf6 with the same black knight. Roti holds the chair back a moment, then sits down smiling.
 
-ROTI: Know why there's a rug on my ceiling?
+ROTI: Guess what I got for my birthday.
 
-ROBOT: Why?
+ROBOT: What?
 
-ROTI: I missed the middle setting my first time, too.
+ROTI: A watch! And they were late!
 
 Carry laughter across the Atlantic to the clerk's headset. Match his joystick release to the robot's arm dropping on the monitor. He lifts a sandwich.
 
@@ -150,7 +150,7 @@ ROTI: You're the first one who ever stayed to the end.
 
 He slides the box over.
 
-ROTI: Made this today. When I get tired of the radio, I can cut every radio signal in the room.
+ROTI: See this button? Hold it down, and every radio signal in the room goes dead.
 
 ROBOT: Or you could just turn the little knob on the side.
 
@@ -158,15 +158,17 @@ ROTI: Watch.
 
 Click. Kill the radio and the robot together. Freeze the raised hand. Let the silence register. Cut to the operator and lose the image on his monitor.
 
-NARRATOR: The man in America gave the robot orders by radio. Roti blocked the signal. Now the robot couldn't hear him.
+NARRATOR: The man controlled the robot by radio. Roti blocked his signal.
 
-Return to the frozen robot. Roti releases the button. The operator's voice comes through.
+Close on the button springing up. The forecast returns. The robot lights up and lowers its hand.
 
-ROBOT: Hello? I've lost the picture. Can you still hear me?
+NARRATOR: Roti let go. The signal came back.
 
-Show the same monitor again. The interference clears and the clerk can see Roti looking back at him.
+Show Roti on the monitor again before the operator speaks.
 
-ROTI: Did you really think the rug was funny?
+CLERK: Hello? Oh! You’re back! Can you hear me?
+
+ROTI: Did you really think my joke was funny?
 
 CLERK: They told me to laugh.
 
@@ -176,33 +178,31 @@ Roti turns the radio off at its own switch. Hold on the two chairs.
 
 ## 806 · Return to sender
 
-The clerk takes off the headset. Roti fits a receiver to the robot and turns a knob on his own controller. Its wrist turns in sync. He studies the gravity dial on the paused call. Next morning the resealed crate rolls away on its trolley. Follow it into the US office.
+Roti installs his own receiver and tests the remote against the robot’s wrist. The crate returns to America.
 
 OWNER: How do you like your friend?
 
-ROTI: Very much. I made a small improvement.
+ROTI: Robot! Hold him in that chair!
 
-The robot walks straight at the owner, politely steps around him and aims the gravity lamp at the chair and desk. Roti turns his knob. The robot matches it. Arrow sideways. Pencils and the occupied chair float.
+The robot grips the armrests. The owner tries to get up. A metal hand rises above him.
 
-OWNER: Roti. That's the middle setting. We get it.
+NARRATOR: This time, Roti had the remote.
 
-ROTI: Now try the upstairs seating.
+OWNER: Roti! Tell it to let me go!
 
-Arrow up. The chair rises to the ceiling. Pencils rain upward. The owner catches the family photo. Keep the robot outside the beam at the dial.
+ROTI: Tell me the truth. Who laughed?
 
-OWNER: Get that thing out of here!
+OWNER: My employee!
 
-ROTI: Who invented it?
+ROTI: And my friend?
 
-OWNER: You did!
+OWNER: I lied!
 
-ROTI: Funny. It says GastroDefense.
+ROTI: Then send me the scout.
 
-The robot slowly peels the company sticker off the dial.
+OWNER: Wait! The scout’s gone! I only have his old chip!
 
-OWNER: Wait! I don't have the scout. All I have is his old chip.
-
-Ease the chair back through neutral. A last pencil drops onto the owner's head. The robot finishes peeling. Reveal Roti's name. Pan the owner's camera to the capsule. Roti puts down his controller.
+The robot releases the chair. Cut to the chip under glass.
 
 ROTI: Show me again. When he stepped out.
 
