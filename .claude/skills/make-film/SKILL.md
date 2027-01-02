@@ -74,6 +74,16 @@ Each step ends with something the author has seen. Steps marked ✋ need a yes, 
 - Look at "Improve before the next film" below, and offer the author the first points.
 
 ### 1. Plot ✋
+
+#### Opening and audience retention experiment
+
+The author saw about 60% of Part One's viewers still watching at 0:30, 35% at 1:00 and 14% at 4:00, roughly steady from there to the end. The sample was small. Test whether a clearer opening helps before speeding up the whole film. These figures describe one episode and are not targets.
+
+- While drafting, start the clock at the first frame, including any title or recap. Aim to show a surprising situation or conflict within 5–10 seconds. Let the audience see it before explaining the setting.
+- By 0:30 a child should be able to say what the lead wants right now and what stands in the way. A deeper motive can emerge later.
+- Across the episode, mark a fresh reason to keep watching roughly every 20–30 seconds in the scene list. A joke, discovery, reversal or quiet choice can do it. A cut alone changes nothing. Use gaps to spot repetition and preserve time for reactions.
+- Check the actual timings on the first sound board and again on the final cut. Pause a fresh viewer at 0:30 and ask “What does the character want? What's stopping them?” Record the answers before offering clues. If the goal is unclear, revise the opening and test again.
+- When retention data becomes available, compare the curves at 0:30, 1:00 and 4:00 and inspect the scenes around steep drops. Record sample size when known and keep causal explanations tentative.
 - Read the lessons from Parts Five through Seven before briefing the team. Bring the author a complete short Russian retelling through the payoff and tag, including the actual reprise if someone promises an encore.
 - Start from "Где мы остановились" in the last part. Fresh ideas: skill `brainstorm`, with the introduction, the facts and the last part as its brief.
 - One lead with one want. One line for the whole film. A main question that the end answers.
