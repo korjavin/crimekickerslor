@@ -90,7 +90,7 @@ ROTI: You still owe me for gravity. And the wind.
 
 OWNER: Watch.
 
-Replay Part Seven from the scout's safe position to the doors closing.
+Show colour tram CCTV from a fixed high camera. Keep the door frame in view from the first step to the closing doors. Rewind to that same angle.
 
 ROTI: Back up. Who told him to go back?
 
@@ -150,11 +150,17 @@ He slides the box over.
 
 ROTI: Made this today. When I get tired of the radio, I can cut every radio signal in the room.
 
-ROBOT: Doesn't the radio have a switch?
+ROBOT: Or you could just turn the little knob on the side.
 
-Both laugh. Click. Kill radio and robot together. Freeze the raised hand. Release. Both sounds return. Cut again. Hold in silence. The clerk taps his mic over a lost picture. Roti releases the switch.
+ROTI: Watch.
 
-ROBOT: Hello? Can you hear me? I've lost the picture again.
+Click. Kill the radio and the robot together. Freeze the raised hand. Let the silence register. Cut to the operator and lose the image on his monitor.
+
+NARRATOR: The man in America gave the robot orders by radio. Roti blocked the signal. Now the robot couldn't hear him.
+
+Return to the frozen robot. Roti releases the button. The operator's voice comes through.
+
+ROBOT: Hello? I've lost the picture. Can you still hear me?
 
 The clerk covers his mouth as the feed returns.
 
@@ -164,7 +170,7 @@ CLERK: They told me to laugh.
 
 Roti turns the radio off at its own switch. Hold on the two chairs.
 
-**We must understand:** The same button that started a shared joke exposed the lie.
+**We must understand:** Blocking the radio link cut the operator off. His voice gives him away when the link comes back.
 
 ## 806 · Return to sender
 
@@ -202,7 +208,9 @@ ROTI: Show me again. When he stepped out.
 
 ## 807 · The other fellow
 
-This time let the replay run to Pho-boman tapping the glass three times. Freeze on his face.
+Start on the swarm climbing the scout. Switch to a colour spider camera looking through the glass. Pho-boman taps three times. Let the sensor settle on his face.
+
+NARRATOR: One of the little spiders on the scout had a camera of its own.
 
 ROTI: What did you give him?
 
