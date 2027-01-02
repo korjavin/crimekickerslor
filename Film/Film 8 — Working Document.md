@@ -76,3 +76,7 @@ The owner demonstrates the shrink ray and hides ROTI beneath the original Gastro
 The button stays down during the outage. A close view shows the release. The radio, robot and moving monitor image return before the clerk acknowledges contact. The narrator explains both changes. See [[Film 8 — Scene List]] and [[Фильм 8 — Арка сюжета]].
 
 The working cut is 7,599 frames at 24 fps. Each language has 84 spoken cues. Performance tags stay outside the subtitles. New audience testing is pending.
+
+## 2027-01-02 · Birthday reaction
+
+Replace frames 1636–1703 with Roti following the chair with his eyes, then looking down at the board. Cut forward to his solo game. The audience never saw a cake touch that seat. Remove the unexplained icing. At 01:23 the narrator hints at how much the company's robots depend on Roti. The rest of the picture and the episode length stay unchanged.

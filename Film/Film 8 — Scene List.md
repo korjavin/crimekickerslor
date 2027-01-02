@@ -62,13 +62,15 @@ The thief carries the chair through the adjoining door.
 
 THIEF: Guys! Found somewhere to put the cake!
 
-Laughter next door. Roti follows and returns with the chair. He wipes a ring of frosting off the seat with his sleeve. He plays 1.e4, walks around and answers himself with 1...Nf6.
+Roti watches the thief carry the chair away. His expression falls. He looks down at the board. Later, alone at the table, he plays 1.e4, walks around and answers himself with 1...Nf6.
 
 **We must understand:** Roti thought someone wanted to play. The stolen chair sets up his surprise when Black moves in 804.
 
 ## 803 · Interest
 
 In the American office the clerk strains to move a heavy safe. The owner shows him a shrink ray.
+
+NARRATOR: Without Roti, GastroDefense robots couldn't take a single step.
 
 ROTI: Hey! That’s my shrink ray!
 
