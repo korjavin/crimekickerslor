@@ -4,23 +4,43 @@ English dialogue draft for [[Фильм 8 — Арка сюжета]]. Four recu
 
 ## 801 · The watch
 
-In Budapest a watchmaker locks up a gold watch. Two Sun Blockers open a black umbrella indoors. Cut through the shooter's sight to Roti watching remotely beside a larger version of the same twin-arrow device.
+First-minute timing targets include the opening frame. Start directly on the job.
 
-ROTI: Left. Those are his hands. A little more. Now.
+0:00–0:08 · Budapest at night. A big thief hugs a safe in a dark watch shop. His partner aims the ray.
 
-The safe shrinks. The watchmaker grabs it.
+THIEF: Hands off!
 
-THIEF: Boss, he won't let go.
+Flash. The big man is still hugging air. The safe is tiny at his feet.
 
-ROTI: Shrink him.
+BIG MAN: How am I supposed to find it now?
 
-The watchmaker ducks. The umbrella drops over a tiny accomplice. The shooter pockets both him and the safe.
+THIEF: Take your sunglasses off.
+
+0:08–0:20 · Roti watches the feed beside a disassembled twin-arrow device matching the gun. Two plates, two chairs, checkers ready.
+
+ROTI: You promised you'd be back by eight. I've set the board up.
+
+0:20–0:30 · Lights on. The watchmaker steps out of the back room in a dressing gown. His slipper pins the tiny safe. Keep the big man behind him in the line of fire.
+
+THIEF: Boss, what about him?
+
+Roti checks the time.
+
+ROTI: Shrink him too.
+
+0:30–0:45 · The watchmaker bends down. The beam hits the big man behind him.
+
+BIG MAN (tiny): I can see the safe now!
+
+The shooter scoops both into his pocket and runs. Roti looks at the empty chair.
 
 ROTI: Twelve years learning how to shrink matter. They stole a watch.
 
-**We must understand:** Roti designed the ray and knowingly ordered it used on a person.
+**We must understand:** Roti wants his men home for a game. He designed the ray and will use it on a person to save time.
 
 ## 802 · Many happy returns
+
+0:45–1:00 · Establish the switch, then bring back the tiny man with a party horn.
 
 NARRATOR: Those were the Sun Blockers. By the time they got home, Roti had invented something else.
 
@@ -32,15 +52,19 @@ ROTI: “To my darling Grandpa.”
 
 THIEF: Give it here. I'll scratch it off.
 
-A guest offers a game. A spare checker slips out of his cuff.
+Roti pulls out the spare chair. A gang member grabs it.
 
-THIEF: Fancy a game?
+THIEF: Can I, boss?
 
-ROTI: With you? I'd rather play myself.
+ROTI (smiling): Of course. You're white.
 
-They take the cake next door. Roti plays red, walks around and sits down to play white.
+The thief carries the chair through the adjoining door.
 
-**We must understand:** He picked crooks for his gang and trusts none of them across a board.
+THIEF: Guys! Found somewhere to put the cake!
+
+Laughter next door. Roti follows and returns with the chair. He wipes a ring of frosting off the seat with his sleeve. He plays red, walks around and sits down to play white.
+
+**We must understand:** Roti thought someone wanted to play. The stolen chair sets up his surprise when white moves in 804.
 
 ## 803 · Interest
 
