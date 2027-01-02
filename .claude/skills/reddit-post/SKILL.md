@@ -56,16 +56,26 @@ Existing ready assets in `../crimekickersgen/out/reddit/` (gitignored):
 
 For `r/blender`, prefer adding a **wireframe / solid viewport / clay proof shot** from Blender (ask the user before running Blender; follow `AGENTS.md`). For `r/aivideo`, prepare a **native 1080p MP4 upload** (8s–15m, ≤1GB, original music/IP only).
 
-## 6. Approval Gate (Always)
+## 6. Approval Gate (Always via `agtermctl review`)
 
-Present the user with:
-1. Summary of the target subreddit's key rules (and any risk/filter note)
-2. 2–3 title options
-3. Recommended image/gallery/video asset (and whether extra viewport renders are worth making)
-4. Full post body + top-level comment (with honest AI disclosure) + proposed flair
-5. Confirmed posting account (`u/CrimeKickersShow`)
+Before publishing, **always** open the draft for user review with **`agtermctl review`** (when running inside agterm):
 
-**Never publish to any subreddit until the user explicitly confirms.**
+1. Build a self-contained preview file (prefer static HTML with `--render` when an image is attached, so the user sees the image, title, flair, body, top-level comment, target subreddit, rule check summary, and confirmed account `u/CrimeKickersShow` together; or Markdown if text-only). Keep temporary preview files out of git (e.g. in scratch or `../crimekickersgen/out/reddit/`).
+2. Open it in agterm (include `--cards` if asking the user to pick between 2–3 title options):
+   ```bash
+   agtermctl review open preview.html --render --title "Reddit post: r/<sub>" \
+     --target "$AGTERM_SESSION_ID" --socket "$AGTERM_SOCKET" --wait
+   ```
+   *(For markdown drafts, omit `--render`; run `--wait` in the background if tool calls have a timeout. Exit `0` = submitted, `2` = canceled, `1` = error.)*
+3. If `agtermctl` / `$AGTERM_SESSION_ID` is unavailable, fall back to presenting the full draft directly in chat.
+4. **Never publish on cancel, error, or unaddressed notes.** If the user leaves inline edits/notes/questions in the review, apply them and re-open `agtermctl review` for final confirmation. Publish **only** after the user explicitly approves the final version.
+
+Include in every review:
+- Target subreddit's key rules summary (and any age/karma filter risk)
+- 2–3 title options (or final chosen title)
+- Image/gallery/video asset preview (and whether extra viewport renders are worth making)
+- Full post body + top-level comment (with honest AI disclosure) + proposed flair
+- Confirmed posting account (`u/CrimeKickersShow`)
 
 ## 7. Publishing & Logging
 
