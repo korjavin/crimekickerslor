@@ -16,7 +16,7 @@ BIG MAN: How am I supposed to find it now?
 
 THIEF: Take your sunglasses off.
 
-0:08–0:20 · Roti watches the feed beside a disassembled twin-arrow device matching the gun. Two plates, two chairs, checkers ready.
+0:08–0:20 · Roti watches the feed beside a disassembled twin-arrow device matching the gun. Two plates, two chairs, chess set ready.
 
 ROTI: You promised you'd be back by eight. I've set the board up.
 
@@ -56,15 +56,15 @@ Roti pulls out the spare chair. A gang member grabs it.
 
 THIEF: Can I, boss?
 
-ROTI (smiling): Of course. You're white.
+ROTI (smiling): Of course. You play Black.
 
 The thief carries the chair through the adjoining door.
 
 THIEF: Guys! Found somewhere to put the cake!
 
-Laughter next door. Roti follows and returns with the chair. He wipes a ring of frosting off the seat with his sleeve. He plays red, walks around and sits down to play white.
+Laughter next door. Roti follows and returns with the chair. He wipes a ring of frosting off the seat with his sleeve. He plays 1.e4, walks around and answers himself with 1...Nf6.
 
-**We must understand:** Roti thought someone wanted to play. The stolen chair sets up his surprise when white moves in 804.
+**We must understand:** Roti thought someone wanted to play. The stolen chair sets up his surprise when Black moves in 804.
 
 ## 803 · Interest
 
@@ -112,15 +112,15 @@ OWNER: Can you laugh?
 
 **We must understand:** Roti wants someone who chooses him. The company needs his help to reproduce that very choice.
 
-## 804 · White moves
+## 804 · Black moves
 
 A company crate arrives at the lab. An ordinary amber unit steps out. Roti slides the spare chair behind him.
 
 ROTI: What can you do?
 
-ROBOT: What are we playing?
+ROBOT: Can I play Black?
 
-Roti slides it back. He gets up after moving red. White has already moved. He sits back down, smiling.
+Roti slides it back. He resets the chessboard and plays 1.e4. He stands out of habit. Click. The robot has already answered 1...Nf6 with the same black knight. Roti holds the chair back a moment, then sits down smiling.
 
 ROTI: Know why there's a rug on my ceiling?
 
@@ -138,7 +138,9 @@ CLERK: I'd love to.
 
 ## 805 · Dead air
 
-White takes the last red piece.
+Late in the game. Keep the black knight on the board. Roti thinks, then lays his white king on its side.
+
+ROTI: I resign.
 
 ROBOT: Another game?
 
@@ -150,7 +152,7 @@ ROTI: Made this today. When I get tired of the radio, I can cut every radio sign
 
 ROBOT: Doesn't the radio have a switch?
 
-Both laugh. Click. Kill radio and robot together. Freeze the raised hand with its white piece. Release. Both sounds return. Cut again. Hold in silence. The clerk taps his mic over a lost picture. Roti releases the switch.
+Both laugh. Click. Kill radio and robot together. Freeze the raised hand. Release. Both sounds return. Cut again. Hold in silence. The clerk taps his mic over a lost picture. Roti releases the switch.
 
 ROBOT: Hello? Can you hear me? I've lost the picture again.
 
@@ -204,7 +206,7 @@ This time let the replay run to Pho-boman tapping the glass three times. Freeze 
 
 ROTI: What did you give him?
 
-Roti pockets the white checker. He opens the adjoining door. His gang is playing cards.
+Roti holds the black knight a moment, then pockets it. He opens the adjoining door. His gang is playing cards.
 
 ROTI: Pack up. We're going to Budapest.
 
@@ -234,6 +236,6 @@ The owner guides his hand away and lifts the glass cover.
 
 OWNER: The one we took out of the scout.
 
-Hold the original above the open socket of Roti's checkers partner. Cut before contact.
+Hold the original above the open socket of Roti's chess partner. Cut before contact.
 
 **We must understand:** The owner is about to try the original chip in the returned body. No copy, memory or successful activation is established.

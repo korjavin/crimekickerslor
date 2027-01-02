@@ -19,3 +19,7 @@ The author suggested a night robbery without the umbrella and questioned whether
 The author asked for more than size changes, suggested gravity control and requested a post-credit lead into the next robot story. Keep the pocket gag before the end card.
 
 Decided alone for review: give the gravity lamp a limited pool of light and a weightless middle setting. Let the robot strip the company label off Roti's work. The owner selects the original scout chip for the returned unit. Cut before insertion. The next episode, the chip's memory and Primm's powers remain open.
+
+## 2027-01-02 · Chess
+
+The author replaced checkers with chess. Decided alone: repeat 1.e4 Nf6 with Roti playing both sides first, then the robot answering in his place. Roti resigns later. The same black knight goes into his pocket before the Budapest trip.
