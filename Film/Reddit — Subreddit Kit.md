@@ -219,11 +219,32 @@ Watch how it goes wrong in **Part One:** https://youtu.be/Bwq8cD5vGCU
 
 ## 5. Before Running Reddit Ads (Checklist)
 
-- [ ] Subreddit created with icon, desktop banner, mobile banner, colors, rules, flairs, and sidebar links.
-- [ ] All 7 starter posts published (Post 1 pinned at top) so ad clickers land on a real, living community.
+- [x] Subreddit created (`r/CrimeKickers`, public, `over18=false`), rules (5), flairs (5), sidebar links, icon (`256×256`), header, and banner (`1280×384`) uploaded via API.
+- [x] All 7 starter posts published with images, stickied mod comments, and Post 1 pinned at top.
+- [x] Clean SFW brand profile `u/CrimeKickersShow` created and added as moderator.
 - [ ] Double-check `r/CrimeKickers` works cleanly on mobile **signed out** (links open YouTube Part One & playlist).
-- [ ] **Audience & policy guardrails** (matching `Film/YouTube — Audience development.md`):
-  - Target **adults only** (e.g., parents, indie animation fans, comic book fans, Blender/3D animation enthusiasts, cozy superhero comedy readers) — never target children.
-  - Keep ad creative honest and complete: show the orange `ITEM` sticker / dad & daughter premise or the wind-vision hook, and link straight to Part One or the subreddit welcome hub.
-  - Add UTM tags when linking to YouTube (or track subreddit joins + YouTube Studio external referrer traffic from `reddit.com`).
-- [ ] **API credentials check:** As of 2 January 2027, no `reddit` keys were found in local `kv ls`. Whenever you're ready to review or automate the existing ad campaign, add the Reddit app / ads API keys to `kv` (never commit them to git) and share which campaign you want audited.
+- [ ] Optional: upload `out/reddit/banner-desktop.png` (1920×384) and set custom colors in Mod Tools for the newer desktop design (`structured_styles` requires an additional OAuth scope).
+- [x] Ads campaign & 4 ads created in `PAUSED` mode under `u/CrimeKickersShow` — see [[Reddit — Ads Campaign]].
+
+---
+
+## 6. Live Status (2 January 2027)
+
+- **Subreddit:** https://www.reddit.com/r/CrimeKickers/
+- **Brand profile / moderator:** `u/CrimeKickersShow` (`t2_2uacwglnqg`, SFW)
+- **Flair IDs:**
+  - `Episode`: `64f94356-0645-11f2-8d70-d271c37c7be6`
+  - `Characters`: `6523afb0-0645-11f2-a1ec-faa004e77e6f`
+  - `Behind the Scenes`: `655c965e-0645-11f2-b283-02924f5bb25f`
+  - `Fan Art & Memes`: `6592dc82-0645-11f2-9c11-9288d9309a84`
+  - `Discussion`: `65c213f8-0645-11f2-8f67-76953092e643`
+
+| # | Post | URL |
+| --- | --- | --- |
+| 1 (Pinned) | Welcome / Start Here | https://reddit.com/r/CrimeKickers/comments/1yz9p0x/welcome_to_rcrimekickers_a_robot_thinks_hes_a/ |
+| 2 | Meet the squad | https://reddit.com/r/CrimeKickers/comments/1yz9ovp/meet_the_squad_a_dad_who_shrinks_when_hes_scared/ |
+| 3 | Episode 1 Discussion | https://reddit.com/r/CrimeKickers/comments/1yz9ori/episode_1_discussion_a_robot_thinks_hes_a_package/ |
+| 4 | Episode 2 Discussion | https://reddit.com/r/CrimeKickers/comments/1yz9one/episode_2_discussion_can_a_whistle_stop_a_robot/ |
+| 5 | BTS: Concept → Blender + Python | https://reddit.com/r/CrimeKickers/comments/1yz9oj7/from_character_turnaround_sheet_to_finished/ |
+| 6 | Wind-vision hook | https://reddit.com/r/CrimeKickers/comments/1yz9odg/how_do_you_show_a_blind_superhero_seeing_a_dark/ |
+| 7 | GastroDefense / school canteen | https://reddit.com/r/CrimeKickers/comments/1yz9o5h/the_villain_companys_hq_is_literally_a_former/ |
