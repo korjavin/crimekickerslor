@@ -64,3 +64,7 @@ Full decode, captions, audio duration and cut sheets checked again. The geometry
 ## 2027-01-02 · Third cut
 
 The author requested the Budapest freeze, an explicit dedication of the second bowl, and a more authoritative final order. Restored the Part Four Frost effect with 24 icicles and the same 0.82 peak. Re-rendered the freeze, farewell, lift and tram including the thaw, plus the cafe with new speech timing. The new lines are “One more for my friend, please.” and “Run a trial. Make more like this one.” Updated the two dubs and all three subtitle tracks. The 4673-frame timeline is unchanged. The English speech check found all spoken lines. The author can review the performances in the local player.
+
+## 2027-01-02 · Fourth cut
+
+The shutter left an open path around it. Replaced that insert with a close view of Primm brushing five spiders off the scout's chest as they approach the seam below his head. Checked the hand pass on frames 29–39 and compared the three audio streams against cut three. All are unchanged. The full edit decoded successfully.
