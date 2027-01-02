@@ -23,3 +23,9 @@ Decided alone for review: give the gravity lamp a limited pool of light and a we
 ## 2027-01-02 · Chess
 
 The author replaced checkers with chess. Decided alone: repeat 1.e4 Nf6 with Roti playing both sides first, then the robot answering in his place. Roti resigns later. The same black knight goes into his pocket before the Budapest trip.
+
+## 2027-01-02 · Script approved and opening test
+
+The author approved the fourth script in agterm and asked to advance. The opening test is 887 frames at 24 fps with 16 panels, English voices, original score and effects. The first shot fires at 1.67 s. The narrator introduces Roti at 7.54 s. The missed chess date comes at 10.21 s and the order to shrink the watchmaker at 19.29 s.
+
+Decided alone for the test: Daniel as Roti, Charlie and Brian as the thieves, a purple coat and brass goggles for Roti. Correct the repeated Budapest skyline in the laboratory before the full board. The actual location is still open. Keep both red chairs and the rug on the ceiling in the lab design. The 72-frame end8 card is ready for the complete board.
